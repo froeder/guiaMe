@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T16:27:37.255Z",
+  "updatedAt": "2026-11-28T15:20:31.480Z",
   "totalCount": 77,
   "sources": [
     "Veja SP",
@@ -450,28 +450,6 @@
       "featured": false
     },
     {
-      "id": "9v0im5",
-      "title": "Novo Sesc no centro terá parque aquático e biblioteca; veja quando abre",
-      "description": "Sesc Dom Pedro II integra arquitetura premiada, espaços culturais e áreas esportivas",
-      "category": "literatura",
-      "date": "2026-11-23T14:10:04.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Sesc.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-parque-dom-pedro-ii-inaugura-em-dezembro-e-ganha-premio-internacional/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-parque-dom-pedro-ii-inaugura-em-dezembro-e-ganha-premio-internacional/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "literatura"
-      ],
-      "featured": false
-    },
-    {
       "id": "l8olxn",
       "title": "Clássico da Broadway ‘Um Violinista no Telhado’ ganha nova montagem brasileira em São Paulo em 2027",
       "description": "Com estreia marcada para 14/05/2027 no Teatro Liberdade, musical vencedor de nove prêmios Tony já tem ingressos à venda pelo Sympla e na bilheteria.",
@@ -512,182 +490,6 @@
         "gratuito",
         "sp",
         "teatro"
-      ],
-      "featured": false
-    },
-    {
-      "id": "icztep",
-      "title": "Conheça o grupo musical da PM de SP que tem mais de 180 anos",
-      "description": "Com origem em 1843, o grupo realiza apresentações mensais na sede da corporação, no Centro, além de atuar em escolas, hospitais e desfiles oficiais",
-      "category": "musica",
-      "date": "2026-11-23T15:09:47.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Grupo_PM.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/corpo-musical-da-pm-de-sp-leva-concertos-gratuitos-a-luz/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/corpo-musical-da-pm-de-sp-leva-concertos-gratuitos-a-luz/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "drq0z9",
-      "title": "Feira de Natal na Vila Madalena chega à 22ª edição com presentes autorais, comida e música",
-      "description": "Evento gratuito e que aceita pets reúne pequenos empreendedores, artesanato e cinco shows no Palco Jazz no Limoeiro",
-      "category": "musica",
-      "date": "2026-11-23T15:11:50.000Z",
-      "location": "Vila Madalena",
-      "neighborhood": "Vila Madalena",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/upscalemedia-transformed.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/feira-de-natal-na-vila-madalena-chega-a-22a-edicao-com-presentes-autorais-comida-e-musica/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/feira-de-natal-na-vila-madalena-chega-a-22a-edicao-com-presentes-autorais-comida-e-musica/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "gw2jfe",
-      "title": "Maior cafezal urbano do mundo terá visitas e degustações gratuitas",
-      "description": "Evento que acontece nos dias 27 e 28 conta com visita guiada, apresentações musicais e premiação dos melhores cafés de São Paulo",
-      "category": "musica",
-      "date": "2026-11-23T15:27:23.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2024/01/cafezal.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/maior-cafezal-urbano-do-mundo-tera-visitas-e-degustacoes-gratuitas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/maior-cafezal-urbano-do-mundo-tera-visitas-e-degustacoes-gratuitas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "ybjiqm",
-      "title": "Festival gratuito mistura música, cultura urbana e debates sobre o clima",
-      "description": "Quarta edição do Festival Formigueiro de Insurgências Climáticas ocorre sábado (28) no Circo Luz, com nomes como Katú Mirim, Batalha da Matrix e Coco da Batata",
-      "category": "musica",
-      "date": "2026-11-23T17:21:59.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Katu_corte.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-gratuito-mistura-musica-cultura-urbana-e-debates-sobre-o-clima/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-gratuito-mistura-musica-cultura-urbana-e-debates-sobre-o-clima/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "i2d4gz",
-      "title": "Da gripe espanhola aos murais de Kobra: a história da Igreja do Calvário, em Pinheiros",
-      "description": "Templo da Rua Cardeal Arcoverde, inaugurado em 1926, guarda episódios da cidade, como a gripe espanhola, a Revolução de 1924 e o casamento de Rivelino",
-      "category": "cultura",
-      "date": "2026-11-23T17:45:25.000Z",
-      "location": "Pinheiros",
-      "neighborhood": "Pinheiros",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/06/3-TOPO-PAGINA-3-Quermesse-do-Calvario-DIVULGACAO-1.JPEG.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/da-gripe-espanhola-aos-murais-de-kobra-a-historia-da-igreja-do-calvario-em-pinheiros/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/da-gripe-espanhola-aos-murais-de-kobra-a-historia-da-igreja-do-calvario-em-pinheiros/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "719cdb",
-      "title": "Cidade no interior de SP receberá avião da antiga VASP para virar atração turística",
-      "description": "Boeing 737-200 será instalado no Morro do Cristo, mesmo complexo que abrigou outra aeronave histórica destruída por um incêndio em 1993",
-      "category": "aviacao",
-      "date": "2026-11-23T19:04:54.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/cidade-paulista-vai-ganhar-boeing-737-que-pertenceu-a-antiga-vasp-1795459570360_v2_900x506.png.webp",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/pedreira-recebera-aviao-vasp-atracao-turistica/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/pedreira-recebera-aviao-vasp-atracao-turistica/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "aviacao"
-      ],
-      "featured": false
-    },
-    {
-      "id": "en0v8w",
-      "title": "Mais de 20 lugares diferentes para fazer uma festa de aniversário infantil incrível",
-      "description": "Fazer uma festa de aniversário infantil diferente em São Paulo não precisa significar alugar um buffet tradicional, gastar uma fortuna com decoração ou organizar uma comemoração para dezenas de convidados. Que tal trocar o salão de festas por um cinema, um museu interativo, uma pista de patinação no gelo, uma fazendinha, uma escola de circo [&hellip;]",
-      "category": "infantil",
-      "date": "2026-11-23T19:27:13.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2022/09/Design-sem-nome-21.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/20-lugares-festa-de-aniversario-infantil-incrivel/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/20-lugares-festa-de-aniversario-infantil-incrivel/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": false
-    },
-    {
-      "id": "2uuixz",
-      "title": "FAO Schwarz em São Paulo? O que aconteceu com a Casa FAO",
-      "description": "A famosa loja de brinquedos FAO Schwarz, de Nova York, chegou mesmo a São Paulo? Em novembro de 2023, uma loja de três andares repleta de brinquedos, fantasias e atividades infantis abriu as portas na Avenida Europa, no Jardim Europa, com uma proposta que remetia à tradicional loja americana conhecida pelo filme Quero Ser Grande, [&hellip;]",
-      "category": "infantil",
-      "date": "2026-11-23T20:00:13.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2023/12/sp_criancas_passeio_fao_schwarz_01.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/fao-schwarz-em-sao-paulo-o-que-aconteceu-com-a-casa-fao/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/fao-schwarz-em-sao-paulo-o-que-aconteceu-com-a-casa-fao/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
       ],
       "featured": false
     },
@@ -1002,7 +804,7 @@
     {
       "id": "xsinjf",
       "title": "Primavera Sound: saiba como chegar e voltar do festival de trem e metrô",
-      "description": "Festival terá trem expresso por R$ 35, ida e volta; saiba como comprar",
+      "description": "Linha 9-Esmeralda, que leva ao Autódromo de Interlagos, vai funcionar 24h nos dias de evento",
       "category": "cultura",
       "date": "2026-11-24T19:34:45.000Z",
       "location": "São Paulo",
@@ -1286,6 +1088,28 @@
       "featured": false
     },
     {
+      "id": "3r6vn0",
+      "title": "Black Friday: Cine Araújo tem ingressos a R$11",
+      "description": "Promoção acontece nesta sexta-feira, 27 de novembro, e inclui desconto em baldes colecionáveis de Toy Story, Minions, Moana e Homem-Aranha. Ir ao cinema com as crianças pode ficar mais barato nesta Black Friday. O Cine Araújo terá ingressos por R$11 nas salas convencionais nesta sexta-feira, 27 de novembro de 2026. A promoção também inclui combo [&hellip;]",
+      "category": "infantil",
+      "date": "2026-11-27T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/sp_criancas_passeio_cine.jpeg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/cine-araujo-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/cine-araujo-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
       "id": "fu3qg",
       "title": "Cão Silvestre: primeira edição no Ibirapuera terá percurso de 1,4 km em dezembro",
       "description": "Tutores devem fazer inscrição pela internet e apresentar vacinação dos animais em dia para participar",
@@ -1374,6 +1198,138 @@
       "featured": true
     },
     {
+      "id": "9hnn6r",
+      "title": "Ateliê público e gratuito de cerâmica abre as portas no Bom Retiro",
+      "description": "O espaço no Complexo Cultural Oswald de Andrade oferece formação gratuita, cursos práticos e acessibilidade",
+      "category": "cultura",
+      "date": "2026-11-27T14:55:28.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-10-30-43-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/atelie-publico-e-gratuito-de-ceramica-abre-as-portas-no-bom-retiro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/atelie-publico-e-gratuito-de-ceramica-abre-as-portas-no-bom-retiro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "u8i2x2",
+      "title": "Pão de mel da mãe de Chay Suede triplica vendas após elogios do elenco de ‘Quem Ama Cuida’",
+      "description": "Herica Godoy relatou o salto nas vendas a programa de TV; cena com pão de mel exibida no dia 18 também repercutiu nas redes",
+      "category": "teatro",
+      "date": "2026-11-27T15:37:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/chay-suede-apareceu-comendo-pao-de-mel-em-cena-de-quem-ama-cuida-1795050652437_v2_900x506.jpg.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/pao-de-mel-da-mae-de-chay-suede-triplica-vendas-apos-elogios-do-elenco-de-quem-ama-cuida/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/pao-de-mel-da-mae-de-chay-suede-triplica-vendas-apos-elogios-do-elenco-de-quem-ama-cuida/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
+      "id": "32erww",
+      "title": "Primavera Sound: ViaMobilidade cancela trem expresso para o festival",
+      "description": "Concessionária da Linha 9-Esmeralda, que leva ao Autódromo de Interlagos, afirmou que, no lugar, operação funcionará 24h",
+      "category": "cultura",
+      "date": "2026-11-27T15:50:19.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/11/cropped-FABI7006.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/primavera-sound-viamobilidade-cancela-trem-expresso-para-o-festival/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/primavera-sound-viamobilidade-cancela-trem-expresso-para-o-festival/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "p0fjor",
+      "title": "Horóscopo de hoje (28/11): Lua chega a Leão e o sábado pede alegria",
+      "description": "Dia de sair e aproveitar a cidade; saiba como cada signo pode curtir o fim de semana",
+      "category": "cultura",
+      "date": "2026-11-28T08:00:33.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-28-11-a-Lua-chega-a-Leao-e-o-sabado-pede-alegria.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-28-11-lua-leao-alegria/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-28-11-lua-leao-alegria/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xzn8c6",
+      "title": "Cinema gratuito ao ar livre ocupa cinco praças da Zona Leste de SP; veja programação",
+      "description": "Projeto Nossa Tela promove sessões gratuitas de ‘O Menino e o Mundo’ e ‘Saneamento Básico, o Filme’",
+      "category": "tecnologia",
+      "date": "2026-11-28T08:00:34.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2024/04/vlcsnap-2024-04-03-15h29m52s958.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/cinema-gratuito-ao-ar-livre-ocupa-cinco-pracas-da-zona-leste-de-sp-veja-programacao/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/cinema-gratuito-ao-ar-livre-ocupa-cinco-pracas-da-zona-leste-de-sp-veja-programacao/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "tecnologia"
+      ],
+      "featured": true
+    },
+    {
+      "id": "t0gkpl",
+      "title": "Peça inspirada em obra de Ailton Krenak tem sessões gratuitas no Cacilda Becker",
+      "description": "Protagonizado por Yumo Apurinã e dirigido por João Bernardo Caldeira, espetáculo vencedor do Prêmio Cenym retorna a SP, na programação do Festival 2026 Em Cena",
+      "category": "teatro",
+      "date": "2026-11-28T09:00:20.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/IDEIAS-para-adiar-o-fim-do-mundo_Foto-Natalia-Tupi_2.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/peca-inspirada-em-obra-de-ailton-krenak-tem-sessoes-gratuitas-no-cacilda-becker/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/peca-inspirada-em-obra-de-ailton-krenak-tem-sessoes-gratuitas-no-cacilda-becker/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": true
+    },
+    {
       "id": "wovzw6",
       "title": "Festa Cosmopopeia reúne literatura, oficinas e música gratuitas para crianças na Vila Madalena",
       "description": "Evento acontece no dia 28 de novembro, com conversas com escritoras, autores, contação de histórias, oficinas infantis, poesia, brincadeiras, livrarias e espaço gastronômico. Já imaginou passar um dia inteiro em uma praça com livros, histórias, música, oficinas e brincadeiras para crianças e adultos? Essa é a proposta da Festa Cosmopopeia, que acontece no sábado, 28 [&hellip;]",
@@ -1436,28 +1392,6 @@
         "cultura",
         "sp",
         "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "1s5o58",
-      "title": "Exposição gratuita reúne jaquetas criadas com guarda-chuvas descartados em SP",
-      "description": "A mostra da plataforma Trama Afetiva, fica em cartaz no Edifício Gazeta entre os dias 25 e 29 de novembro",
-      "category": "exposicao",
-      "date": "2026-11-29T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/unnamed_e9beaf.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/exposicao-gratuita-reune-jaquetas-criadas-com-guarda-chuvas-descartados-em-sp/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/exposicao-gratuita-reune-jaquetas-criadas-com-guarda-chuvas-descartados-em-sp/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
       ],
       "featured": true
     },
@@ -1572,6 +1506,28 @@
       "featured": false
     },
     {
+      "id": "j9imvy",
+      "title": "Natal Solidário homenageia Milton Nascimento no Teatro Sérgio Cardoso",
+      "description": "Com elenco que reúne Joanna, Lucinha Lins e Orquestra Sinfônica Villa-Lobos, espetáculo ocorre dia 3 de dezembro, com renda para o Hospital Cruz Verde",
+      "category": "musica",
+      "date": "2026-12-03T10:00:00",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/11/304875078_172532918630791_3832755372167150912_n.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-solidario-homenageia-milton-nascimento-no-teatro-sergio-cardoso/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-solidario-homenageia-milton-nascimento-no-teatro-sergio-cardoso/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
       "id": "jkf435",
       "title": "CCXP26 reúne estrelas de Hollywood, Marvel e universo geek em São Paulo",
       "description": "Festival de cultura pop acontece de 3 a 6 de dezembro, no São Paulo Expo, com convidados internacionais, painéis, quadrinhos, cosplay e experiências para fãs de todas as idades Quem gosta de cinema, séries, games, quadrinhos e personagens que atravessam gerações já pode marcar a data: a CCXP26 acontece de 3 a 6 de dezembro [&hellip;]",
@@ -1638,6 +1594,28 @@
       "featured": true
     },
     {
+      "id": "rc6ld8",
+      "title": "Natal Radical 2026 tem patinação no gelo, tirolesa e bungee jump gratuitos no Ibirapuera",
+      "description": "Quem procura um passeio diferente para aproveitar o clima de Natal em São Paulo pode incluir o Natal Radical 2026 na programação. De 9 a 23 de dezembro, o Modelódromo do Ibirapuera recebe a terceira edição do evento, que combina esportes de aventura, atividades recreativas e atrações natalinas. A entrada é gratuita e o funcionamento [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-09T10:00:00",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/sp_criancas_passeio_natal_radical_-18.jpeg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/natal-radical-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/natal-radical-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
       "id": "3erm9",
       "title": "Cisne Negro Cia de Dança leva a 43ª temporada de ‘O Quebra-Nozes’ ao Teatro Santander em dezembro",
       "description": "Com participação de Ana Botafogo e solistas internacionais, clássico de Natal da Cisne Negro chega a SP de 12 a 27 de dezembro.",
@@ -1658,6 +1636,28 @@
         "teatro"
       ],
       "featured": false
+    },
+    {
+      "id": "wipc2y",
+      "title": "Emicida e Brasil Jazz Sinfônica fazem concerto na Sala São Paulo",
+      "description": "Apresentação no dia 14 de dezembro encerra a temporada 2026 da orquestra com arranjos sinfônicos para o álbum premiado no Grammy Latino",
+      "category": "musica",
+      "date": "2026-12-14T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/jaz_sinfonica.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/emicida-e-brasil-jazz-sinfonica-fazem-concerto-na-sala-sao-paulo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/emicida-e-brasil-jazz-sinfonica-fazem-concerto-na-sala-sao-paulo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
     },
     {
       "id": "c3xygb",
