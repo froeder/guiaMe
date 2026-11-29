@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:20:31.480Z",
+  "updatedAt": "2026-11-29T15:22:33.550Z",
   "totalCount": 77,
   "sources": [
     "Veja SP",
@@ -714,28 +714,6 @@
       "featured": false
     },
     {
-      "id": "jqxqw2",
-      "title": "Horóscopo de hoje (24/11): Lua cheia em Gêmeos coloca as conversas no centro do dia",
-      "description": "Mensagens, contas e relações pedem atenção nesta terça-feira; confira as previsões",
-      "category": "gastronomia",
-      "date": "2026-11-24T08:00:01.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-24-11-Lua-cheia-em-Gemeos-coloca-as-conversas-no-centro-do-dia.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-11-lua-cheia-gemeos-conversas-centro-do-dia/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-11-lua-cheia-gemeos-conversas-centro-do-dia/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": false
-    },
-    {
       "id": "nq4ryi",
       "title": "Sandy e Junior anunciam seis shows em São Paulo em 2027; repertório terá músicas que nunca foram apresentadas ao vivo",
       "description": "Com o nome “Nada É Por Acaso”, residência artística acontece em julho, no Nubank Parque. Dupla acompanha sugestões dos fãs e prepara repertório especial para celebrar sua trajetória musical. Os fãs de Sandy e Junior já podem começar a contagem regressiva para o reencontro! A dupla fará seis shows em São Paulo, em julho de [&hellip;]",
@@ -1372,6 +1350,28 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "vasy7e",
+      "title": "Horóscopo de hoje (29/11): domingo com Lua em Leão pede prazer sem culpa",
+      "description": "A fase minguante ajuda a encerrar o mês e começar a semana com a cabeça descansada",
+      "category": "cultura",
+      "date": "2026-11-29T08:00:50.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-29-11-domingo-com-Lua-em-Leao-pede-prazer-sem-culpa.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-11-lua-leao-prazer-sem-culpa/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-11-lua-leao-prazer-sem-culpa/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
     },
     {
       "id": "5rhkgg",
