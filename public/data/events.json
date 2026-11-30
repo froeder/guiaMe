@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T15:22:33.550Z",
-  "totalCount": 77,
+  "updatedAt": "2026-11-30T18:53:11.268Z",
+  "totalCount": 74,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -9,138 +9,6 @@
     "Instituições SP"
   ],
   "events": [
-    {
-      "id": "70n0e2",
-      "title": "Festival do Acarajé e Camarão estreia no Parque CERET com pratos típicos deliciosos e entrada gratuita",
-      "description": "Com entrada grátis no Tatuapé neste fim de semana (14 e 15/11), evento reúne mais de 35 expositores, pratos típicos baianos, capoeira e espaço kids.",
-      "category": "infantil",
-      "date": "2026-11-09T18:26:16.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/acaraje-brasil-3-scaled.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/festival-do-acaraje-e-camarao-estreia-no-parque-ceret-com-pratos-tipicos-deliciosos-e-entrada-gratuita/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/festival-do-acaraje-e-camarao-estreia-no-parque-ceret-com-pratos-tipicos-deliciosos-e-entrada-gratuita/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "infantil"
-      ],
-      "featured": true
-    },
-    {
-      "id": "j2dmwm",
-      "title": "Festival da Consciência Negra traz shows gratuitos de Seu Jorge, Samba de Dandara, Os Prettos e mais ao Centro de SP",
-      "description": "Programação ocupa a Av. São João, Viaduto do Chá e Praça Dom José Gaspar com atrações gratuitas; festival terá mais de 300 atividades por toda a cidade.",
-      "category": "musica",
-      "date": "2026-11-10T13:33:25.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/festival-da-consciencia-negra.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/festival-da-consciencia-negra-traz-shows-gratuitos-de-seu-jorge-samba-de-dandara-os-prettos-e-mais-ao-centro-de-sp/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/festival-da-consciencia-negra-traz-shows-gratuitos-de-seu-jorge-samba-de-dandara-os-prettos-e-mais-ao-centro-de-sp/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "5478h7",
-      "title": "Cabaret da Cecília estreia na Consolação ocupando o histórico prédio da antiga Kilt",
-      "description": "Com capacidade para 500 pessoas, casa noturna abre na Rua Nestor Pestana com festas, jazz, performances drag, strip-tease e pole dance no Centro de SP.",
-      "category": "festa",
-      "date": "2026-11-10T13:57:08.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 25,
-      "isFree": false,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/ig-cdc-6.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/cabaret-da-cecilia-estreia-na-consolacao-ocupando-o-historico-predio-da-antiga-kilt/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/cabaret-da-cecilia-estreia-na-consolacao-ocupando-o-historico-predio-da-antiga-kilt/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "festa"
-      ],
-      "featured": false
-    },
-    {
-      "id": "fevedt",
-      "title": "CAIXA Cultural abre retrospectiva de Francisco Galeno com 70 obras e entrada gratuita",
-      "description": "Com curadoria de Paulo Herkenhoff, mostra na Praça da Sé reúne 70 obras, sala em homenagem a Niemeyer e a última tela pintada por Galeno até fevereiro.",
-      "category": "cinema",
-      "date": "2026-11-11T11:23:45.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/gemini-generated-image-7koka27koka27kok.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/caixa-cultural-abre-retrospectiva-de-francisco-galeno-com-70-obras-e-entrada-gratuita/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/caixa-cultural-abre-retrospectiva-de-francisco-galeno-com-70-obras-e-entrada-gratuita/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "cinema"
-      ],
-      "featured": true
-    },
-    {
-      "id": "k06x2x",
-      "title": "8º Festival Nicho ocupa espaços culturais de SP com cinema negro gratuito e premiado",
-      "description": "De 20 a 27/11, evento exibe clássicos e obras inéditas no CCSP, Cinemateca Brasileira, Museu das Favelas e Vão Livre do MASP com entrada franca em SP.",
-      "category": "exposicao",
-      "date": "2026-11-16T10:24:27.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/8o-festival-nicho-ocupa-espacos-culturais-de-sp-com-cinema-negro-gratuito-e-premiado.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/8o-festival-nicho-ocupa-espacos-culturais-de-sp-com-cinema-negro-gratuito-e-premiado/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/8o-festival-nicho-ocupa-espacos-culturais-de-sp-com-cinema-negro-gratuito-e-premiado/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "nko2ou",
-      "title": "Japan House São Paulo abre exposição gratuita sobre a história e o design dos pictogramas",
-      "description": "Já pensou como surgiram os emojis e placas que usamos todo dia? Mostra gratuita na Av. Paulista conta essa história com áreas interativas até 2027",
-      "category": "exposicao",
-      "date": "2026-11-16T10:48:51.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/pictograms-exhibition-photography-jeremie-souteyrat-japan-house-london-3.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/exposicao-pictogramas-japao-em-simbolos-japan-house-sao-paulo/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/exposicao-pictogramas-japao-em-simbolos-japan-house-sao-paulo/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
     {
       "id": "b5ajpz",
       "title": "Instituto Tomie Ohtake abre grande retrospectiva gratuita da artista em celebração aos seus 25 anos",
@@ -292,28 +160,6 @@
         "gratuito",
         "sp",
         "tecnologia"
-      ],
-      "featured": true
-    },
-    {
-      "id": "exxk7p",
-      "title": "12ª Mostra Mosfilm de Cinema Soviético e Russo chega à Cinemateca Brasileira com entrada gratuita",
-      "description": "Cinemateca recebe festival de cinema russo com 12 longas, projeção ao ar livre, música ao vivo e feira típica com entrada franca até 22 de novembro.",
-      "category": "musica",
-      "date": "2026-11-22T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/unnamed-2026-11-11t115632512.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/12a-mostra-mosfilm-de-cinema-sovietico-e-russo-chega-a-cinemateca-brasileira/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/12a-mostra-mosfilm-de-cinema-sovietico-e-russo-chega-a-cinemateca-brasileira/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "musica"
       ],
       "featured": true
     },
@@ -492,28 +338,6 @@
         "teatro"
       ],
       "featured": false
-    },
-    {
-      "id": "xiszh9",
-      "title": "Pinacoteca com crianças: roteiro para visitar em família",
-      "description": "Quem disse que museu de arte não é lugar de criança? Na Pinacoteca de São Paulo, os pequenos podem descobrir pinturas, explorar esculturas, brincar com formas e cores, participar de oficinas e até ajudar a transformar uma obra de arte. E o melhor: a entrada é gratuita para todas as pessoas aos sábados e no [&hellip;]",
-      "category": "infantil",
-      "date": "2026-11-23T20:03:40.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2021/03/spcriancas_passeios_pinacoteca.png",
-      "ticketUrl": "https://saopauloparacriancas.com.br/pinacoteca-com-criancas-2/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/pinacoteca-com-criancas-2/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": true
     },
     {
       "id": "fhi4f0",
@@ -734,116 +558,6 @@
         "sp"
       ],
       "featured": false
-    },
-    {
-      "id": "s7weo",
-      "title": "Vila Romana ganha nova casa cultural com shows, oficinas e café",
-      "description": "Espaço abre neste sábado (28) com apresentações de Danilo Moraes e Wandi Doratiotto; programação inclui teatro, dança, música e gastronomia",
-      "category": "musica",
-      "date": "2026-11-24T15:07:35.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Design-sem-nome-22.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/vila-romana-ganha-nova-casa-cultural-com-shows-oficinas-e-cafe/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/vila-romana-ganha-nova-casa-cultural-com-shows-oficinas-e-cafe/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "1f9xbt",
-      "title": "Bazar de Natal em prol de gatos terá brechó e presentes a partir de R$ 5 na Liberdade",
-      "description": "Evento gratuito acontece neste sábado (28), com gastronomia vegana, atrações infantis e produtos cuja renda ajuda gatos resgatados pela ONG",
-      "category": "gastronomia",
-      "date": "2026-11-24T19:32:54.000Z",
-      "location": "Liberdade",
-      "neighborhood": "Liberdade",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/06/LiberdadeGalvaoBuenoJoseCordeiroSPTuris.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/bazar-de-natal-em-prol-de-gatos-tera-brecho-e-presentes-a-partir-de-r-5-na-liberdade/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/bazar-de-natal-em-prol-de-gatos-tera-brecho-e-presentes-a-partir-de-r-5-na-liberdade/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": true
-    },
-    {
-      "id": "xsinjf",
-      "title": "Primavera Sound: saiba como chegar e voltar do festival de trem e metrô",
-      "description": "Linha 9-Esmeralda, que leva ao Autódromo de Interlagos, vai funcionar 24h nos dias de evento",
-      "category": "cultura",
-      "date": "2026-11-24T19:34:45.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/11/cropped-FABI7006.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/primavera-sound-saiba-como-chegar-e-voltar-do-festival-de-trem-e-metro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/primavera-sound-saiba-como-chegar-e-voltar-do-festival-de-trem-e-metro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "kfosda",
-      "title": "Horóscopo de hoje (25/11): Marte entra em Virgem à noite e muda o ritmo das próximas semanas",
-      "description": "A quarta-feira é ideal para fechar conversas pendentes e filtrar o excesso de informação",
-      "category": "exposicao",
-      "date": "2026-11-25T08:00:07.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-25-11-Marte-entra-em-Virgem-a-noite-e-muda-o-ritmo-das-proximas-semanas.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-25-11-marte-virgem-muda-ritmo-proximas-semanas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-25-11-marte-virgem-muda-ritmo-proximas-semanas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "vt36fe",
-      "title": "Turnê de Sandy e Junior: o que se sabe sobre o retorno da dupla aos palcos",
-      "description": "Irmãos confirmam 6 shows no Nubank Parque, em julho de 2027; pré-venda de ingressos começa na terça (1º)",
-      "category": "musica",
-      "date": "2026-11-25T15:21:33.000Z",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2019/08/8-frf_2081.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/turne-de-sandy-e-junior-o-que-se-sabe-sobre-o-retorno-da-dupla-aos-palcos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/turne-de-sandy-e-junior-o-que-se-sabe-sobre-o-retorno-da-dupla-aos-palcos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
     },
     {
       "id": "jqwztp",
@@ -1440,6 +1154,28 @@
       "featured": true
     },
     {
+      "id": "z32lg5",
+      "title": "Horóscopo de hoje (30/11): o último dia de novembro pede agenda em ordem",
+      "description": "Disposição de sobra e pouca paciência para enrolação; veja como aproveitar a segunda-feira",
+      "category": "gastronomia",
+      "date": "2026-11-30T08:00:01.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-30-11-o-ultimo-dia-de-novembro-pede-agenda-em-ordem.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-30-11-agenda-em-ordem/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-30-11-agenda-em-ordem/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
       "id": "z7vg7s",
       "title": "Pedro Andrade viaja do Amazonas a Grasse em série sobre os bastidores dos perfumes da Natura",
       "description": "‘Rota Perfumada’ tem 12 episódios, estreia em 30 de novembro e passa por França, Estados Unidos, Bulgária e México atrás da origem dos aromas",
@@ -1453,28 +1189,6 @@
       "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/pedro-andrade-viaja-do-amazonas-a-grasse-em-serie-sobre-os-bastidores-dos-perfumes-da-natura/",
       "source": "Veja SP",
       "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/pedro-andrade-viaja-do-amazonas-a-grasse-em-serie-sobre-os-bastidores-dos-perfumes-da-natura/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "rlbm0a",
-      "title": "Zoológico de São Paulo oferece meia-entrada para todos em compras até 30 de novembro",
-      "description": "Ingresso antecipado cai de R$ 89,90 para R$ 69,90 e pode ser usado em dezembro; Simba Safari tem o mesmo valor e Jardim Botânico sai por R$ 19,90",
-      "category": "cultura",
-      "date": "2026-11-30T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2020/10/46756953414_fc9111b470_o.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/zoologico-de-sao-paulo-oferece-meia-entrada-para-todos-em-compras-ate-30-de-novembro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/zoologico-de-sao-paulo-oferece-meia-entrada-para-todos-em-compras-ate-30-de-novembro/",
       "tags": [
         "vejasp",
         "cultura",
@@ -1506,6 +1220,204 @@
       "featured": false
     },
     {
+      "id": "kdl8fy",
+      "title": "‘A Caixa Preta’: espetáculo multimídia de Janaina Leite transforma plateia em parte do jogo no Centro de SP",
+      "description": "Inspirada em “A Invenção de Morel” e registros aéreos reais, nova montagem multimídia investiga tecnologia, memória e vida após a morte em SP.",
+      "category": "teatro",
+      "date": "2026-11-30T10:38:01.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/image-31.jpeg",
+      "ticketUrl": "https://catracalivre.com.br/gira/a-caixa-preta-espetaculo-multimidia-de-janaina-leite-instituto-capobianco/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/a-caixa-preta-espetaculo-multimidia-de-janaina-leite-instituto-capobianco/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fcggg1",
+      "title": "Morre, aos 84 anos, Pádua Moreira, a voz de Darth Vader e outros personagens no Brasil",
+      "description": "Ator e diretor acumulou mais de cinco décadas de carreira e marcou época com vozes em ‘Star Wars’, ‘O Rei Leão’, ‘Toy Story 3’ e ‘Frozen’",
+      "category": "cultura",
+      "date": "2026-11-30T11:35:31.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/SaveClip.App_936712172_18382361800211260_9014332042239131256_n.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/morre-aos-84-anos-padua-moreira-a-voz-de-darth-vader-e-outros-personagens-no-brasil/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/morre-aos-84-anos-padua-moreira-a-voz-de-darth-vader-e-outros-personagens-no-brasil/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "22jcy5",
+      "title": "Ônibus iluminados de Natal circulam por São Paulo; veja horários, rotas e como participar",
+      "description": "Linha especial funciona diariamente até janeiro, enquanto 200 ônibus iluminados fazem passeios gratuitos aos finais de semana",
+      "category": "cultura",
+      "date": "2026-11-30T14:24:49.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/12/79803617-1270802359784865-653143940219797504-n.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/onibus-iluminados-de-natal-circulam-por-sao-paulo-veja-horarios-rotas-e-como-participar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/onibus-iluminados-de-natal-circulam-por-sao-paulo-veja-horarios-rotas-e-como-participar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ponnrg",
+      "title": "Teatro Oficina celebra Denise Assunção e Lina Bo Bardi com programação especial neste sábado",
+      "description": "Com entrada no esquema pague quanto puder, evento “Memória em Festa” ocupa o Bixiga no dia 5/12 com leituras, música, performances e figurinos raros.",
+      "category": "festa",
+      "date": "2026-11-30T14:25:27.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/montagem-denise-assuncao-e-lina-bo-bardi-mauricio-shirakawa-henri-ballot-scaled.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/teatro-oficina-celebra-denise-assuncao-e-lina-bo-bardi-com-programacao-especial-neste-sabado/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/teatro-oficina-celebra-denise-assuncao-e-lina-bo-bardi-com-programacao-especial-neste-sabado/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dsmzo6",
+      "title": "Natal Iluminado 2026 tem atrações gratuitas em SP; veja onde visitar",
+      "description": "Programação inclui cinema ao ar livre e pista de patinação",
+      "category": "tecnologia",
+      "date": "2026-11-30T14:26:12.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/SLIDER-ABERTURA-NATAL.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-2026-tem-atracoes-gratuitas-em-sp-veja-onde-visitar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-2026-tem-atracoes-gratuitas-em-sp-veja-onde-visitar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "tecnologia"
+      ],
+      "featured": true
+    },
+    {
+      "id": "qxvk9x",
+      "title": "Quanto custa tirar foto e pegar autógrafo com astros internacionais na CCXP26?",
+      "description": "Evento começa nesta quarta-feira (2); ingressos para as sessões de fotos e assinaturas variam de R$ 300,00 a R$ 1 320,00",
+      "category": "gastronomia",
+      "date": "2026-11-30T14:37:44.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/IHF_CCXP25_05-12-25_PALCO-THUNDER_@amnndamelo-2477.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quanto-custa-tirar-foto-e-pegar-autografo-com-astros-internacionais-na-ccxp26/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quanto-custa-tirar-foto-e-pegar-autografo-com-astros-internacionais-na-ccxp26/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "e75qu9",
+      "title": "Mooca Plaza Shopping terá sessões de fotos grátis com Anna e Elsa, de Frozen",
+      "description": "Encontro gratuito será na quarta (2) e na quinta (3), na Vila Prudente, com pulseiras limitadas e distribuídas por ordem de chegada",
+      "category": "cultura",
+      "date": "2026-11-30T15:11:34.000Z",
+      "location": "Mooca",
+      "neighborhood": "Mooca",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Natal-Mooca-Plaza-Shopping_Creditos-divulgacao-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mooca-plaza-shopping-tera-sessoes-de-fotos-gratis-com-anna-e-elsa-de-frozen/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mooca-plaza-shopping-tera-sessoes-de-fotos-gratis-com-anna-e-elsa-de-frozen/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "2br0oh",
+      "title": "Documentário resgata história de Madrinha Eunice, pioneira do samba paulistano",
+      "description": "Produção será lançada em 2 de dezembro, Dia Nacional do Samba; na mesma data, um mural homenageará a fundadora da Lavapés",
+      "category": "musica",
+      "date": "2026-12-02T10:00:00",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-14.19.52-1.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-madrinha-eunice-resgata-historia-samba-paulistano/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-madrinha-eunice-resgata-historia-samba-paulistano/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "vrs283",
+      "title": "Festival 2026 Em Cena leva 23 espetáculos gratuitos com Taís Araujo e Drica Moraes a teatros de SP",
+      "description": "De 2 a 20 de dezembro, 23 espetáculos de teatro, dança e circo ocupam cinco teatros municipais de São Paulo com entrada gratuita",
+      "category": "teatro",
+      "date": "2026-12-02T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/unnamed-93.png",
+      "ticketUrl": "https://catracalivre.com.br/gira/festival-2026-em-cena-leva-23-espetaculos-gratuitos-com-tais-araujo-e-drica-moraes-a-teatros-de-sp/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/festival-2026-em-cena-leva-23-espetaculos-gratuitos-com-tais-araujo-e-drica-moraes-a-teatros-de-sp/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "teatro"
+      ],
+      "featured": true
+    },
+    {
       "id": "j9imvy",
       "title": "Natal Solidário homenageia Milton Nascimento no Teatro Sérgio Cardoso",
       "description": "Com elenco que reúne Joanna, Lucinha Lins e Orquestra Sinfônica Villa-Lobos, espetáculo ocorre dia 3 de dezembro, com renda para o Hospital Cruz Verde",
@@ -1526,6 +1438,28 @@
         "musica"
       ],
       "featured": true
+    },
+    {
+      "id": "kmhjx",
+      "title": "Kombi movida a luz das estrelas guia espetáculo de Natal solidário no Arsenal da Esperança",
+      "description": "De 3 a 6 de dezembro, peça circense “Josefina: A incrível máquina dos sonhos” reúne moradores acolhidos, músicos e artistas com entrada solidária.",
+      "category": "teatro",
+      "date": "2026-12-03T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/gemini-generated-image-qd2c48qd2c48qd2c.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/acolhidos-pelo-arsenal-da-esperanca-protagonizam-espetaculo-de-natal-gratuito-na-mooca/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/acolhidos-pelo-arsenal-da-esperanca-protagonizam-espetaculo-de-natal-gratuito-na-mooca/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
     },
     {
       "id": "jkf435",
@@ -1638,6 +1572,28 @@
       "featured": false
     },
     {
+      "id": "94wrx4",
+      "title": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita",
+      "description": "Curupira, Saci-Pererê, Iara, Boto Cor-de-Rosa, Boitatá, Cuca e Mula sem Cabeça são alguns dos personagens que ganham cenários especiais na Expo Atlântica – Além das Lendas, exposição gratuita que acontece no Parque Jardim da Luz, no Bom Retiro, região central de São Paulo. A mostra fica em cartaz até 13 de dezembro de 2026 e [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-13T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/sp_criancas_passeios_lenda_jardim_da_luz.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/expo-atlantica-jd-da-luz-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/expo-atlantica-jd-da-luz-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
       "id": "wipc2y",
       "title": "Emicida e Brasil Jazz Sinfônica fazem concerto na Sala São Paulo",
       "description": "Apresentação no dia 14 de dezembro encerra a temporada 2026 da orquestra com arranjos sinfônicos para o álbum premiado no Grammy Latino",
@@ -1656,28 +1612,6 @@
         "cultura",
         "sp",
         "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "c3xygb",
-      "title": "Festival Em Cena 2026 reúne 68 sessões gratuitas com Taís Araujo, Eduardo Moscovis e Drica Moraes",
-      "description": "A maratona cultural traz 23 espetáculos de teatro distribuídos por palcos municipais da capital entre 2 e 20 de dezembro",
-      "category": "teatro",
-      "date": "2026-12-20T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/06/20260625_reforma_melhorias_teatro_joao_caetano_RP-11.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-em-cena-2026-reune-68-sessoes-gratuitas-com-tais-araujo-eduardo-moscovis-e-drica-moraes/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-em-cena-2026-reune-68-sessoes-gratuitas-com-tais-araujo-eduardo-moscovis-e-drica-moraes/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "teatro"
       ],
       "featured": true
     },
