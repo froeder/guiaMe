@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T01:53:06.366Z",
-  "totalCount": 28,
+  "updatedAt": "2026-12-03T06:48:51.560Z",
+  "totalCount": 37,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -318,6 +318,28 @@
       "featured": false
     },
     {
+      "id": "fjmjbj",
+      "title": "Horóscopo de hoje (02/12): Lua muda para Libra e a noite fica mais leve",
+      "description": "Expediente produtivo de dia e noite sociável; saiba como aproveitar os dois momentos",
+      "category": "cultura",
+      "date": "2026-12-02T08:00:57.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-02-12-Lua-muda-para-Libra-e-a-noite-fica-mais-leve.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-02-12-lua-libra-noite-leve/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-02-12-lua-libra-noite-leve/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "2br0oh",
       "title": "Documentário resgata história de Madrinha Eunice, pioneira do samba paulistano",
       "description": "Produção será lançada em 2 de dezembro, Dia Nacional do Samba; na mesma data, um mural homenageará a fundadora da Lavapés",
@@ -358,6 +380,138 @@
         "gratuito",
         "sp",
         "teatro"
+      ],
+      "featured": true
+    },
+    {
+      "id": "a51ulq",
+      "title": "Crianças aprendem sobre dinheiro brincando de feira no Museu da Bolsa, em São Paulo",
+      "description": "Atividade gratuita apresenta conceitos de educação financeira de forma lúdica, com simulação de compras, escolhas e negociações Como explicar às crianças a diferença entre vontade e necessidade? Uma feira de brincadeira pode ser um bom começo para essa conversa. No Museu da Bolsa do Brasil (MUB3), no Centro Histórico de São Paulo, a atividade Primeira [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-02T12:38:51.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_juca_-5.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/museu-da-bolsa-programacao/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/museu-da-bolsa-programacao/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "9nasm8",
+      "title": "Saída fotográfica na Avenida Paulista homenageia Martin Parr neste domingo (6)",
+      "description": "Guiada pelo curador João Kulcsár, caminhada integra a programação da mostra ‘Mundo Pequeno’, na FIESP, e marca um ano da morte do fotógrafo britânico",
+      "category": "tecnologia",
+      "date": "2026-12-02T14:11:16.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/image-5.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/saida-fotografica-na-avenida-paulista-homenageia-martin-parr-neste-domingo-6/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/saida-fotografica-na-avenida-paulista-homenageia-martin-parr-neste-domingo-6/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "tecnologia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mklql",
+      "title": "Natal em SP: passeio gratuito percorre ruas iluminadas do centro",
+      "description": "Vai de Roteiro tem caminhada guiada de 2,4 km por 14 pontos turísticos",
+      "category": "cultura",
+      "date": "2026-12-02T14:26:46.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/SLIDER-ABERTURA-NATAL.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sp-passeio-gratuito-percorre-ruas-iluminadas-do-centro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sp-passeio-gratuito-percorre-ruas-iluminadas-do-centro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "81c9bm",
+      "title": "Milton Nascimento será homenageado em concerto de Natal em São Paulo",
+      "description": "Nesta quinta (3), Teatro Sérgio Cardoso recebe orquestra, coro e convidados como Joanna e Lucinha Lins; renda vai para o Hospital Cruz Verde",
+      "category": "musica",
+      "date": "2026-12-02T14:58:49.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/11/304875078_172532918630791_3832755372167150912_n.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/milton-nascimento-homenagem-concerto-natal-sao-paulo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/milton-nascimento-homenagem-concerto-natal-sao-paulo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "9u0y26",
+      "title": "Quem é MC Ryan SP, que lidera ranking do Spotify e supera sertanejo no Brasil",
+      "description": "MC Ryan SP ultrapassa artistas do sertanejo, domina o ranking do Spotify no Brasil e se destaca entre as músicas mais reproduzidas de 2026",
+      "category": "musica",
+      "date": "2026-12-02T17:24:58.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-27.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mc-ryan-sp-que-lidera-ranking-do-spotify-e-supera-sertanejo-no-brasil/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mc-ryan-sp-que-lidera-ranking-do-spotify-e-supera-sertanejo-no-brasil/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "aai8bk",
+      "title": "Festival gratuito de circo ocupa o centro de São Paulo em dezembro",
+      "description": "Palhapalooza reúne espetáculos de palhaçaria, cortejos musicais, oficinas e debates entre os dias 7 e 13",
+      "category": "musica",
+      "date": "2026-12-02T19:04:09.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Caravana-Jazz-@arianeartioli-05.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-gratuito-de-circo-ocupa-o-centro-de-sao-paulo-em-dezembro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-gratuito-de-circo-ocupa-o-centro-de-sao-paulo-em-dezembro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
       ],
       "featured": true
     },
@@ -428,6 +582,28 @@
       "featured": false
     },
     {
+      "id": "rbpbhh",
+      "title": "Casa de Natal do Boticário estreia no Parque Villa-Lobos com experiências gratuitas e coral",
+      "description": "Espaço de 300 m² abre ao público em 4 de dezembro e oferece cartões-postais personalizados, apresentações musicais e uma loja especial da marca",
+      "category": "musica",
+      "date": "2026-12-04T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/estreia-da-casa-de-natal-do-boticario-ao-parque-villa-lobos-conta-com-atracao-musical-surpresa-e-cartao-postal-exclusivo-1.png",
+      "ticketUrl": "https://catracalivre.com.br/gira/casa-de-natal-do-boticario-estreia-no-parque-villa-lobos-com-experiencias-gratuitas-e-coral/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/casa-de-natal-do-boticario-estreia-no-parque-villa-lobos-com-experiencias-gratuitas-e-coral/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
       "id": "hdcxt",
       "title": "Palhapalooza 2026 leva sete dias de espetáculos, cortejos e oficinas gratuitas de circo ao Centro de SP",
       "description": "De 7 a 13 de dezembro, festival gratuito ocupa a Galeria Olido e a rua com números circenses, cabaré, oficinas e debates com intérprete de Libras.",
@@ -446,6 +622,28 @@
         "gratuito",
         "sp",
         "teatro"
+      ],
+      "featured": true
+    },
+    {
+      "id": "767270",
+      "title": "Prédio histórico de SP recebe oficinas gratuitas de bordado de Natal",
+      "description": "Atividades acontecem no Arquivo Histórico Municipal, no Bom Retiro, nos dias 5 e 9 de dezembro; saiba como participar",
+      "category": "cultura",
+      "date": "2026-12-09T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/09/AHM_EDIFICIO_RAMOS_AZEVEDO-divulgacao.JPG.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/predio-historico-de-sp-recebe-oficinas-gratuitas-de-bordado-de-natal/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/predio-historico-de-sp-recebe-oficinas-gratuitas-de-bordado-de-natal/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
       ],
       "featured": true
     },
