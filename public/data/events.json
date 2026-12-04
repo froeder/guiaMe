@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T06:48:51.560Z",
-  "totalCount": 37,
+  "updatedAt": "2026-12-04T14:36:45.952Z",
+  "totalCount": 53,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -340,28 +340,6 @@
       "featured": false
     },
     {
-      "id": "2br0oh",
-      "title": "Documentário resgata história de Madrinha Eunice, pioneira do samba paulistano",
-      "description": "Produção será lançada em 2 de dezembro, Dia Nacional do Samba; na mesma data, um mural homenageará a fundadora da Lavapés",
-      "category": "musica",
-      "date": "2026-12-02T10:00:00",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-14.19.52-1.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-madrinha-eunice-resgata-historia-samba-paulistano/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-madrinha-eunice-resgata-historia-samba-paulistano/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
       "id": "vrs283",
       "title": "Festival 2026 Em Cena leva 23 espetáculos gratuitos com Taís Araujo e Drica Moraes a teatros de SP",
       "description": "De 2 a 20 de dezembro, 23 espetáculos de teatro, dança e circo ocupam cinco teatros municipais de São Paulo com entrada gratuita",
@@ -516,22 +494,44 @@
       "featured": true
     },
     {
-      "id": "j9imvy",
-      "title": "Natal Solidário homenageia Milton Nascimento no Teatro Sérgio Cardoso",
-      "description": "Com elenco que reúne Joanna, Lucinha Lins e Orquestra Sinfônica Villa-Lobos, espetáculo ocorre dia 3 de dezembro, com renda para o Hospital Cruz Verde",
-      "category": "musica",
-      "date": "2026-12-03T10:00:00",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
+      "id": "uecm1s",
+      "title": "Horóscopo de hoje (03/12): Lua em Libra favorece acordos, pazes e boas conversas",
+      "description": "Gentileza no tom e capricho nos detalhes fazem diferença nesta quinta-feira",
+      "category": "gastronomia",
+      "date": "2026-12-03T08:00:45.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
       "price": 30,
       "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/11/304875078_172532918630791_3832755372167150912_n.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-solidario-homenageia-milton-nascimento-no-teatro-sergio-cardoso/",
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-03-12-Lua-em-Libra-favorece-acordos-pazes-e-boas-conversas.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-03-12-lua-libra-favorece-acordos-pazes-conversas/",
       "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-solidario-homenageia-milton-nascimento-no-teatro-sergio-cardoso/",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-03-12-lua-libra-favorece-acordos-pazes-conversas/",
       "tags": [
         "vejasp",
         "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ypwkux",
+      "title": "‘Natal dos Sentidos’ leva mais de 90 atrações gratuitas e experiências sensoriais ao Bom Retiro",
+      "description": "De 3 a 13 de dezembro, Complexo Cultural Oswald de Andrade reúne exposições táteis, realidade virtual, show no escuro, corais e workshops super legais",
+      "category": "musica",
+      "date": "2026-12-03T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/20261130-natal-dos-sentidos-13-scaled.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/natal-dos-sentidos-leva-mais-de-90-atracoes-gratuitas-e-experiencias-sensoriais-ao-bom-retiro/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/natal-dos-sentidos-leva-mais-de-90-atracoes-gratuitas-e-experiencias-sensoriais-ao-bom-retiro/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
         "sp",
         "musica"
       ],
@@ -580,6 +580,292 @@
         "sp"
       ],
       "featured": false
+    },
+    {
+      "id": "c8thx4",
+      "title": "Lençóis Maranhenses: quando ir e o que fazer em Atins e Santo Amaro",
+      "description": "Roteiro inclui caiaque, banhos de lagoa e jantar nas dunas; lagoas costumam estar mais cheias entre junho e agosto",
+      "category": "cultura",
+      "date": "2026-12-03T10:00:27.000Z",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/OIA-Casa-Lencois-dune-experience-_-Photo_-Ruy-Teixeira2.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/lencois-maranhenses-quando-ir-atins-santo-amaro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/lencois-maranhenses-quando-ir-atins-santo-amaro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vlglew",
+      "title": "Trem da Alegria reúne gerações em show de 40 anos em São Paulo",
+      "description": "Em 1986, bastava a guitarra de “He-Man” tocar no rádio para muita criança brasileira largar o que estava fazendo e erguer uma espada imaginária no meio da sala (eu mesma fiz isso muitas vezes!). Quarenta anos depois, essas crianças são pais e mães, e a música volta ao palco em São Paulo no domingo, 27 [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-03T15:16:52.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_trem_da_alegria_credhttps___www.instagram.com_tremdaalegria_oficial_-1.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/trem-da-alegria-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/trem-da-alegria-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "w2udmz",
+      "title": "Sesi anuncia shows grátis com Tássia Reis, MPB4, Mariana Aydar e Paula Lima",
+      "description": "Agenda de dezembro tem ainda MPB4, Mariana Aydar e Paula Lima no interior; veja datas, locais e como reservar os ingressos",
+      "category": "musica",
+      "date": "2026-12-03T17:18:41.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/11/ETERNO-5-X-0-57.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sesi-shows-gratis-tony-tornado-cordel-do-fogo-encantado-tassia-reis/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sesi-shows-gratis-tony-tornado-cordel-do-fogo-encantado-tassia-reis/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mfv1oe",
+      "title": "Popó enfrenta dois irmãos em luta inédita neste sábado (5), em Guarulhos",
+      "description": "O tetracampeão mundial de boxe enfrentará os irmãos gêmeos e influenciadores Willou e Watson, com possibilidade de três atletas no ringue ao mesmo tempo",
+      "category": "musica",
+      "date": "2026-12-03T17:50:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-29.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/popo-luta-contra-dois-irmaos-guarulhos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/popo-luta-contra-dois-irmaos-guarulhos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "c9v114",
+      "title": "Zai Patacho oferece hospedagem de luxo à beira-mar em Alagoas",
+      "description": "Destino no litoral norte de Alagoas atrai viajantes em busca de praias tranquilas e passeios pelo mar",
+      "category": "cultura",
+      "date": "2026-12-03T18:00:52.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Zai-Patacho_Piscinas-Naturais-Praia-do-Patacho_Cred-DGM-Performance.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/zai-patacho-oferece-hospedagem-de-luxo-a-beira-mar-em-alagoas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/zai-patacho-oferece-hospedagem-de-luxo-a-beira-mar-em-alagoas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "k1j5qo",
+      "title": "Cinemateca Brasileira exibe de graça filmes restaurados de Glauber Rocha",
+      "description": "Mostra gratuita vai até domingo (6), com pré-estreia de ‘História do Brasil’ em 4K, sessão de ‘Deus e o Diabo na Terra do Sol’ e debates sobre restauro",
+      "category": "cinema",
+      "date": "2026-12-03T18:33:34.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/AMAZONAS-AMAZONAS-1966-_-02.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/cinemateca-filmes-restaurados-glauber-rocha-gratis/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/cinemateca-filmes-restaurados-glauber-rocha-gratis/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cinema"
+      ],
+      "featured": true
+    },
+    {
+      "id": "h52xn7",
+      "title": "Casa Marambaia combina luxo e gastronomia na Serra Fluminense",
+      "description": "Jardim projetado por Burle Marx é um dos destaques da propriedade, que convida visitantes a conhecer a paisagem",
+      "category": "gastronomia",
+      "date": "2026-12-04T07:00:56.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Casa-Marambaia_Externa_Credtio-Paula-Giolito-3.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/casa-marambaia-combina-luxo-e-gastronomia-na-serra-fluminense/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/casa-marambaia-combina-luxo-e-gastronomia-na-serra-fluminense/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "p82mxx",
+      "title": "Férias de verão: 8 destinos no Brasil para relaxar, explorar a natureza e comer bem",
+      "description": "De praias paradisíacas a refúgios na natureza e hotéis charmosos, selecionamos locais para aproveitar o verão com sol, boa gastronomia e lindas paisagens",
+      "category": "gastronomia",
+      "date": "2026-12-04T08:00:00.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/IMG_9786-1-1.JPEG.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-de-verao-8-destinos-no-brasil-para-relaxar-explorar-a-natureza-e-comer-bem/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-de-verao-8-destinos-no-brasil-para-relaxar-explorar-a-natureza-e-comer-bem/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bf4k55",
+      "title": "O que fazer em Camburi: praias, trilhas e dicas gastronômicas",
+      "description": "Sem sair do estado, o refúgio em São Sebastião combina gastronomia de qualidade, Mata Atlântica preservada e passeios de barco por ilhas próximas",
+      "category": "gastronomia",
+      "date": "2026-12-04T08:00:25.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/IMG_1326-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/camburi-dicas-litoral-guia-roteiro-turismo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/camburi-dicas-litoral-guia-roteiro-turismo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "wod10d",
+      "title": "Horóscopo de hoje (04/12): Vênus entra em Escorpião e deixa o amor e o dinheiro mais intensos",
+      "description": "Nas próximas semanas, vínculos mais profundos e escolhas feitas com convicção ganham força",
+      "category": "cultura",
+      "date": "2026-12-04T08:00:30.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-04-12-Venus-entra-em-escorpiao-e-deixa-o-amor-e-o-dinheiro-mais-intensos.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-04-12-venus-escorpiao-amor-dinheiro-intensos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-04-12-venus-escorpiao-amor-dinheiro-intensos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "yw56vw",
+      "title": "Pousada Capim Santo completa 40 anos em Trancoso",
+      "description": "Criada por Sandra Marques e Fernando Leite e tocada hoje ao lado dos filhos Morena e Marcel, a propriedade no Quadrado celebra quatro décadas em janeiro",
+      "category": "cultura",
+      "date": "2026-12-04T08:00:38.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/21_IMG_4098_ret.jpg_4113f8.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/pousada-capim-santo-completa-40-anos-em-trancoso/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/pousada-capim-santo-completa-40-anos-em-trancoso/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lfdflf",
+      "title": "Sesc tem passeios para crianças em janeiro com visitas a museus, natureza e experiências culturais",
+      "description": "As férias escolares podem ser uma oportunidade para conhecer lugares novos e aprender fora da sala de aula. Em janeiro de 2027, o Sesc São Paulo preparou uma programação de passeios para crianças e famílias pelo projeto Oba! Bora Passear!, que reúne atividades de Turismo Social com visitas a museus, experiências na natureza, brincadeiras e [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-04T09:24:14.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_Mundo_das_criancas_creddivulgacaosesc_.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/sesc-passeios-ferias-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/sesc-passeios-ferias-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "b3yh5b",
+      "title": "10 passeios para fazer em São Paulo neste fim de semana (4 a 6/12)",
+      "description": "Primavera Sound, CCXP, encontro gratuito com Roger Federer, feira de Natal alemã e exposições estão entre os destaques da programação",
+      "category": "exposicao",
+      "date": "2026-12-04T09:44:34.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Museu_imigracao.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/10-passeios-para-fazer-em-sao-paulo-neste-fim-de-semana-4-a-6-12/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/10-passeios-para-fazer-em-sao-paulo-neste-fim-de-semana-4-a-6-12/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
     },
     {
       "id": "rbpbhh",
@@ -714,6 +1000,50 @@
       "featured": false
     },
     {
+      "id": "o1xddp",
+      "title": "Caça ao tesouro do Manual do Mundo terá atividade gratuita na Avenida Paulista",
+      "description": "Inspirada no livro “Vinte mil léguas submarinas”, de Júlio Verne, a brincadeira acontece em 12 de dezembro e terá 500 passaportes gratuitos. O Manual do Mundo promove, no dia 12 de dezembro de 2026, sua primeira Caça ao Tesouro em São Paulo. A atividade começa às 9h, na livraria Estante Virtual, no Conjunto Nacional, e [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-12T10:00:00",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_caca_ao_tesouro_01.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/caca-ao-tesouro-na-avenida-paulista/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/caca-ao-tesouro-na-avenida-paulista/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "dz00m5",
+      "title": "Slowkids leva brincadeiras indígenas e africanas ao Horto Florestal em evento gratuito",
+      "description": "Encontro acontece em 12 de dezembro e reúne oficinas, contação de histórias, música, exposição e atividades inclusivas para crianças. As crianças poderão conhecer brincadeiras de diferentes culturas, explorar elementos da natureza e participar de atividades ao ar livre no Origens do Brincar, nova fase do projeto Slowkids. O encontro gratuito será realizado no sábado, 12 [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-12T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_Lupa_Slowkids_Lucian_Borgescredito.png",
+      "ticketUrl": "https://saopauloparacriancas.com.br/slowkids-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/slowkids-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
       "id": "94wrx4",
       "title": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita",
       "description": "Curupira, Saci-Pererê, Iara, Boto Cor-de-Rosa, Boitatá, Cuca e Mula sem Cabeça são alguns dos personagens que ganham cenários especiais na Expo Atlântica – Além das Lendas, exposição gratuita que acontece no Parque Jardim da Luz, no Bom Retiro, região central de São Paulo. A mostra fica em cartaz até 13 de dezembro de 2026 e [&hellip;]",
@@ -736,26 +1066,26 @@
       "featured": true
     },
     {
-      "id": "wipc2y",
-      "title": "Emicida e Brasil Jazz Sinfônica fazem concerto na Sala São Paulo",
-      "description": "Apresentação no dia 14 de dezembro encerra a temporada 2026 da orquestra com arranjos sinfônicos para o álbum premiado no Grammy Latino",
-      "category": "musica",
-      "date": "2026-12-14T10:00:00",
+      "id": "amjzv0",
+      "title": "Mural SP: Glauco Rodrigues",
+      "description": "Obra do artista está em cartaz na Galatea até 19 de dezembro",
+      "category": "cultura",
+      "date": "2026-12-19T10:00:00",
       "location": "São Paulo",
       "neighborhood": "São Paulo",
       "price": 30,
       "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/jaz_sinfonica.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/emicida-e-brasil-jazz-sinfonica-fazem-concerto-na-sala-sao-paulo/",
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-21-at-20.17.26.jpeg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-glauco-rodrigues/",
       "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/emicida-e-brasil-jazz-sinfonica-fazem-concerto-na-sala-sao-paulo/",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-glauco-rodrigues/",
       "tags": [
         "vejasp",
         "cultura",
         "sp",
-        "musica"
+        "cultura"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "lj1vg2",
@@ -776,6 +1106,28 @@
         "familia",
         "criancas",
         "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "e3f5c8",
+      "title": "Baile de pré-Carnaval da Rádio Eldorado reúne show inédito de Criolo, Fabiana Cozza e Samuca e a Selva",
+      "description": "Com repertório exclusivo para a pista, Baile de Carnaval Eldorado acontece em 23 de janeiro de 2027 na Liberdade, no Centro de São Paulo.",
+      "category": "festa",
+      "date": "2027-01-23T10:00:00",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/baile-de-pre-carnaval-da-radio-eldorado-reune-show-inedito-de-criolo-fabiana-cozza-e-samuca-e-a-sel.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/baile-de-pre-carnaval-da-radio-eldorado-reune-show-inedito-de-criolo-fabiana-cozza-e-samuca-e-a-selva/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/baile-de-pre-carnaval-da-radio-eldorado-reune-show-inedito-de-criolo-fabiana-cozza-e-samuca-e-a-selva/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "festa"
       ],
       "featured": false
     },
