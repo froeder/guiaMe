@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T14:36:45.952Z",
-  "totalCount": 53,
+  "updatedAt": "2026-12-05T15:26:44.222Z",
+  "totalCount": 57,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -9,72 +9,6 @@
     "Instituições SP"
   ],
   "events": [
-    {
-      "id": "z1prvn",
-      "title": "Horóscopo de hoje (01/12): o que levar e o que deixar para trás em 2026",
-      "description": "A Lua chega ao quarto minguante em Virgem e favorece revisões e balanços",
-      "category": "cultura",
-      "date": "2026-12-01T08:00:45.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-01-12-o-que-levar-e-o-que-deixar-para-tras-em-2026.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-01-12-o-que-levar-deixar-2026/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-01-12-o-que-levar-deixar-2026/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "dmmefr",
-      "title": "Gina Garcia faz show em tributo a Gal Costa no Blue Note SP",
-      "description": "‘Gina Canta Gal’ será apresentado neste domingo (6), na Avenida Paulista, com músicas como ‘Baby’ e ‘Força Estranha’",
-      "category": "musica",
-      "date": "2026-12-01T10:51:18.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/GINA-GARCIA_00.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/gina-garcia-faz-show-em-tributo-a-gal-costa-no-blue-note-sp/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/gina-garcia-faz-show-em-tributo-a-gal-costa-no-blue-note-sp/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "rqa2vn",
-      "title": "Raros filhotes de sagui ameaçado de extinção chegam ao interior de SP; veja fotos",
-      "description": "Apelidada carinhosamente de “sagui-caveirinha”, a espécie ganhou dois novos integrantes em Araçoiaba da Serra",
-      "category": "cultura",
-      "date": "2026-12-01T12:45:50.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/saguizinho.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/raros-filhotes-de-sagui-ameacado-de-extincao-chegam-ao-interior-de-sp-veja-fotos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/raros-filhotes-de-sagui-ameacado-de-extincao-chegam-ao-interior-de-sp-veja-fotos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
     {
       "id": "blv7si",
       "title": "Sandy &#038; Junior: pré-venda esgota em 1h30; veja quando abrem a nova venda de ingressos",
@@ -98,50 +32,6 @@
       "featured": false
     },
     {
-      "id": "exydfz",
-      "title": "São Paulo terá feira esotérica com mais de 300 expositores",
-      "description": "Evento voltado ao mercado holístico e de autoconhecimento acontece nos dias 12 e 13, na Zona Sul da capital",
-      "category": "gastronomia",
-      "date": "2026-12-01T13:46:19.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Mystic.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mystic-fair-sao-paulo-expo/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mystic-fair-sao-paulo-expo/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": false
-    },
-    {
-      "id": "dchocc",
-      "title": "João Carlos Martins rege concerto grátis no Teatro Faap",
-      "description": "Maestro se apresenta com a Bachiana Filarmônica Sesi-SP na segunda (7), em Higienópolis; veja o repertório e como retirar os ingressos",
-      "category": "musica",
-      "date": "2026-12-01T14:40:41.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Maestro-Joao-Carlos-Martins-e-Bachiana-Filarmonica-SESI-SP_foto-Fernando-Mucci_workr.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/joao-carlos-martins-rege-concerto-gratis-no-teatro-faap/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/joao-carlos-martins-rege-concerto-gratis-no-teatro-faap/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
       "id": "oc5nft",
       "title": "Museu da Língua Portuguesa abre exposição com obras de Vik Muniz e Arthur Bispo do Rosário",
       "description": "De pinturas a instalações, nova exposição temporária reúne obras de quatro continentes no Museu da Língua Portuguesa a partir de 11/12.",
@@ -162,28 +52,6 @@
         "exposicao"
       ],
       "featured": false
-    },
-    {
-      "id": "r3wbzo",
-      "title": "Museu de Arte Sacra apresenta exposição gratuita sobre personagens do presépio no Metrô de SP",
-      "description": "Mostra reúne representações de Maria, José, Menino Jesus, Reis Magos e outros personagens tradicionais",
-      "category": "exposicao",
-      "date": "2026-12-01T15:29:22.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-08-at-18.00.02.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-arte-sacra-apresenta-exposicao-gratuita-sobre-personagens-do-presepio-no-metro-de-sp/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-arte-sacra-apresenta-exposicao-gratuita-sobre-personagens-do-presepio-no-metro-de-sp/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
     },
     {
       "id": "m2ve43",
@@ -890,6 +758,204 @@
       "featured": true
     },
     {
+      "id": "immj30",
+      "title": "Avenida Paulista recebe desfile de carros antigos neste sábado (5)",
+      "description": "Evento gratuito celebra os 135 anos do cartão-postal",
+      "category": "cultura",
+      "date": "2026-12-04T11:53:44.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/07/edit_jk20200912_0577.20200912_0551.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/avenida-paulista-recebe-desfile-de-carros-antigos-neste-sabado-5/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/avenida-paulista-recebe-desfile-de-carros-antigos-neste-sabado-5/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "k19ek0",
+      "title": "Quem é a atriz da Globo que revelou estar com câncer no sangue",
+      "description": "Aline Fanju, da novela ‘Três Graças’, descobriu a doença em junho, já concluiu a radioterapia e deve passar por um transplante autólogo de medula óssea",
+      "category": "musica",
+      "date": "2026-12-04T13:38:54.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Aline.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-a-atriz-da-globo-que-revelou-estar-com-cancer-no-sangue/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-a-atriz-da-globo-que-revelou-estar-com-cancer-no-sangue/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "wbb7l5",
+      "title": "Sylvester Stallone cancela participação na CCXP em São Paulo; saiba o motivo",
+      "description": "Astro não virá ao festival devido ao cronograma de filmagens da 5ª temporada de ‘Tulsa King’",
+      "category": "cultura",
+      "date": "2026-12-04T13:53:06.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2024/08/Tulsa-King-S1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sylvester-stallone-cancela-participacao-na-ccxp-em-sao-paulo-saiba-o-motivo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sylvester-stallone-cancela-participacao-na-ccxp-em-sao-paulo-saiba-o-motivo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dfgks7",
+      "title": "Fuvest 2027: veja horários, o que levar e o que é proibido na segunda fase",
+      "description": "Mais de 31.000 candidatos foram convocados para a segunda etapa do vestibular da USP, que acontece neste domingo (6) e na segunda-feira (7)",
+      "category": "gastronomia",
+      "date": "2026-12-04T14:29:47.000Z",
+      "location": "Butantã",
+      "neighborhood": "Butantã",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Fuvest.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/fuvest-2027-veja-horarios-o-que-levar-e-o-que-e-proibido-na-segunda-fase/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/fuvest-2027-veja-horarios-o-que-levar-e-o-que-e-proibido-na-segunda-fase/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ccbb19",
+      "title": "Cinema gratuito na Avenida Paulista exibe filmes de Natal",
+      "description": "Que tal assistir a clássicos de Natal na telona sem gastar nada? O Cine Marquise, localizado no Conjunto Nacional, na Avenida Paulista, recebe sessões especiais gratuitas em parceria com a Brasil Cacau. A programação acontece aos sábados e domingos, às 11h, com filmes para entrar no clima das festas de fim de ano. Nos dias [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-04T15:11:20.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_cine_marquise_01.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "lr840v",
+      "title": "Natal Iluminado 2026 leva 44 atrações gratuitas ao Centro e à Paulista neste fim de semana",
+      "description": "Programação entre hoje (4) e domingo (6) reúne samba da Velha Guarda da Vai-Vai, pista de patinação no gelo, cinema ao ar livre, circo e visita do Papai Noel",
+      "category": "musica",
+      "date": "2026-12-04T16:03:58.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Cortejo-Natalino.jpg.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-2026-leva-44-atracoes-gratuitas-ao-centro-e-a-paulista-neste-fim-de-semana/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-2026-leva-44-atracoes-gratuitas-ao-centro-e-a-paulista-neste-fim-de-semana/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "cgr8ke",
+      "title": "Saiba como será o novo Sesc em teatro histórico de SP",
+      "description": "Com mais de 4,5 mil m² de área construída, o futuro Sesc TBC terá espaços para artes cênicas, educação e lazer; conclusão está prevista para 2028",
+      "category": "teatro",
+      "date": "2026-12-04T16:51:19.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/saiba-como-sera-o-novo-sesc-em-teatro-historico-de-sp/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/saiba-como-sera-o-novo-sesc-em-teatro-historico-de-sp/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
+      "id": "8xju6w",
+      "title": "Horóscopo de hoje (05/12): Lua e Vênus juntas em Escorpião deixam o sábado mais intenso",
+      "description": "Menos programa lotado e mais tempo com quem você confia neste sábado",
+      "category": "cultura",
+      "date": "2026-12-05T08:00:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-05-12-Lua-e-Venus-juntas-em-Escorpiao-deixam-o-sabado-mais-intenso.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-05-12-lua-venus-escorpiao-sabado-intenso/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-05-12-lua-venus-escorpiao-sabado-intenso/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "407mv0",
+      "title": "Japan House tem atividade gratuita de personalização de marcadores de páginas neste domingo",
+      "description": "Programação especial reúne criatividade, literatura e arrecadação de livros infantis na Avenida Paulista Quem procura uma atividade cultural gratuita para fazer com as crianças em São Paulo pode incluir a Japan House na programação de domingo, 6 de dezembro de 2026. A instituição recebe a ação Livros e Cores, realizada em parceria com a Pilot [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-06T10:00:00",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_japan_house_sp-1.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/japan-house-programacao-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/japan-house-programacao-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
       "id": "hdcxt",
       "title": "Palhapalooza 2026 leva sete dias de espetáculos, cortejos e oficinas gratuitas de circo ao Centro de SP",
       "description": "De 7 a 13 de dezembro, festival gratuito ocupa a Galeria Olido e a rua com números circenses, cabaré, oficinas e debates com intérprete de Libras.",
@@ -1042,6 +1108,28 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "hdru5e",
+      "title": "Sesc Consolação recebe a Feira do Livro Periférico com debates, saraus e lançamentos",
+      "description": "Evento acontece entre 10 e 13 de dezembro e celebra os 20 anos de obra de Dinha e Sacolinha, além dos 90 anos do escritor Oswaldo de Camargo",
+      "category": "gastronomia",
+      "date": "2026-12-13T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Feira_livro.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-consolacao-recebe-a-feira-do-livro-periferico-com-debates-saraus-e-lancamentos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-consolacao-recebe-a-feira-do-livro-periferico-com-debates-saraus-e-lancamentos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
     },
     {
       "id": "94wrx4",
