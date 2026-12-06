@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:26:44.222Z",
+  "updatedAt": "2026-12-06T15:28:49.221Z",
   "totalCount": 57,
   "sources": [
     "Veja SP",
@@ -76,50 +76,6 @@
       "featured": false
     },
     {
-      "id": "694b8v",
-      "title": "Parque Villa-Lobos ganha Casa de Natal do Boticário com show gratuito de Péricles",
-      "description": "Espaço oferece experiências interativas, cartões-postais personalizados, coral natalino e loja especial",
-      "category": "musica",
-      "date": "2026-12-01T16:54:53.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Sem-titulo.webp",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/parque-villa-lobos-ganha-casa-de-natal-do-boticario-com-show-gratuito-de-pericles/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/parque-villa-lobos-ganha-casa-de-natal-do-boticario-com-show-gratuito-de-pericles/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "kth0np",
-      "title": "Pão francês patrimônio cultural: entenda a petição que pede reconhecimento pelo Iphan",
-      "description": "Confira a história do alimento e o motivo do pedido de patrimonialização",
-      "category": "cultura",
-      "date": "2026-12-01T17:03:44.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/04/Pao-Frances_Le-Jazz-Boulangerie_Creditos_-Lais-Acsa-rotated.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/pao-frances-patrimonio-cultural-entenda-a-peticao-pede-reconhecimento-pelo-iphan/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/pao-frances-patrimonio-cultural-entenda-a-peticao-pede-reconhecimento-pelo-iphan/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "i8ge1c",
       "title": "7 livros infantis para aproveitar as férias com as crianças",
       "description": "As férias chegaram e os livros podem fazer parte da programação das crianças. Selecionamos sete títulos da Global Editora que trazem histórias, desenhos, música e brincadeiras. Confira as sugestões e aproveite as ideias para fazer em casa com os pequenos. 1. Serradacapivara.com – Os incríveis desenhos desses homens misteriosos Autoria: Denise Crispun Ilustrações: Mariana Massarani [&hellip;]",
@@ -182,28 +138,6 @@
         "gratuito",
         "sp",
         "musica"
-      ],
-      "featured": false
-    },
-    {
-      "id": "fjmjbj",
-      "title": "Horóscopo de hoje (02/12): Lua muda para Libra e a noite fica mais leve",
-      "description": "Expediente produtivo de dia e noite sociável; saiba como aproveitar os dois momentos",
-      "category": "cultura",
-      "date": "2026-12-02T08:00:57.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-02-12-Lua-muda-para-Libra-e-a-noite-fica-mais-leve.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-02-12-lua-libra-noite-leve/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-02-12-lua-libra-noite-leve/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
       ],
       "featured": false
     },
@@ -932,6 +866,72 @@
         "cultura"
       ],
       "featured": false
+    },
+    {
+      "id": "y75qq2",
+      "title": "Novo roteiro turístico da Prefeitura oferece acesso ao Sampa Sky com 60% de desconto",
+      "description": "Tour panorâmico gratuito passa pelo Vale do Anhangabaú e pelo Edifício Mirante do Vale, com guia turístico",
+      "category": "cultura",
+      "date": "2026-12-05T15:00:14.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/11/Sampa-Sky-Fernando-Cardamone-Felipe-Araujo-Barboza-Divulgacao-1.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/roteiro-turistico-prefeitura-sampa-sky-vale-do-anhangabau/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/roteiro-turistico-prefeitura-sampa-sky-vale-do-anhangabau/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "m06s3f",
+      "title": "Horóscopo de hoje (06/12): Mercúrio entra em Sagitário e o domingo fica cheio de planos",
+      "description": "Com a Lua em Escorpião, o dia equilibra empolgação e profundidade",
+      "category": "cultura",
+      "date": "2026-12-06T08:00:14.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-06-12-Mercurio-entra-em-Sagitario-e-o-domingo-fica-cheio-de-planos.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-06-12-mercurio-sagitario-domingo-planos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-06-12-mercurio-sagitario-domingo-planos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pbaucy",
+      "title": "Biblioteca de São Paulo encerra o ano com programação gratuita em dezembro",
+      "description": "Cinema infantil com pipoca, saraus de música, clubes de leitura e encontros sobre inteligência artificial estão entre as atividades",
+      "category": "festa",
+      "date": "2026-12-06T09:00:01.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2024/02/Fotos-BSP_Equipe-SP-Leituras_2.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/biblioteca-de-sao-paulo-encerra-o-ano-com-programacao-gratuita-em-dezembro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/biblioteca-de-sao-paulo-encerra-o-ano-com-programacao-gratuita-em-dezembro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": true
     },
     {
       "id": "407mv0",
