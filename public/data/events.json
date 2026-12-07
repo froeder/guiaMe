@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T15:28:49.221Z",
-  "totalCount": 57,
+  "updatedAt": "2026-12-07T18:56:47.963Z",
+  "totalCount": 63,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -182,116 +182,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": true
-    },
-    {
-      "id": "9nasm8",
-      "title": "Saída fotográfica na Avenida Paulista homenageia Martin Parr neste domingo (6)",
-      "description": "Guiada pelo curador João Kulcsár, caminhada integra a programação da mostra ‘Mundo Pequeno’, na FIESP, e marca um ano da morte do fotógrafo britânico",
-      "category": "tecnologia",
-      "date": "2026-12-02T14:11:16.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/image-5.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/saida-fotografica-na-avenida-paulista-homenageia-martin-parr-neste-domingo-6/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/saida-fotografica-na-avenida-paulista-homenageia-martin-parr-neste-domingo-6/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "tecnologia"
-      ],
-      "featured": false
-    },
-    {
-      "id": "mklql",
-      "title": "Natal em SP: passeio gratuito percorre ruas iluminadas do centro",
-      "description": "Vai de Roteiro tem caminhada guiada de 2,4 km por 14 pontos turísticos",
-      "category": "cultura",
-      "date": "2026-12-02T14:26:46.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/SLIDER-ABERTURA-NATAL.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sp-passeio-gratuito-percorre-ruas-iluminadas-do-centro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sp-passeio-gratuito-percorre-ruas-iluminadas-do-centro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": true
-    },
-    {
-      "id": "81c9bm",
-      "title": "Milton Nascimento será homenageado em concerto de Natal em São Paulo",
-      "description": "Nesta quinta (3), Teatro Sérgio Cardoso recebe orquestra, coro e convidados como Joanna e Lucinha Lins; renda vai para o Hospital Cruz Verde",
-      "category": "musica",
-      "date": "2026-12-02T14:58:49.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2022/11/304875078_172532918630791_3832755372167150912_n.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/milton-nascimento-homenagem-concerto-natal-sao-paulo/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/milton-nascimento-homenagem-concerto-natal-sao-paulo/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "9u0y26",
-      "title": "Quem é MC Ryan SP, que lidera ranking do Spotify e supera sertanejo no Brasil",
-      "description": "MC Ryan SP ultrapassa artistas do sertanejo, domina o ranking do Spotify no Brasil e se destaca entre as músicas mais reproduzidas de 2026",
-      "category": "musica",
-      "date": "2026-12-02T17:24:58.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-27.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mc-ryan-sp-que-lidera-ranking-do-spotify-e-supera-sertanejo-no-brasil/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mc-ryan-sp-que-lidera-ranking-do-spotify-e-supera-sertanejo-no-brasil/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "aai8bk",
-      "title": "Festival gratuito de circo ocupa o centro de São Paulo em dezembro",
-      "description": "Palhapalooza reúne espetáculos de palhaçaria, cortejos musicais, oficinas e debates entre os dias 7 e 13",
-      "category": "musica",
-      "date": "2026-12-02T19:04:09.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Caravana-Jazz-@arianeartioli-05.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-gratuito-de-circo-ocupa-o-centro-de-sao-paulo-em-dezembro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-gratuito-de-circo-ocupa-o-centro-de-sao-paulo-em-dezembro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
       ],
       "featured": true
     },
@@ -956,6 +846,50 @@
       "featured": true
     },
     {
+      "id": "4f1rr6",
+      "title": "São Paulo recebe a primeira Virada Indígena do Brasil",
+      "description": "Evento reúne música, moda, artes visuais, gastronomia, oficinas e debates com foco no protagonismo e na diversidade dos povos originários",
+      "category": "musica",
+      "date": "2026-12-06T13:46:00.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/SaveClip.App_839971905_18108846143167414_7784530944846679164_n.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-paulo-recebe-a-primeira-virada-indigena-do-brasil/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-paulo-recebe-a-primeira-virada-indigena-do-brasil/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "h0i78p",
+      "title": "Horóscopo de hoje (07/12): véspera da Lua nova pede faxina na vida",
+      "description": "Veja o que deixar para trás antes do novo ciclo e saiba como aproveitar o dia",
+      "category": "cultura",
+      "date": "2026-12-07T08:00:46.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-07-12-vespera-da-Lua-nova-pede-faxina-na-vida.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-07-12-lua-nova-faxina-vida/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-07-12-lua-nova-faxina-vida/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "hdcxt",
       "title": "Palhapalooza 2026 leva sete dias de espetáculos, cortejos e oficinas gratuitas de circo ao Centro de SP",
       "description": "De 7 a 13 de dezembro, festival gratuito ocupa a Galeria Olido e a rua com números circenses, cabaré, oficinas e debates com intérprete de Libras.",
@@ -978,24 +912,134 @@
       "featured": true
     },
     {
-      "id": "767270",
-      "title": "Prédio histórico de SP recebe oficinas gratuitas de bordado de Natal",
-      "description": "Atividades acontecem no Arquivo Histórico Municipal, no Bom Retiro, nos dias 5 e 9 de dezembro; saiba como participar",
-      "category": "cultura",
-      "date": "2026-12-09T10:00:00",
+      "id": "jii9qg",
+      "title": "Roberto Carlos derrapa com calhambeque azul antes de embarcar em cruzeiro em Santos",
+      "description": "Susto ocorreu na tarde deste domingo (6) no trajeto até o navio MSC Divina; após o imprevisto, o Rei conversou com a imprensa e seguiu a viagem",
+      "category": "musica",
+      "date": "2026-12-07T11:29:12.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Calhanbeque.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-derrapa-com-calhambeque-azul-antes-de-embarcar-em-cruzeiro-em-santos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-derrapa-com-calhambeque-azul-antes-de-embarcar-em-cruzeiro-em-santos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "3altgw",
+      "title": "Museu da Língua Portuguesa terá entrada gratuita nesta quinta-feira (10)",
+      "description": "Ação celebra o Dia Internacional dos Direitos Humanos e dá acesso livre à exposição principal na Estação da Luz, com experiências imersivas e interativas",
+      "category": "exposicao",
+      "date": "2026-12-07T13:58:46.000Z",
       "location": "São Paulo",
       "neighborhood": "São Paulo",
       "price": 0,
       "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/09/AHM_EDIFICIO_RAMOS_AZEVEDO-divulgacao.JPG.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/predio-historico-de-sp-recebe-oficinas-gratuitas-de-bordado-de-natal/",
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/MLPExpoLonga-F-JocaDuarte-41-.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-da-lingua-portuguesa-tera-entrada-gratuita-nesta-quinta-feira-10/",
       "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/predio-historico-de-sp-recebe-oficinas-gratuitas-de-bordado-de-natal/",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-da-lingua-portuguesa-tera-entrada-gratuita-nesta-quinta-feira-10/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mopmfw",
+      "title": "Festival de cartas colecionáveis ocupa o Frei Caneca com entrada gratuita",
+      "description": "Quinta edição da LigaFest ocorre no próximo fim de semana (12 e 13) com torneios de Pokémon, Magic e Star Wars, áreas de troca e mais de R$ 250 mil em prêmios",
+      "category": "cultura",
+      "date": "2026-12-07T14:47:30.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/LigaFest_corte.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-de-cartas-colecionaveis-ocupa-o-frei-caneca-com-entrada-gratuita/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-de-cartas-colecionaveis-ocupa-o-frei-caneca-com-entrada-gratuita/",
       "tags": [
         "vejasp",
         "cultura",
         "sp",
         "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "if6pe0",
+      "title": "Castelo Rá-Tim-Bum ganha novo musical com Rosi Campos e Cassio Scapin",
+      "description": "Anunciado na CCXP26, espetáculo ‘A Nova Era Stradivarius’ se passa 400 anos após o fim da série da TV Cultura e terá primeira temporada em São Paulo",
+      "category": "musica",
+      "date": "2026-12-07T15:04:15.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-18.41.25.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/castelo-ra-tim-bum-ganha-novo-musical-com-rosi-campos-e-cassio-scapin/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/castelo-ra-tim-bum-ganha-novo-musical-com-rosi-campos-e-cassio-scapin/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "reqo2e",
+      "title": "1º Animalia Fest exibe 24 filmes gratuitos sobre a relação entre humanos e animais em São Paulo",
+      "description": "De 8 a 16 de dezembro, festival ocupa o Centro Cultural São Paulo e a Matilha Cultural com títulos de 11 países e obras inéditas no Brasil.",
+      "category": "cinema",
+      "date": "2026-12-08T10:00:00",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/unnamed-2026-12-07t094544437.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/1o-animalia-fest-exibe-24-filmes-gratuitos-sobre-a-relacao-entre-humanos-e-animais-em-sao-paulo/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/1o-animalia-fest-exibe-24-filmes-gratuitos-sobre-a-relacao-entre-humanos-e-animais-em-sao-paulo/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "cinema"
+      ],
+      "featured": true
+    },
+    {
+      "id": "lmpfcg",
+      "title": "Patinação no gelo, tirolesa e bungee jump de graça animam o Natal no Modelódromo do Ibirapuera",
+      "description": "De 9 a 23 de dezembro, o Natal Radical reúne esportes de aventura, neve artificial, oficinas infantis e Papai Noel no Paraíso, em São Paulo.",
+      "category": "musica",
+      "date": "2026-12-09T10:00:00",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/11-de-dez-natal-radical-2025-101-bx.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/patinacao-no-gelo-tirolesa-e-bungee-jump-de-graca-animam-o-natal-no-modelodromo-do-ibirapuera/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/patinacao-no-gelo-tirolesa-e-bungee-jump-de-graca-animam-o-natal-no-modelodromo-do-ibirapuera/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "musica"
       ],
       "featured": true
     },
@@ -1018,6 +1062,28 @@
         "familia",
         "criancas",
         "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "sit9op",
+      "title": "Tony Tornado, Lincoln Tornado e Nelson Triunfo fazem dois shows gratuitos na Paulista e em Itaquera",
+      "description": "Com acompanhamento da Banda Funkessência, encontro histórico da black music e do hip-hop acontece nos dias 9 e 10 de dezembro, às 20h, em SP.",
+      "category": "musica",
+      "date": "2026-12-10T10:00:00",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/saveclipapp-884874764-18647197963052829-3568812231576324329-n-scaled-e1796653174330.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/tony-tornado-lincoln-tornado-e-nelson-triunfo-fazem-dois-shows-gratuitos-na-paulista-e-em-itaquera/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/tony-tornado-lincoln-tornado-e-nelson-triunfo-fazem-dois-shows-gratuitos-na-paulista-e-em-itaquera/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "musica"
       ],
       "featured": true
     },
@@ -1132,6 +1198,50 @@
       "featured": false
     },
     {
+      "id": "x84eu",
+      "title": "Feira Sem Glúten de São Paulo faz edição especial de Natal na Consolação",
+      "description": "Com panetones, biscoitos temáticos, salgados congelados e cervejas artesanais, 9ª edição acontece no domingo, 13 de dezembro, das 10h às 18h.",
+      "category": "exposicao",
+      "date": "2026-12-13T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/feira-sem-gluten-edicao-natal-divulgacao-e1796657696214.png",
+      "ticketUrl": "https://catracalivre.com.br/gira/feira-sem-gluten-de-sao-paulo-faz-edicao-especial-de-natal-na-consolacao/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/feira-sem-gluten-de-sao-paulo-faz-edicao-especial-de-natal-na-consolacao/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "exposicao"
+      ],
+      "featured": false
+    },
+    {
+      "id": "7ik50v",
+      "title": "Mart’nália faz show gratuito no Sesc Itaquera neste domingo pelo projeto Bem Brasil",
+      "description": "Com repertório cheio de clássicos e pagodes dos anos 1990, cantora se apresenta no dia 13 de dezembro, às 12h, na Zona Leste de São Paulo.",
+      "category": "musica",
+      "date": "2026-12-13T10:00:00",
+      "location": "Itaquera",
+      "neighborhood": "Itaquera",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/saveclipapp-610939617-18546434353051707-3377487478264669452-n-e1796655309456.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/martnalia-faz-show-gratuito-no-sesc-itaquera-neste-domingo-pelo-projeto-bem-brasil/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/martnalia-faz-show-gratuito-no-sesc-itaquera-neste-domingo-pelo-projeto-bem-brasil/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
       "id": "94wrx4",
       "title": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita",
       "description": "Curupira, Saci-Pererê, Iara, Boto Cor-de-Rosa, Boitatá, Cuca e Mula sem Cabeça são alguns dos personagens que ganham cenários especiais na Expo Atlântica – Além das Lendas, exposição gratuita que acontece no Parque Jardim da Luz, no Bom Retiro, região central de São Paulo. A mostra fica em cartaz até 13 de dezembro de 2026 e [&hellip;]",
@@ -1174,6 +1284,28 @@
         "cultura"
       ],
       "featured": false
+    },
+    {
+      "id": "nym616",
+      "title": "Sesc Parque Dom Pedro II inaugura no Centro de SP com dois dias de programação gratuita",
+      "description": "Com piscinas, biblioteca de quase seis mil livros e terraço com vista, nova unidade abre as portas nos dias 19 e 20 de dezembro de 2026.",
+      "category": "tecnologia",
+      "date": "2026-12-20T10:00:00",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/unnamed-2026-12-07t152513850.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/sesc-parque-dom-pedro-ii-inaugura-no-centro-de-sp/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/sesc-parque-dom-pedro-ii-inaugura-no-centro-de-sp/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "tecnologia"
+      ],
+      "featured": true
     },
     {
       "id": "lj1vg2",
