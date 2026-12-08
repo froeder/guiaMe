@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T18:56:47.963Z",
-  "totalCount": 63,
+  "updatedAt": "2026-12-08T17:58:52.487Z",
+  "totalCount": 65,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -186,28 +186,6 @@
       "featured": true
     },
     {
-      "id": "uecm1s",
-      "title": "Horóscopo de hoje (03/12): Lua em Libra favorece acordos, pazes e boas conversas",
-      "description": "Gentileza no tom e capricho nos detalhes fazem diferença nesta quinta-feira",
-      "category": "gastronomia",
-      "date": "2026-12-03T08:00:45.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-03-12-Lua-em-Libra-favorece-acordos-pazes-e-boas-conversas.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-03-12-lua-libra-favorece-acordos-pazes-conversas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-03-12-lua-libra-favorece-acordos-pazes-conversas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": false
-    },
-    {
       "id": "ypwkux",
       "title": "‘Natal dos Sentidos’ leva mais de 90 atrações gratuitas e experiências sensoriais ao Bom Retiro",
       "description": "De 3 a 13 de dezembro, Complexo Cultural Oswald de Andrade reúne exposições táteis, realidade virtual, show no escuro, corais e workshops super legais",
@@ -274,28 +252,6 @@
       "featured": false
     },
     {
-      "id": "c8thx4",
-      "title": "Lençóis Maranhenses: quando ir e o que fazer em Atins e Santo Amaro",
-      "description": "Roteiro inclui caiaque, banhos de lagoa e jantar nas dunas; lagoas costumam estar mais cheias entre junho e agosto",
-      "category": "cultura",
-      "date": "2026-12-03T10:00:27.000Z",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/OIA-Casa-Lencois-dune-experience-_-Photo_-Ruy-Teixeira2.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/lencois-maranhenses-quando-ir-atins-santo-amaro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/lencois-maranhenses-quando-ir-atins-santo-amaro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "vlglew",
       "title": "Trem da Alegria reúne gerações em show de 40 anos em São Paulo",
       "description": "Em 1986, bastava a guitarra de “He-Man” tocar no rádio para muita criança brasileira largar o que estava fazendo e erguer uma espada imaginária no meio da sala (eu mesma fiz isso muitas vezes!). Quarenta anos depois, essas crianças são pais e mães, e a música volta ao palco em São Paulo no domingo, 27 [&hellip;]",
@@ -314,72 +270,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": false
-    },
-    {
-      "id": "w2udmz",
-      "title": "Sesi anuncia shows grátis com Tássia Reis, MPB4, Mariana Aydar e Paula Lima",
-      "description": "Agenda de dezembro tem ainda MPB4, Mariana Aydar e Paula Lima no interior; veja datas, locais e como reservar os ingressos",
-      "category": "musica",
-      "date": "2026-12-03T17:18:41.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/11/ETERNO-5-X-0-57.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sesi-shows-gratis-tony-tornado-cordel-do-fogo-encantado-tassia-reis/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sesi-shows-gratis-tony-tornado-cordel-do-fogo-encantado-tassia-reis/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "mfv1oe",
-      "title": "Popó enfrenta dois irmãos em luta inédita neste sábado (5), em Guarulhos",
-      "description": "O tetracampeão mundial de boxe enfrentará os irmãos gêmeos e influenciadores Willou e Watson, com possibilidade de três atletas no ringue ao mesmo tempo",
-      "category": "musica",
-      "date": "2026-12-03T17:50:22.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-29.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/popo-luta-contra-dois-irmaos-guarulhos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/popo-luta-contra-dois-irmaos-guarulhos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "c9v114",
-      "title": "Zai Patacho oferece hospedagem de luxo à beira-mar em Alagoas",
-      "description": "Destino no litoral norte de Alagoas atrai viajantes em busca de praias tranquilas e passeios pelo mar",
-      "category": "cultura",
-      "date": "2026-12-03T18:00:52.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Zai-Patacho_Piscinas-Naturais-Praia-do-Patacho_Cred-DGM-Performance.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/zai-patacho-oferece-hospedagem-de-luxo-a-beira-mar-em-alagoas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/zai-patacho-oferece-hospedagem-de-luxo-a-beira-mar-em-alagoas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
       ],
       "featured": false
     },
@@ -679,7 +569,7 @@
       "neighborhood": "Bela Vista",
       "price": 0,
       "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_cine_marquise_01.jpg",
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2022/02/sp_criancas_passeio_pipoca_cinemark_01.jpg",
       "ticketUrl": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
       "source": "SP para Crianças",
       "sourceUrl": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
@@ -1000,6 +890,72 @@
       "featured": true
     },
     {
+      "id": "byrlr3",
+      "title": "Mart’nália faz show gratuito no Sesc Itaquera neste domingo (13)",
+      "description": "Com apresentação marcada para o meio-dia na Zona Leste, espetáculo também terá transmissão ao vivo",
+      "category": "musica",
+      "date": "2026-12-07T16:02:39.000Z",
+      "location": "Itaquera",
+      "neighborhood": "Itaquera",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/04/Design-sem-nome-78.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/martnalia-faz-show-gratuito-no-sesc-itaquera-neste-domingo-13/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/martnalia-faz-show-gratuito-no-sesc-itaquera-neste-domingo-13/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "22oecx",
+      "title": "Natal em São Paulo: 11 lugares para fazer compras perto de estações de trem e metrô",
+      "description": "Shoppings, galerias e ruas comerciais podem estar no trajeto de casa para o trabalho; veja onde encontrar opções de presentes",
+      "category": "exposicao",
+      "date": "2026-12-07T18:18:35.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/10/download_6.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-11-lugares-para-fazer-compras-perto-de-estacoes-de-trem-e-metro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-11-lugares-para-fazer-compras-perto-de-estacoes-de-trem-e-metro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "btdahu",
+      "title": "Horóscopo de hoje (08/12): Lua nova em Sagitário abre um ciclo de grandes planos",
+      "description": "Sagitário é o signo da expansão, das viagens e dos estudos; veja onde o novo ciclo pesa para você",
+      "category": "cultura",
+      "date": "2026-12-08T08:00:18.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-08-12-Lua-nova-em-Sagitario-abre-um-ciclo-de-grandes-planos.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-08-12-lua-sagitario-grandes-planos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-08-12-lua-sagitario-grandes-planos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "reqo2e",
       "title": "1º Animalia Fest exibe 24 filmes gratuitos sobre a relação entre humanos e animais em São Paulo",
       "description": "De 8 a 16 de dezembro, festival ocupa o Centro Cultural São Paulo e a Matilha Cultural com títulos de 11 países e obras inéditas no Brasil.",
@@ -1018,6 +974,72 @@
         "gratuito",
         "sp",
         "cinema"
+      ],
+      "featured": true
+    },
+    {
+      "id": "n2j1ps",
+      "title": "Galeria Metrópole recebe feira com brechós, antiquários e vinis neste fim de semana",
+      "description": "Gratuita, feira C.U.B.A. acontece na República no sábado (12) e no domingo (13)",
+      "category": "exposicao",
+      "date": "2026-12-08T12:19:44.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/09/Galeria-Metropole-FOTO-Lucas-Rosin.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/galeria-metropole-recebe-feira-com-brechos-antiquarios-e-vinis-neste-fim-de-semana/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/galeria-metropole-recebe-feira-com-brechos-antiquarios-e-vinis-neste-fim-de-semana/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "5x38pp",
+      "title": "O que fazer no Natal em SP: roteiro reúne rolês gratuitos, parques, shows e experiências imersivas",
+      "description": "Descubra o que fazer no Natal em São Paulo: roteiro reúne passeios gratuitos, parques, patinação no gelo, oficinas criativas, circo e shows para a família.",
+      "category": "musica",
+      "date": "2026-12-08T14:39:15.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/o-que-fazer-no-natal-em-sp-roteiro-reune-roles-gratuitos-parques-shows-e-experiencias-imersivas.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/o-que-fazer-no-natal-em-sp-roteiro-reune-roles-gratuitos-parques-shows-e-experiencias-imersivas/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/o-que-fazer-no-natal-em-sp-roteiro-reune-roles-gratuitos-parques-shows-e-experiencias-imersivas/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "q9rxre",
+      "title": "Ibirapuera terá patinação no gelo, tirolesa e bungee jump gratuitos",
+      "description": "Natal Radical ocupa o Modelódromo, no Paraíso, de 9 a 23 de dezembro, com atrações diárias das 14h às 22h",
+      "category": "musica",
+      "date": "2026-12-09T10:00:00",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/14-de-dez-natal-radical-2025-140.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-radical-2026-ibirapuera-patinacao-no-gelo-tirolesa/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-radical-2026-ibirapuera-patinacao-no-gelo-tirolesa/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
       ],
       "featured": true
     },
@@ -1196,6 +1218,28 @@
         "gastronomia"
       ],
       "featured": false
+    },
+    {
+      "id": "dmoyo0",
+      "title": "Festival Oito ou Oitenta reúne Dexter, BRIME, roda de samba e graffiti gratuito em Heliópolis",
+      "description": "Com shows de rap, DJs, mostra da Fábrica de Cultura e atividades infantis, evento ocupa a COHAB Heliópolis no domingo, 13 de dezembro de 2026.",
+      "category": "musica",
+      "date": "2026-12-13T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/saveclipapp-791327199-18624638275014032-5734311665148946720-n-scaled-e1796670288569.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/festival-oito-ou-oitenta-reune-dexter-brime-roda-de-samba-e-graffiti-gratuito-em-heliopolis/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/festival-oito-ou-oitenta-reune-dexter-brime-roda-de-samba-e-graffiti-gratuito-em-heliopolis/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "musica"
+      ],
+      "featured": true
     },
     {
       "id": "x84eu",
