@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T20:26:15.431Z",
-  "totalCount": 64,
+  "updatedAt": "2026-12-10T22:17:15.819Z",
+  "totalCount": 66,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -230,28 +230,6 @@
       "featured": false
     },
     {
-      "id": "jkf435",
-      "title": "CCXP26 reúne estrelas de Hollywood, Marvel e universo geek em São Paulo",
-      "description": "Festival de cultura pop acontece de 3 a 6 de dezembro, no São Paulo Expo, com convidados internacionais, painéis, quadrinhos, cosplay e experiências para fãs de todas as idades Quem gosta de cinema, séries, games, quadrinhos e personagens que atravessam gerações já pode marcar a data: a CCXP26 acontece de 3 a 6 de dezembro [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-03T10:00:00",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/SP_CRIANCAS_PASSEIOS_CCXP2026_0-3.jpeg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/ccxp-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/ccxp-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": false
-    },
-    {
       "id": "vlglew",
       "title": "Trem da Alegria reúne gerações em show de 40 anos em São Paulo",
       "description": "Em 1986, bastava a guitarra de “He-Man” tocar no rádio para muita criança brasileira largar o que estava fazendo e erguer uma espada imaginária no meio da sala (eu mesma fiz isso muitas vezes!). Quarenta anos depois, essas crianças são pais e mães, e a música volta ao palco em São Paulo no domingo, 27 [&hellip;]",
@@ -336,72 +314,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": true
-    },
-    {
-      "id": "y75qq2",
-      "title": "Novo roteiro turístico da Prefeitura oferece acesso ao Sampa Sky com 60% de desconto",
-      "description": "Tour panorâmico gratuito passa pelo Vale do Anhangabaú e pelo Edifício Mirante do Vale, com guia turístico",
-      "category": "cultura",
-      "date": "2026-12-05T15:00:14.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/11/Sampa-Sky-Fernando-Cardamone-Felipe-Araujo-Barboza-Divulgacao-1.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/roteiro-turistico-prefeitura-sampa-sky-vale-do-anhangabau/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/roteiro-turistico-prefeitura-sampa-sky-vale-do-anhangabau/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": true
-    },
-    {
-      "id": "m06s3f",
-      "title": "Horóscopo de hoje (06/12): Mercúrio entra em Sagitário e o domingo fica cheio de planos",
-      "description": "Com a Lua em Escorpião, o dia equilibra empolgação e profundidade",
-      "category": "cultura",
-      "date": "2026-12-06T08:00:14.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-06-12-Mercurio-entra-em-Sagitario-e-o-domingo-fica-cheio-de-planos.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-06-12-mercurio-sagitario-domingo-planos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-06-12-mercurio-sagitario-domingo-planos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "pbaucy",
-      "title": "Biblioteca de São Paulo encerra o ano com programação gratuita em dezembro",
-      "description": "Cinema infantil com pipoca, saraus de música, clubes de leitura e encontros sobre inteligência artificial estão entre as atividades",
-      "category": "festa",
-      "date": "2026-12-06T09:00:01.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2024/02/Fotos-BSP_Equipe-SP-Leituras_2.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/biblioteca-de-sao-paulo-encerra-o-ano-com-programacao-gratuita-em-dezembro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/biblioteca-de-sao-paulo-encerra-o-ano-com-programacao-gratuita-em-dezembro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "festa"
       ],
       "featured": true
     },
@@ -1088,6 +1000,50 @@
       "featured": true
     },
     {
+      "id": "47214t",
+      "title": "Horóscopo de hoje (10/12): Lua chega a Capricórnio e a quinta é dia de foco",
+      "description": "A quinta-feira é um dia produtivo para quem precisa fechar o ano com entregas importantes",
+      "category": "gastronomia",
+      "date": "2026-12-10T08:00:42.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-10-12-Lua-chega-a-Capricornio-e-a-quinta-feira-e-dia-de-foco.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-10-12-lua-capricornio-foco/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-10-12-lua-capricornio-foco/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kqgz9i",
+      "title": "Bon Jovi volta ao Brasil após oito anos e fará show único no The Town 2027, em São Paulo",
+      "description": "Bon Jovi volta ao Brasil após oito anos e fará show único no The Town 2027, em São Paulo Quem cresceu ouvindo “Always”, “Livin’ on a Prayer” e “It’s My Life” já pode reservar uma data na agenda de 2027. O Bon Jovi está confirmado como atração principal do The Town, no domingo, 5 de [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-10T09:50:30.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_noticias_bon_jovi_the_town_2027_2.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/bon-jovi-the-town-2027/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/bon-jovi-the-town-2027/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
       "id": "sit9op",
       "title": "Tony Tornado, Lincoln Tornado e Nelson Triunfo fazem dois shows gratuitos na Paulista e em Itaquera",
       "description": "Com acompanhamento da Banda Funkessência, encontro histórico da black music e do hip-hop acontece nos dias 9 e 10 de dezembro, às 20h, em SP.",
@@ -1132,6 +1088,50 @@
       "featured": false
     },
     {
+      "id": "5v2f2z",
+      "title": "Sesc Parque Dom Pedro II abre sábado (19), veja programação completa",
+      "description": "Nova unidade terá fim de semana inaugural contemplando esportes, peças teatrais e shows",
+      "category": "musica",
+      "date": "2026-12-10T13:24:20.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-13.18.32.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-parque-dom-pedro-ii-abre-sabado-19-veja-programacao-completa/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-parque-dom-pedro-ii-abre-sabado-19-veja-programacao-completa/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "bzoufs",
+      "title": "De iFood a Duolingo: 5 retrospectivas para relembrar seu 2026 e compartilhar nas redes",
+      "description": "Spotify, iFood, YouTube, Duolingo e Google Fotos já liberaram o balanço do ano; veja como encontrar o seu e o que cada um mostra",
+      "category": "gastronomia",
+      "date": "2026-12-10T15:51:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/capa-retrospectivas-2026-tela-cheia.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/retrospectivas-2026-spotify-ifood-youtube-duolingo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/retrospectivas-2026-spotify-ifood-youtube-duolingo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
       "id": "3erm9",
       "title": "Cisne Negro Cia de Dança leva a 43ª temporada de ‘O Quebra-Nozes’ ao Teatro Santander em dezembro",
       "description": "Com participação de Ana Botafogo e solistas internacionais, clássico de Natal da Cisne Negro chega a SP de 12 a 27 de dezembro.",
@@ -1152,6 +1152,28 @@
         "teatro"
       ],
       "featured": false
+    },
+    {
+      "id": "pi8s57",
+      "title": "Caixa Cultural SP tem Sessão Azul gratuita para pessoas autistas e neurodivergentes",
+      "description": "Conheça também: CAIXA Cultural São Paulo tem museu com acervo histórico e visitação gratuita. Exibição adaptada da Mostra AnimArte acontece neste sábado, 12 de dezembro, às 11h, com entrada gratuita e classificação livre Famílias têm uma opção de passeio cultural inclusivo neste sábado, 12 de dezembro. A Caixa Cultural São Paulo recebe a Sessão Azul [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-12T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_cinema-1.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/caixa-cultural-programacao/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/caixa-cultural-programacao/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
     },
     {
       "id": "o1xddp",
@@ -1286,6 +1308,28 @@
       "featured": true
     },
     {
+      "id": "be5r7i",
+      "title": "Avenida Paulista faz 135 anos com Pokémon e oficina gratuita para crianças!",
+      "description": "Evento acontece neste domingo, 13 de dezembro, e reúne teatro de histórias japonesas, leitura de mangá, jogos, música e atividades culturais em sete instituições da avenida A Avenida Paulista completa 135 anos com uma programação cultural gratuita para aproveitar em família. Neste domingo, 13 de dezembro, a sexta edição da Paulista Cultural promove atividades simultâneas [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-13T10:00:00",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_aniversario_avenida_paulista_.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/avenida-paulista-aniversario-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/avenida-paulista-aniversario-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
       "id": "94wrx4",
       "title": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita",
       "description": "Curupira, Saci-Pererê, Iara, Boto Cor-de-Rosa, Boitatá, Cuca e Mula sem Cabeça são alguns dos personagens que ganham cenários especiais na Expo Atlântica – Além das Lendas, exposição gratuita que acontece no Parque Jardim da Luz, no Bom Retiro, região central de São Paulo. A mostra fica em cartaz até 13 de dezembro de 2026 e [&hellip;]",
@@ -1330,26 +1374,26 @@
       "featured": true
     },
     {
-      "id": "lj1vg2",
-      "title": "Novo Sesc no Centro de SP: inauguração no Parque Dom Pedro II",
-      "description": "A nova unidade do Sesc São Paulo abre as portas nos dias 19 e 20 de dezembro de 2026 em uma área estratégica entre o Mercadão e o Museu Catavento, prometendo novas opções de convivência e lazer para famílias. O Centro de São Paulo ganha uma nova referência cultural e de convivência no fim de [&hellip;]",
+      "id": "dkby0p",
+      "title": "Natal na Paulista tem atrações gratuitas para crianças na Fiesp",
+      "description": "O espaço recebe exposições, peças de teatro, apresentações musicais e ações educativas para diferentes públicos. Para descobrir outras atrações e planejar novas visitas, confira também nosso guia do Centro Cultural Fiesp. Natal na Avenida Paulista tem arte digital, Papai Noel, teatro infantil, música e oficinas gratuitas no Centro Cultural Fiesp até 25 de dezembro. O [&hellip;]",
       "category": "infantil",
-      "date": "2026-12-20T10:00:00",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/sp_criancas_passeio_sesc_dom_pedro_01.jpeg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/sesc-dom-pedro-sp/",
+      "date": "2026-12-25T10:00:00",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_fiesp_natal_-1.jpeg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/fiesp-programacao-sp/",
       "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/sesc-dom-pedro-sp/",
+      "sourceUrl": "https://saopauloparacriancas.com.br/fiesp-programacao-sp/",
       "tags": [
         "infantil",
         "familia",
         "criancas",
         "sp"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "e3f5c8",
