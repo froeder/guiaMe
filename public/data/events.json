@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T22:17:15.819Z",
-  "totalCount": 66,
+  "updatedAt": "2026-12-11T23:09:24.739Z",
+  "totalCount": 67,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -10,8 +10,8 @@
   ],
   "events": [
     {
-      "id": "c2p45t",
-      "title": "Sandy &#038; Junior: datas extras no Nubank Parque já estão esgotadas, ainda há ingressos para o Morumbi",
+      "id": "10eu7f",
+      "title": "Ingressos de Sandy e Junior: datas extras e venda geral em 9/12",
       "description": "As duas datas extras de Sandy &#038; Junior no Nubank Parque esgotaram. Ainda há ingressos para os quatro shows no MorumBIS, em setembro e outubro de 2027, com venda pela Ticketmaster e na bilheteria oficial.",
       "category": "infantil",
       "date": "2026-12-01T13:12:04.000Z",
@@ -252,9 +252,9 @@
       "featured": false
     },
     {
-      "id": "lfdflf",
-      "title": "Sesc tem passeios para crianças em janeiro com visitas a museus, natureza e experiências culturais",
-      "description": "As férias escolares podem ser uma oportunidade para conhecer lugares novos e aprender fora da sala de aula. Em janeiro de 2027, o Sesc São Paulo preparou uma programação de passeios para crianças e famílias pelo projeto Oba! Bora Passear!, que reúne atividades de Turismo Social com visitas a museus, experiências na natureza, brincadeiras e [&hellip;]",
+      "id": "kiyibb",
+      "title": "Passeios do Sesc para crianças em janeiro de 2027: 15 roteiros com museus, natureza e vivências culturais",
+      "description": "Oba! Bora Passear!: 15 passeios do Sesc para crianças em janeiro de 2027, com museus, barco no Tietê e trilhas. Veja datas, saídas, valores e inscrições.",
       "category": "infantil",
       "date": "2026-12-04T09:24:14.000Z",
       "location": "São Paulo",
@@ -340,46 +340,24 @@
       "featured": true
     },
     {
-      "id": "4f1rr6",
-      "title": "São Paulo recebe a primeira Virada Indígena do Brasil",
-      "description": "Evento reúne música, moda, artes visuais, gastronomia, oficinas e debates com foco no protagonismo e na diversidade dos povos originários",
-      "category": "musica",
-      "date": "2026-12-06T13:46:00.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
+      "id": "hlwfkh",
+      "title": "Castelo Rá-Tim-Bum vira musical com Nino e Morgana de volta",
+      "description": "Cássio Scapin e Rosi Campos voltam aos papéis de Nino e Morgana em uma história ambientada 400 anos depois da série da TV Cultura. A estreia deve ser em São Paulo, mas ainda não tem data nem teatro definidos. Quem cresceu acompanhando as aventuras no Castelo Rá-Tim-Bum poderá reencontrar personagens conhecidos nos palcos. O universo [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-07T09:47:07.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 35,
       "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/SaveClip.App_839971905_18108846143167414_7784530944846679164_n.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-paulo-recebe-a-primeira-virada-indigena-do-brasil/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-paulo-recebe-a-primeira-virada-indigena-do-brasil/",
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_castelo_ratimbum_01.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/castelo-ra-tim-bum-a-nova-era-stradivarius/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/castelo-ra-tim-bum-a-nova-era-stradivarius/",
       "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "h0i78p",
-      "title": "Horóscopo de hoje (07/12): véspera da Lua nova pede faxina na vida",
-      "description": "Veja o que deixar para trás antes do novo ciclo e saiba como aproveitar o dia",
-      "category": "cultura",
-      "date": "2026-12-07T08:00:46.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-07-12-vespera-da-Lua-nova-pede-faxina-na-vida.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-07-12-lua-nova-faxina-vida/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-07-12-lua-nova-faxina-vida/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
       ],
       "featured": false
     },
@@ -402,116 +380,6 @@
         "gratuito",
         "sp",
         "teatro"
-      ],
-      "featured": true
-    },
-    {
-      "id": "jii9qg",
-      "title": "Roberto Carlos derrapa com calhambeque azul antes de embarcar em cruzeiro em Santos",
-      "description": "Susto ocorreu na tarde deste domingo (6) no trajeto até o navio MSC Divina; após o imprevisto, o Rei conversou com a imprensa e seguiu a viagem",
-      "category": "musica",
-      "date": "2026-12-07T11:29:12.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Calhanbeque.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-derrapa-com-calhambeque-azul-antes-de-embarcar-em-cruzeiro-em-santos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-derrapa-com-calhambeque-azul-antes-de-embarcar-em-cruzeiro-em-santos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "3altgw",
-      "title": "Museu da Língua Portuguesa terá entrada gratuita nesta quinta-feira (10)",
-      "description": "Ação celebra o Dia Internacional dos Direitos Humanos e dá acesso livre à exposição principal na Estação da Luz, com experiências imersivas e interativas",
-      "category": "exposicao",
-      "date": "2026-12-07T13:58:46.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/MLPExpoLonga-F-JocaDuarte-41-.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-da-lingua-portuguesa-tera-entrada-gratuita-nesta-quinta-feira-10/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-da-lingua-portuguesa-tera-entrada-gratuita-nesta-quinta-feira-10/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "mopmfw",
-      "title": "Festival de cartas colecionáveis ocupa o Frei Caneca com entrada gratuita",
-      "description": "Quinta edição da LigaFest ocorre no próximo fim de semana (12 e 13) com torneios de Pokémon, Magic e Star Wars, áreas de troca e mais de R$ 250 mil em prêmios",
-      "category": "cultura",
-      "date": "2026-12-07T14:47:30.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/LigaFest_corte.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-de-cartas-colecionaveis-ocupa-o-frei-caneca-com-entrada-gratuita/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/festival-de-cartas-colecionaveis-ocupa-o-frei-caneca-com-entrada-gratuita/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": true
-    },
-    {
-      "id": "if6pe0",
-      "title": "Castelo Rá-Tim-Bum ganha novo musical com Rosi Campos e Cassio Scapin",
-      "description": "Anunciado na CCXP26, espetáculo ‘A Nova Era Stradivarius’ se passa 400 anos após o fim da série da TV Cultura e terá primeira temporada em São Paulo",
-      "category": "musica",
-      "date": "2026-12-07T15:04:15.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-18.41.25.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/castelo-ra-tim-bum-ganha-novo-musical-com-rosi-campos-e-cassio-scapin/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/castelo-ra-tim-bum-ganha-novo-musical-com-rosi-campos-e-cassio-scapin/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "byrlr3",
-      "title": "Mart’nália faz show gratuito no Sesc Itaquera neste domingo (13)",
-      "description": "Com apresentação marcada para o meio-dia na Zona Leste, espetáculo também terá transmissão ao vivo",
-      "category": "musica",
-      "date": "2026-12-07T16:02:39.000Z",
-      "location": "Itaquera",
-      "neighborhood": "Itaquera",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/04/Design-sem-nome-78.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/martnalia-faz-show-gratuito-no-sesc-itaquera-neste-domingo-13/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/martnalia-faz-show-gratuito-no-sesc-itaquera-neste-domingo-13/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
       ],
       "featured": true
     },
@@ -846,9 +714,9 @@
       "featured": true
     },
     {
-      "id": "rc6ld8",
-      "title": "Natal Radical 2026 tem patinação no gelo, tirolesa e bungee jump gratuitos no Ibirapuera",
-      "description": "Quem procura um passeio diferente para aproveitar o clima de Natal em São Paulo pode incluir o Natal Radical 2026 na programação. De 9 a 23 de dezembro, o Modelódromo do Ibirapuera recebe a terceira edição do evento, que combina esportes de aventura, atividades recreativas e atrações natalinas. A entrada é gratuita e o funcionamento [&hellip;]",
+      "id": "9ijve7",
+      "title": "Natal Radical 2026 no Ibirapuera: Ticket Livre e atrações grátis",
+      "description": "Anote: de 9 a 23 de dezembro, todos os dias, das 14h às 22h, no Modelódromo do Ibirapuera (Rua Curitiba, 290). Entrada gratuita. Para as atividades, faça antes o cadastro no Ticket Livre e leve o QR Code (passo a passo abaixo). O cadastro não garante vaga em todas as atrações. Quem procura um passeio [&hellip;]",
       "category": "infantil",
       "date": "2026-12-09T10:00:00",
       "location": "Vila Mariana",
@@ -1022,28 +890,6 @@
       "featured": false
     },
     {
-      "id": "kqgz9i",
-      "title": "Bon Jovi volta ao Brasil após oito anos e fará show único no The Town 2027, em São Paulo",
-      "description": "Bon Jovi volta ao Brasil após oito anos e fará show único no The Town 2027, em São Paulo Quem cresceu ouvindo “Always”, “Livin’ on a Prayer” e “It’s My Life” já pode reservar uma data na agenda de 2027. O Bon Jovi está confirmado como atração principal do The Town, no domingo, 5 de [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-10T09:50:30.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_noticias_bon_jovi_the_town_2027_2.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/bon-jovi-the-town-2027/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/bon-jovi-the-town-2027/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": false
-    },
-    {
       "id": "sit9op",
       "title": "Tony Tornado, Lincoln Tornado e Nelson Triunfo fazem dois shows gratuitos na Paulista e em Itaquera",
       "description": "Com acompanhamento da Banda Funkessência, encontro histórico da black music e do hip-hop acontece nos dias 9 e 10 de dezembro, às 20h, em SP.",
@@ -1132,26 +978,180 @@
       "featured": false
     },
     {
-      "id": "3erm9",
-      "title": "Cisne Negro Cia de Dança leva a 43ª temporada de ‘O Quebra-Nozes’ ao Teatro Santander em dezembro",
-      "description": "Com participação de Ana Botafogo e solistas internacionais, clássico de Natal da Cisne Negro chega a SP de 12 a 27 de dezembro.",
+      "id": "okl05",
+      "title": "Claudia Raia: “Nunca abaixei a cabeça, por isso sou figura polêmica”",
+      "description": "Prestes a completar 60, a atriz volta a São Paulo com o espetáculo ‘Tarsila, a Brasileira’ e revela preparativos para ‘O Diabo Veste Prada’ e retorno ao cinema",
       "category": "teatro",
-      "date": "2026-12-12T10:00:00",
+      "date": "2026-12-11T06:00:12.000Z",
       "location": "São Paulo",
       "neighborhood": "São Paulo",
-      "price": 25,
+      "price": 30,
       "isFree": false,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/o-quebra-nozes-foto-reginaldo-azevedo34-scaled.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/cisne-negro-cia-de-danca-leva-a-43a-temporada-de-o-quebra-nozes-ao-teatro-santander-em-dezembro/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/cisne-negro-cia-de-danca-leva-a-43a-temporada-de-o-quebra-nozes-ao-teatro-santander-em-dezembro/",
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/57.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/claudia-raia-amarelinhas-entrevista-tarsila-a-brasileira/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/claudia-raia-amarelinhas-entrevista-tarsila-a-brasileira/",
       "tags": [
-        "catracalivre",
-        "gratuito",
+        "vejasp",
+        "cultura",
         "sp",
         "teatro"
       ],
       "featured": false
+    },
+    {
+      "id": "w2tyfn",
+      "title": "Mural SP: Jonathas de Andrade",
+      "description": "Artista mostra, até fevereiro, um conjunto de obras recentes na Nara Roesler Rio de Janeiro",
+      "category": "cinema",
+      "date": "2026-12-11T08:00:49.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Jonathas-Andrade-7.jpg.jpeg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-jonathas-de-andrade/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-jonathas-de-andrade/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cinema"
+      ],
+      "featured": false
+    },
+    {
+      "id": "a00kun",
+      "title": "Horóscopo de hoje (11/12): o que estava emperrado começa a destravar",
+      "description": "Dia bom para fechar a semana com a sensação de dever cumprido",
+      "category": "cultura",
+      "date": "2026-12-11T08:00:54.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-11-12-o-que-estava-emperrado-comeca-destravar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-11-12-o-que-estava-emperrado-comeca-destravar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xca2ai",
+      "title": "O que fazer em São Paulo neste fim de semana (11 a 13/12)",
+      "description": "Mundial de skate com Rayssa Leal, shows de Djavan, feiras de arte independente e exposição sobre o filme ‘Carandiru’ estão entre os destaques da programação",
+      "category": "musica",
+      "date": "2026-12-11T09:06:35.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/ElCabriton_cred_Ju_Rod.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-em-sao-paulo-neste-fim-de-semana-11-a-13-12/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-em-sao-paulo-neste-fim-de-semana-11-a-13-12/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ao794l",
+      "title": "Exposição de Monet em SP leva crianças para dentro de pinturas com luz, som e movimento",
+      "description": "Mostra no Shopping Parque da Cidade transforma obras do pintor francês em cenários imersivos, com animações, projeções e atividades interativas; visita dura até 90 minutos Já pensou em passear por dentro de uma pintura? Na exposição Monet — Natureza em Movimento, as crianças podem observar campos floridos, jardins, praias e paisagens cobertas de neve de [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-11T10:15:02.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_monet_cred_Cesar_de_Araujo_SP_Criancas_-21.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/exposicao-monet-em-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/exposicao-monet-em-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "w5q5u0",
+      "title": "Morre Macaco Punch: relembre a história do filhote que viralizou com pelúcia",
+      "description": "O macaco que foi adotado por um orangotango de brinquedo morreu nesta sexta-feira (11), no Japão",
+      "category": "gastronomia",
+      "date": "2026-12-11T12:06:03.000Z",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Punch_the_Monkey_Ichikawa_City_Zoo_2026_9.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/morre-macaco-punch-relembre-a-historia-do-filhote-que-viralizou-com-pelucia/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/morre-macaco-punch-relembre-a-historia-do-filhote-que-viralizou-com-pelucia/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "5k5tyb",
+      "title": "‘O Céu de Durvalina’: solo que homenageia Rolando Boldrin faz últimas sessões",
+      "description": "Em cartaz no Sesc Belenzinho até domingo (13), peça estrelada por Geni Cavalcante mistura causos, memória afetiva e café servido à plateia na Zona Leste",
+      "category": "teatro",
+      "date": "2026-12-11T13:14:54.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/O-ceu-de-Durvalina-foto-de-Ariane-Artioli-17.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-ceu-de-durvalina-solo-que-homenageia-rolando-boldrin-faz-ultimas-sessoes/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-ceu-de-durvalina-solo-que-homenageia-rolando-boldrin-faz-ultimas-sessoes/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
+      "id": "in8zfy",
+      "title": "Grátis: celebração de Natal em SP tem café imersivo, realidade virtual e feira de arte",
+      "description": "Programação no Complexo Cultural Oswald de Andrade vai até o domingo (13) e inclui exposições táteis, realidade virtual, música e oficinas",
+      "category": "musica",
+      "date": "2026-12-11T17:33:18.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/20261203_natal_dos_sentidos_-62-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-gratis-sp-bom-retiro-cafe-imersivo-realidade-virtual-feira-arte/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-gratis-sp-bom-retiro-cafe-imersivo-realidade-virtual-feira-arte/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
     },
     {
       "id": "pi8s57",
@@ -1350,6 +1350,28 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "6lan9p",
+      "title": "Peça ‘A História dos Ursos Pandas’ faz temporada no Teatro Escola Macunaíma",
+      "description": "Com texto do dramaturgo romeno Matéi Visniec, montagem integra a 105ª Mostra da escola e tem sessões nos dias 18, 19 e 20 de dezembro de 2026.",
+      "category": "teatro",
+      "date": "2026-12-20T10:00:00",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/divulgacao-3.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/peca-a-historia-dos-ursos-pandas-faz-temporada-no-teatro-escola-macunaima/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/peca-a-historia-dos-ursos-pandas-faz-temporada-no-teatro-escola-macunaima/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
     },
     {
       "id": "nym616",
