@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:09:24.739Z",
+  "updatedAt": "2026-12-12T21:54:38.409Z",
   "totalCount": 67,
   "sources": [
     "Veja SP",
@@ -384,50 +384,6 @@
       "featured": true
     },
     {
-      "id": "22oecx",
-      "title": "Natal em São Paulo: 11 lugares para fazer compras perto de estações de trem e metrô",
-      "description": "Shoppings, galerias e ruas comerciais podem estar no trajeto de casa para o trabalho; veja onde encontrar opções de presentes",
-      "category": "exposicao",
-      "date": "2026-12-07T18:18:35.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2023/10/download_6.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-11-lugares-para-fazer-compras-perto-de-estacoes-de-trem-e-metro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-11-lugares-para-fazer-compras-perto-de-estacoes-de-trem-e-metro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "btdahu",
-      "title": "Horóscopo de hoje (08/12): Lua nova em Sagitário abre um ciclo de grandes planos",
-      "description": "Sagitário é o signo da expansão, das viagens e dos estudos; veja onde o novo ciclo pesa para você",
-      "category": "cultura",
-      "date": "2026-12-08T08:00:18.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-08-12-Lua-nova-em-Sagitario-abre-um-ciclo-de-grandes-planos.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-08-12-lua-sagitario-grandes-planos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-08-12-lua-sagitario-grandes-planos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "reqo2e",
       "title": "1º Animalia Fest exibe 24 filmes gratuitos sobre a relação entre humanos e animais em São Paulo",
       "description": "De 8 a 16 de dezembro, festival ocupa o Centro Cultural São Paulo e a Matilha Cultural com títulos de 11 países e obras inéditas no Brasil.",
@@ -446,28 +402,6 @@
         "gratuito",
         "sp",
         "cinema"
-      ],
-      "featured": true
-    },
-    {
-      "id": "n2j1ps",
-      "title": "Galeria Metrópole recebe feira com brechós, antiquários e vinis neste fim de semana",
-      "description": "Gratuita, feira C.U.B.A. acontece na República no sábado (12) e no domingo (13)",
-      "category": "exposicao",
-      "date": "2026-12-08T12:19:44.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/09/Galeria-Metropole-FOTO-Lucas-Rosin.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/galeria-metropole-recebe-feira-com-brechos-antiquarios-e-vinis-neste-fim-de-semana/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/galeria-metropole-recebe-feira-com-brechos-antiquarios-e-vinis-neste-fim-de-semana/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
       ],
       "featured": true
     },
@@ -492,28 +426,6 @@
         "musica"
       ],
       "featured": true
-    },
-    {
-      "id": "i2pw34",
-      "title": "Osgemeos se pronunciam sobre mural apagado por concessionária na Lapa",
-      "description": "Artistas dizem que não foram avisados antes de a TIC Trens cobrir com tinta branca a obra pintada em 2004; empresa cita manutenção",
-      "category": "cultura",
-      "date": "2026-12-08T15:25:47.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-3.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/osgemeos-mural-apagado-estacao-lapa/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/osgemeos-mural-apagado-estacao-lapa/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
     },
     {
       "id": "v20lg8",
@@ -661,28 +573,6 @@
       "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/orquestra-da-camara-da-eca-usp-faz-concerto-gratuito-de-natal-no-morumbi/",
       "source": "Veja SP",
       "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/orquestra-da-camara-da-eca-usp-faz-concerto-gratuito-de-natal-no-morumbi/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "q9rxre",
-      "title": "Ibirapuera terá patinação no gelo, tirolesa e bungee jump gratuitos",
-      "description": "Natal Radical ocupa o Modelódromo, no Paraíso, de 9 a 23 de dezembro, com atrações diárias das 14h às 22h",
-      "category": "musica",
-      "date": "2026-12-09T10:00:00",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/14-de-dez-natal-radical-2025-140.webp",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-radical-2026-ibirapuera-patinacao-no-gelo-tirolesa/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-radical-2026-ibirapuera-patinacao-no-gelo-tirolesa/",
       "tags": [
         "vejasp",
         "cultura",
@@ -1154,6 +1044,50 @@
       "featured": true
     },
     {
+      "id": "kqxy5v",
+      "title": "Horóscopo de hoje (12/12): a Lua entra em Aquário e o sábado pede amigos e novidades",
+      "description": "A fase crescente favorece colocar planos em movimento neste fim de semana; saiba como aproveitar",
+      "category": "cultura",
+      "date": "2026-12-12T08:00:51.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-12-12-lua-aquario-amigos-novidades/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-12-12-lua-aquario-amigos-novidades/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cwfm5o",
+      "title": "Centro MariAntonia inaugura exposição sobre a ditadura militar",
+      "description": "Mostra de Evandro Prado, com 33 pinturas e uma instalação, abre nesta quinta (10), na Vila Buarque; entrada é grátis",
+      "category": "exposicao",
+      "date": "2026-12-12T08:27:43.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Fachada_Centro_Universitario_Maria_Antonia_da_Universidade_de_Sao_Paulo.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/centro-mariantonia-inaugura-exposicao-sobre-a-ditadura-militar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/centro-mariantonia-inaugura-exposicao-sobre-a-ditadura-militar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
       "id": "pi8s57",
       "title": "Caixa Cultural SP tem Sessão Azul gratuita para pessoas autistas e neurodivergentes",
       "description": "Conheça também: CAIXA Cultural São Paulo tem museu com acervo histórico e visitação gratuita. Exibição adaptada da Mostra AnimArte acontece neste sábado, 12 de dezembro, às 11h, com entrada gratuita e classificação livre Famílias têm uma opção de passeio cultural inclusivo neste sábado, 12 de dezembro. A Caixa Cultural São Paulo recebe a Sessão Azul [&hellip;]",
@@ -1218,6 +1152,72 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "5ssm3a",
+      "title": "Primeiro longa brasileiro codirigido por pessoa com síndrome de Down estreia nos cinemas",
+      "description": "Documentário ‘Uma em Mil’ acompanha o dia a dia dos irmãos dos irmãos Tiago e Jonatas Rubert e do tio deles",
+      "category": "cinema",
+      "date": "2026-12-12T10:00:03.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Uma-em-Mil_05.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/primeiro-longa-brasileiro-codirigido-por-pessoa-com-sindrome-de-down-estreia-nos-cinemas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/primeiro-longa-brasileiro-codirigido-por-pessoa-com-sindrome-de-down-estreia-nos-cinemas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cinema"
+      ],
+      "featured": false
+    },
+    {
+      "id": "5upsgg",
+      "title": "Natal Iluminado tem oficinas gratuitas neste fim de semana na Avenida Paulista",
+      "description": "Programação reúne atividades de pintura, confecção de fantoches e guirlandas, com entrada gratuita",
+      "category": "exposicao",
+      "date": "2026-12-12T10:00:43.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/FOTO_Pintura-em-tela.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-tem-oficinas-gratuitas-neste-fim-de-semana-na-avenida-paulista/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-tem-oficinas-gratuitas-neste-fim-de-semana-na-avenida-paulista/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "4lylve",
+      "title": "Natal em São Paulo: 10 atrações para aproveitar a temporada de festas na cidade",
+      "description": "De espetáculos de luzes e pistas de patinação no gelo a apresentações musicais e feiras de presentes, confira a programação natalina na capital",
+      "category": "festa",
+      "date": "2026-12-12T18:25:29.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/SLIDER-ABERTURA-NATAL.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-10-atracoes-para-aproveitar-a-temporada-de-festas-na-cidade/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-10-atracoes-para-aproveitar-a-temporada-de-festas-na-cidade/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
     },
     {
       "id": "64exst",
