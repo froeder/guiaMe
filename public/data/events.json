@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T21:54:38.409Z",
-  "totalCount": 67,
+  "updatedAt": "2026-12-13T21:12:25.026Z",
+  "totalCount": 69,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -428,50 +428,6 @@
       "featured": true
     },
     {
-      "id": "v20lg8",
-      "title": "Avenida Paulista completa 135 anos nesta terça-feira; confira a programação especial",
-      "description": "Celebrações se estendem ao longo de dezembro e incluem apresentações musicais, exposições, oficinas e atividades em sete instituições culturais da avenida",
-      "category": "musica",
-      "date": "2026-12-08T16:36:19.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/08/55498762522_2b7c3d3134_o.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/avenida-paulista-completa-135-anos-nesta-terca-feira-confira-a-programacao-especial/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/avenida-paulista-completa-135-anos-nesta-terca-feira-confira-a-programacao-especial/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "xuo6y2",
-      "title": "Experiência imersiva inédita simula navio pirata na Paulista",
-      "description": "Espaço Cultural de Realidade Virtual leva público para o Caribe do século XVIII",
-      "category": "cultura",
-      "date": "2026-12-08T17:26:36.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/On-Deck-®-Excurio-Banijay-Live-Studio.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/experiencia-imersiva-realidade-virtual-piratas-avenida-paulista/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/experiencia-imersiva-realidade-virtual-piratas-avenida-paulista/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "wy6hwc",
       "title": "Festival gratuito reúne música, oficinas e ações de saúde mental no Bom Retiro",
       "description": "Revita Prates chega à décima edição nesta sexta-feira (11), com participação de instituições culturais da capital",
@@ -890,6 +846,28 @@
       "featured": false
     },
     {
+      "id": "rz3ux2",
+      "title": "Human Bodies São Paulo: exposição com corpos reais, cupom de 10% e entrada grátis até 4 anos",
+      "description": "Human Bodies no Shopping Anália Franco, em SP: nove corpos reais em sete galerias, preços, horários, cupom de 10% e entrada grátis até 4 anos.",
+      "category": "infantil",
+      "date": "2026-12-11T07:03:37.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://images.unsplash.com/photo-1508873696983-2df5293cb32f?w=800&q=80",
+      "ticketUrl": "https://saopauloparacriancas.com.br/exposicao-human-bodies-sp-shopping-analia-franco/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/exposicao-human-bodies-sp-shopping-analia-franco/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
       "id": "w2tyfn",
       "title": "Mural SP: Jonathas de Andrade",
       "description": "Artista mostra, até fevereiro, um conjunto de obras recentes na Nara Roesler Rio de Janeiro",
@@ -1220,6 +1198,50 @@
       "featured": false
     },
     {
+      "id": "d0rzt9",
+      "title": "Império de Casa Verde faz ensaio de rua gratuito na Zona Norte hoje (13)",
+      "description": "Treino ao ar livre na Vila Baruel começa às 18h e prepara a comunidade para o Carnaval 2027, quando a escola homenageia Jaguariúna no Sambódromo do Anhembi",
+      "category": "cultura",
+      "date": "2026-12-13T07:00:55.000Z",
+      "location": "Santana",
+      "neighborhood": "Santana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Casa_Verde.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/imperio-de-casa-verde-faz-ensaio-de-rua-gratuito-na-zona-norte-hoje-13/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/imperio-de-casa-verde-faz-ensaio-de-rua-gratuito-na-zona-norte-hoje-13/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "sqqlwc",
+      "title": "Horóscopo de hoje (13/12): Júpiter fica retrógrado e pede um olhar crítico sobre os planos",
+      "description": "Bom momento para reavaliar planos antes de investir mais tempo ou dinheiro neles",
+      "category": "cultura",
+      "date": "2026-12-13T08:00:15.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-13-12-Jupiter-fica-retrogrado-e-pede-um-olhar-critico-sobre-os-planos.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-13-12-jupiter-retrogrado-olhar-critico-planos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-13-12-jupiter-retrogrado-olhar-critico-planos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "64exst",
       "title": "Rayssa Leal disputa mundial de skate no Ibirapuera neste fim de semana",
       "description": "Ginásio do Ibirapuera recebe o SLS Super Crown 2026 nos dias 12 e 13 de dezembro",
@@ -1348,6 +1370,28 @@
         "familia",
         "criancas",
         "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "9y2iqp",
+      "title": "Documentário sobre o Teatro de Contêiner estreia com sessões grátis",
+      "description": "Filme ‘Enquanto Havia um Teatro’ reconstitui a história do espaço da Cia. Mungunzá, demolido em março, e tem sessões gratuitas a partir de domingo (13)",
+      "category": "teatro",
+      "date": "2026-12-13T16:08:56.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/05/1FachadaConteinerGui-Christ.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-teatro-de-conteiner-enquanto-havia-um-teatro-estreia/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-teatro-de-conteiner-enquanto-havia-um-teatro-estreia/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
       ],
       "featured": true
     },
