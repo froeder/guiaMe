@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T01:13:29.342Z",
-  "totalCount": 70,
+  "updatedAt": "2026-12-16T02:08:06.986Z",
+  "totalCount": 71,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -428,28 +428,6 @@
       "featured": true
     },
     {
-      "id": "9ijve7",
-      "title": "Natal Radical 2026 no Ibirapuera: Ticket Livre e atrações grátis",
-      "description": "Anote: de 9 a 23 de dezembro, todos os dias, das 14h às 22h, no Modelódromo do Ibirapuera (Rua Curitiba, 290). Entrada gratuita. Para as atividades, faça antes o cadastro no Ticket Livre e leve o QR Code (passo a passo abaixo). O cadastro não garante vaga em todas as atrações. Quem procura um passeio [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-09T10:00:00",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/sp_criancas_passeio_natal_radical_-8.jpeg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/natal-radical-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/natal-radical-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": true
-    },
-    {
       "id": "nohd4b",
       "title": "MASP celebra 80 anos em 2027 com primeira exposição individual de Van Gogh na América do Sul",
       "description": "Com obras originais e curadoria que questiona o mito do “gênio louco”, mostra “Van Gogh delirante” acontece de julho a outubro na Av. Paulista.",
@@ -470,72 +448,6 @@
         "exposicao"
       ],
       "featured": false
-    },
-    {
-      "id": "v634y4",
-      "title": "Palavra Cantada apresenta coral gratuito no vão no MASP",
-      "description": "Apresentação faz parte da programação do Natal Iluminado 2026",
-      "category": "exposicao",
-      "date": "2026-12-09T11:00:57.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2021/02/Coral-SP.jpg-2019.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/palavra-cantada-apresenta-coral-gratuito-no-vao-no-masp/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/palavra-cantada-apresenta-coral-gratuito-no-vao-no-masp/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "k3y3ua",
-      "title": "Sandy e Junior anunciam seis shows extras em São Paulo; saiba como comprar ingresso",
-      "description": "Venda para o público geral começa nesta quarta-feira (9); dupla fará apresentações no Nubank Parque e no MorumBIS em 2027",
-      "category": "musica",
-      "date": "2026-12-09T11:17:15.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/09/Captura-de-tela-2026-09-25-114425.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sandy-e-junior-anunciam-seis-shows-extras-em-sao-paulo-saiba-como-comprar-ingresso/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sandy-e-junior-anunciam-seis-shows-extras-em-sao-paulo-saiba-como-comprar-ingresso/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "5202yx",
-      "title": "São Paulo terá programação gratuita para celebrar o Dia do Palhaço; veja onde aproveitar",
-      "description": "Programação ocupa centros culturais, teatros e casas de cultura com espetáculos circenses, sessões de cinema e outras atividades",
-      "category": "teatro",
-      "date": "2026-12-09T15:02:27.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/12/circo.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/dia-do-palhaco-sao-paulo-programacao-gratuita-circo-cinema/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/dia-do-palhaco-sao-paulo-programacao-gratuita-circo-cinema/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "teatro"
-      ],
-      "featured": true
     },
     {
       "id": "rw5hwc",
@@ -1002,7 +914,7 @@
     {
       "id": "5ssm3a",
       "title": "Primeiro longa brasileiro codirigido por pessoa com síndrome de Down estreia nos cinemas",
-      "description": "Documentário ‘Uma em Mil’ acompanha o dia a dia dos irmãos dos irmãos Tiago e Jonatas Rubert e do tio deles",
+      "description": "Documentário ‘Uma em Mil’ acompanha o dia a dia dos irmãos Tiago e Jonatas Rubert e do tio deles",
       "category": "cinema",
       "date": "2026-12-12T10:00:03.000Z",
       "location": "São Paulo",
@@ -1110,28 +1022,6 @@
       "featured": false
     },
     {
-      "id": "64exst",
-      "title": "Rayssa Leal disputa mundial de skate no Ibirapuera neste fim de semana",
-      "description": "Ginásio do Ibirapuera recebe o SLS Super Crown 2026 nos dias 12 e 13 de dezembro",
-      "category": "musica",
-      "date": "2026-12-13T10:00:00",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Screenshot-2026-08-24-at-09.33.55.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/rayssa-leal-disputa-mundial-de-skate-no-ibirapuera-neste-fim-de-semana/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/rayssa-leal-disputa-mundial-de-skate-no-ibirapuera-neste-fim-de-semana/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
       "id": "dmoyo0",
       "title": "Festival Oito ou Oitenta reúne Dexter, BRIME, roda de samba e graffiti gratuito em Heliópolis",
       "description": "Com shows de rap, DJs, mostra da Fábrica de Cultura e atividades infantis, evento ocupa a COHAB Heliópolis no domingo, 13 de dezembro de 2026.",
@@ -1211,28 +1101,6 @@
       "ticketUrl": "https://saopauloparacriancas.com.br/avenida-paulista-aniversario-sp/",
       "source": "SP para Crianças",
       "sourceUrl": "https://saopauloparacriancas.com.br/avenida-paulista-aniversario-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": true
-    },
-    {
-      "id": "94wrx4",
-      "title": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita",
-      "description": "Curupira, Saci-Pererê, Iara, Boto Cor-de-Rosa, Boitatá, Cuca e Mula sem Cabeça são alguns dos personagens que ganham cenários especiais na Expo Atlântica – Além das Lendas, exposição gratuita que acontece no Parque Jardim da Luz, no Bom Retiro, região central de São Paulo. A mostra fica em cartaz até 13 de dezembro de 2026 e [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-13T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/11/sp_criancas_passeios_lenda_jardim_da_luz.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/expo-atlantica-jd-da-luz-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/expo-atlantica-jd-da-luz-sp/",
       "tags": [
         "infantil",
         "familia",
@@ -1396,6 +1264,116 @@
       "featured": false
     },
     {
+      "id": "u9u4yk",
+      "title": "Horóscopo de hoje (15/12): a Lua em Peixes convida a ouvir o coração e respeitar seus limites",
+      "description": "A Lua crescente passa o dia em Peixes e deixa o clima mais sensível e intuitivo",
+      "category": "cultura",
+      "date": "2026-12-15T08:00:38.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-15-12-Lua-em-Peixes-convida-a-ouvir-o-coracao-e-respeitar-seus-limites.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-15-12-lua-peixes-ouvir-coracao-respeitar-limites/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-15-12-lua-peixes-ouvir-coracao-respeitar-limites/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lsikza",
+      "title": "Theatro Municipal de São Paulo tem visitas gratuitas e atividades para fazer com crianças",
+      "description": "Um dos edifícios históricos mais famosos da capital pode ser conhecido em família, com visitas educativas, concertos gratuitos e atividades que aproximam os pequenos do universo das artes. Que tal levar as crianças para conhecer um dos espaços culturais mais importantes de São Paulo? O Theatro Municipal, localizado no Centro da cidade, oferece uma programação [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-15T15:01:50.000Z",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_theatro_municipal_sp_-3.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/theatro-municipal-de-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/theatro-municipal-de-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "nrqhwj",
+      "title": "Racionais MC’s lançam jogo gratuito ambientado em São Paulo",
+      "description": "Game traz missão para salvar Mano Brown e permite desbloquear prévias de canções e clipes do grupo",
+      "category": "tecnologia",
+      "date": "2026-12-15T15:45:21.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/videoframe_32117.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/racionais-mcs-lancam-jogo-gratuito-ambientado-em-sao-paulo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/racionais-mcs-lancam-jogo-gratuito-ambientado-em-sao-paulo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "tecnologia"
+      ],
+      "featured": true
+    },
+    {
+      "id": "m1btle",
+      "title": "Museu do Ipiranga terá entrada gratuita em todos os domingos de janeiro",
+      "description": "Professores das redes públicas de SP não pagam; veja quem tem gratuidade e meia e como planejar o passeio",
+      "category": "exposicao",
+      "date": "2026-12-15T16:36:41.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Foto-Jose-Rosael-2.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-do-ipiranga-entrada-gratuita-todos-domingos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-do-ipiranga-entrada-gratuita-todos-domingos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "f1acz3",
+      "title": "Quem é o brasileiro que entrou na pré-lista do Oscar 2027",
+      "description": "Paulistano Adolpho Veloso pode receber segunda indicação seguida à premiação",
+      "category": "cultura",
+      "date": "2026-12-15T19:17:54.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/01/image-w856.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-adolpho-veloso-brasileiro-pre-lista-oscar-2027/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-adolpho-veloso-brasileiro-pre-lista-oscar-2027/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "ut0hth",
       "title": "Itaú Cultural mergulha na vida e na obra de Luiz Gonzaga em nova exposição gratuita",
       "description": "Com discos raros, fotografias, figurinos e registros audiovisuais, mostra gratuita fica em cartaz de 17 de dezembro de 2026 a 11 de abril de 2027.",
@@ -1416,6 +1394,28 @@
         "exposicao"
       ],
       "featured": true
+    },
+    {
+      "id": "45k9we",
+      "title": "Aventura de piratas em realidade virtual leva crianças ao Caribe do século XVIII em SP",
+      "description": "Experiência imersiva no Shopping Cidade São Paulo permite assumir o comando de um navio, participar de batalhas e explorar o universo do lendário Barba Negra; atração estreia em 18 de dezembro e é indicada para maiores de 8 anos. Já imaginou embarcar em um navio pirata, enfrentar tempestades em alto-mar e explorar uma ilha no [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-18T10:00:00",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_fever_piratas_-3.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/aventura-de-piratas-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/aventura-de-piratas-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
     },
     {
       "id": "6lan9p",
@@ -1462,8 +1462,8 @@
       "featured": true
     },
     {
-      "id": "dkby0p",
-      "title": "Natal na Paulista tem atrações gratuitas para crianças na Fiesp",
+      "id": "s4alxi",
+      "title": "Natal na Paulista 2026: Papai Noel e teatro grátis na Fiesp",
       "description": "O espaço recebe exposições, peças de teatro, apresentações musicais e ações educativas para diferentes públicos. Para descobrir outras atrações e planejar novas visitas, confira também nosso guia do Centro Cultural Fiesp. Natal na Avenida Paulista tem arte digital, Papai Noel, teatro infantil, música e oficinas gratuitas no Centro Cultural Fiesp até 25 de dezembro. O [&hellip;]",
       "category": "infantil",
       "date": "2026-12-25T10:00:00",
@@ -1482,6 +1482,28 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "cgaymg",
+      "title": "Toboágua de onze andares e R$ 61 milhões será inaugurado no interior de SP",
+      "description": "Complexo batizado de Nações abre ao público em 26 de dezembro no Termas dos Laranjais, em Olímpia",
+      "category": "cultura",
+      "date": "2026-12-26T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/termas-dos-laranjais-complexo-nacoes.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/toboagua-de-onze-andares-e-r-61-milhoes-sera-inaugurado-no-interior-de-sp/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/toboagua-de-onze-andares-e-r-61-milhoes-sera-inaugurado-no-interior-de-sp/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
     },
     {
       "id": "e3f5c8",
