@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T02:08:06.986Z",
-  "totalCount": 71,
+  "updatedAt": "2026-12-16T16:57:44.366Z",
+  "totalCount": 72,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -296,9 +296,9 @@
       "featured": true
     },
     {
-      "id": "ccbb19",
-      "title": "Cinema gratuito na Avenida Paulista exibe filmes de Natal",
-      "description": "Que tal assistir a clássicos de Natal na telona sem gastar nada? O Cine Marquise, localizado no Conjunto Nacional, na Avenida Paulista, recebe sessões especiais gratuitas em parceria com a Brasil Cacau. A programação acontece aos sábados e domingos, às 11h, com filmes para entrar no clima das festas de fim de ano. Nos dias [&hellip;]",
+      "id": "uomfga",
+      "title": "Cine Marquise: como foram as sessões grátis de Natal em 2026",
+      "description": "Outros programas da temporada, vários deles grátis, estão no guia de Natal em São Paulo com crianças. O Cine Marquise, localizado no Conjunto Nacional, na Avenida Paulista, programou para dezembro de 2026 sessões especiais gratuitas em parceria com a Brasil Cacau. As sessões foram em dois fins de semana, sempre às 11h, e a programação [&hellip;]",
       "category": "infantil",
       "date": "2026-12-04T15:11:20.000Z",
       "location": "Bela Vista",
@@ -450,50 +450,6 @@
       "featured": false
     },
     {
-      "id": "rw5hwc",
-      "title": "Trem de Natal iluminado da CPTM circula gratuitamente pela Linha 10-Turquesa em São Paulo",
-      "description": "Com decoração natalina, atração percorre pela primeira vez todo o trajeto entre Brás e Rio Grande da Serra",
-      "category": "cultura",
-      "date": "2026-12-09T15:16:49.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-06.37.59.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/trem-de-natal-iluminado-da-cptm-circula-gratuitamente-pela-linha-10-turquesa-em-sao-paulo/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/trem-de-natal-iluminado-da-cptm-circula-gratuitamente-pela-linha-10-turquesa-em-sao-paulo/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": true
-    },
-    {
-      "id": "gg7apm",
-      "title": "Cinema grátis: MIS exibe 12 curtas-metragens sobre diferentes bairros de São Paulo nesta sexta (11)",
-      "description": "Mostra São Paulo em Curtas 2026 acontece às 19h, no Auditório MIS, com produções audiovisuais realizadas em diferentes regiões da capital",
-      "category": "cinema",
-      "date": "2026-12-09T16:31:10.000Z",
-      "location": "Barra Funda",
-      "neighborhood": "Barra Funda",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/maxresdefault.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/cinema-gratis-mis-exibe-12-curtas-metragens-sobre-diferentes-bairros-de-sao-paulo-nesta-sexta-11/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/cinema-gratis-mis-exibe-12-curtas-metragens-sobre-diferentes-bairros-de-sao-paulo-nesta-sexta-11/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cinema"
-      ],
-      "featured": true
-    },
-    {
       "id": "47214t",
       "title": "Horóscopo de hoje (10/12): Lua chega a Capricórnio e a quinta é dia de foco",
       "description": "A quinta-feira é um dia produtivo para quem precisa fechar o ano com entregas importantes",
@@ -626,8 +582,8 @@
       "featured": false
     },
     {
-      "id": "rz3ux2",
-      "title": "Human Bodies São Paulo: exposição com corpos reais, cupom de 10% e entrada grátis até 4 anos",
+      "id": "uqwb39",
+      "title": "Human Bodies SP: corpos reais no Anália Franco, com 10% off",
       "description": "Human Bodies no Shopping Anália Franco, em SP: nove corpos reais em sete galerias, preços, horários, cupom de 10% e entrada grátis até 4 anos.",
       "category": "infantil",
       "date": "2026-12-11T07:03:37.000Z",
@@ -714,15 +670,15 @@
       "featured": true
     },
     {
-      "id": "ao794l",
-      "title": "Exposição de Monet em SP leva crianças para dentro de pinturas com luz, som e movimento",
+      "id": "uy6qs4",
+      "title": "Exposição Monet em SP: cinco salas imersivas, grátis até 5 anos",
       "description": "Mostra no Shopping Parque da Cidade transforma obras do pintor francês em cenários imersivos, com animações, projeções e atividades interativas; visita dura até 90 minutos Já pensou em passear por dentro de uma pintura? Na exposição Monet — Natureza em Movimento, as crianças podem observar campos floridos, jardins, praias e paisagens cobertas de neve de [&hellip;]",
       "category": "infantil",
       "date": "2026-12-11T10:15:02.000Z",
       "location": "São Paulo",
       "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
+      "price": 0,
+      "isFree": true,
       "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_monet_cred_Cesar_de_Araujo_SP_Criancas_-21.jpg",
       "ticketUrl": "https://saopauloparacriancas.com.br/exposicao-monet-em-sp/",
       "source": "SP para Crianças",
@@ -733,7 +689,7 @@
         "criancas",
         "sp"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "w5q5u0",
@@ -868,9 +824,9 @@
       "featured": true
     },
     {
-      "id": "o1xddp",
-      "title": "Caça ao tesouro do Manual do Mundo terá atividade gratuita na Avenida Paulista",
-      "description": "Inspirada no livro “Vinte mil léguas submarinas”, de Júlio Verne, a brincadeira acontece em 12 de dezembro e terá 500 passaportes gratuitos. O Manual do Mundo promove, no dia 12 de dezembro de 2026, sua primeira Caça ao Tesouro em São Paulo. A atividade começa às 9h, na livraria Estante Virtual, no Conjunto Nacional, e [&hellip;]",
+      "id": "4ub8t2",
+      "title": "Caça ao tesouro do Manual do Mundo: como foi a ação na Paulista",
+      "description": "Inspirada no livro “Vinte mil léguas submarinas”, de Júlio Verne, a brincadeira foi marcada para 12 de dezembro de 2026, com 500 passaportes gratuitos. O Manual do Mundo programou para 12 de dezembro de 2026 sua primeira Caça ao Tesouro em São Paulo. A atividade começava às 9h, na livraria Estante Virtual, no Conjunto Nacional, [&hellip;]",
       "category": "infantil",
       "date": "2026-12-12T10:00:00",
       "location": "Bela Vista",
@@ -1088,15 +1044,15 @@
       "featured": true
     },
     {
-      "id": "be5r7i",
-      "title": "Avenida Paulista faz 135 anos com Pokémon e oficina gratuita para crianças!",
-      "description": "Evento acontece neste domingo, 13 de dezembro, e reúne teatro de histórias japonesas, leitura de mangá, jogos, música e atividades culturais em sete instituições da avenida A Avenida Paulista completa 135 anos com uma programação cultural gratuita para aproveitar em família. Neste domingo, 13 de dezembro, a sexta edição da Paulista Cultural promove atividades simultâneas [&hellip;]",
+      "id": "gfb4qh",
+      "title": "Avenida Paulista, 135 anos: como foi a Paulista Cultural 2026",
+      "description": "Quer passear na avenida em outro dia? Veja o guia fixo com o que fazer na Avenida Paulista com crianças. A programação abaixo foi a do aniversário, em 13 de dezembro de 2026. O evento foi programado para domingo, 13 de dezembro de 2026, e reuniu teatro de histórias japonesas, leitura de mangá, jogos, música [&hellip;]",
       "category": "infantil",
       "date": "2026-12-13T10:00:00",
       "location": "Bela Vista",
       "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
+      "price": 35,
+      "isFree": false,
       "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_aniversario_avenida_paulista_.jpg",
       "ticketUrl": "https://saopauloparacriancas.com.br/avenida-paulista-aniversario-sp/",
       "source": "SP para Crianças",
@@ -1107,7 +1063,7 @@
         "criancas",
         "sp"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "9y2iqp",
@@ -1370,6 +1326,72 @@
         "cultura",
         "sp",
         "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "d0wyvr",
+      "title": "Horóscopo de hoje (16/12): quarta-feira pede carinho, generosidade e atenção",
+      "description": "A Lua crescente passa o dia em Peixes e favorece arte, música e gestos solidários",
+      "category": "musica",
+      "date": "2026-12-16T08:00:34.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-16-12-quarta-feira-pede-carinho-generosidade-e-atencao.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-16-12-carinho-generosidade-atencao/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-16-12-carinho-generosidade-atencao/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "8x2o8g",
+      "title": "De Helena a Gohan: os nomes que os brasileiros escolhem para seus bebês",
+      "description": "Levantamento dos cartórios permite conhecer os nomes mais registrados no país. Veja também o que a legislação diz sobre a escolha e a mudança do nome de uma criança. Escolher o nome de um bebê é uma decisão cheia de significado para a família. Há quem prefira homenagear alguém querido, quem procure um nome diferente [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-16T11:03:18.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_bebes_nomes.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/nomes-escolhidos-para-bebes-no-brasil/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/nomes-escolhidos-para-bebes-no-brasil/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "psv48w",
+      "title": "Duas bibliotecas em São Paulo entram para ranking das 100 melhores do mundo",
+      "description": "Seis instituições brasileiras entraram no The Worldworthy 100 de 2026, incluindo as bibliotecas Mário de Andrade e Parque Villa-Lobos",
+      "category": "literatura",
+      "date": "2026-12-16T13:10:10.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/unnamed-2-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/duas-bibliotecas-em-sao-paulo-entra-para-ranking-das-100-melhores-do-mundo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/duas-bibliotecas-em-sao-paulo-entra-para-ranking-das-100-melhores-do-mundo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "literatura"
       ],
       "featured": false
     },
