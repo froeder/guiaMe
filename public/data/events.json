@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:57:44.366Z",
+  "updatedAt": "2026-12-17T12:44:50.003Z",
   "totalCount": 72,
   "sources": [
     "Veja SP",
@@ -450,28 +450,6 @@
       "featured": false
     },
     {
-      "id": "47214t",
-      "title": "Horóscopo de hoje (10/12): Lua chega a Capricórnio e a quinta é dia de foco",
-      "description": "A quinta-feira é um dia produtivo para quem precisa fechar o ano com entregas importantes",
-      "category": "gastronomia",
-      "date": "2026-12-10T08:00:42.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-10-12-Lua-chega-a-Capricornio-e-a-quinta-feira-e-dia-de-foco.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-10-12-lua-capricornio-foco/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-10-12-lua-capricornio-foco/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": false
-    },
-    {
       "id": "sit9op",
       "title": "Tony Tornado, Lincoln Tornado e Nelson Triunfo fazem dois shows gratuitos na Paulista e em Itaquera",
       "description": "Com acompanhamento da Banda Funkessência, encontro histórico da black music e do hip-hop acontece nos dias 9 e 10 de dezembro, às 20h, em SP.",
@@ -512,50 +490,6 @@
         "gratuito",
         "sp",
         "musica"
-      ],
-      "featured": false
-    },
-    {
-      "id": "5v2f2z",
-      "title": "Sesc Parque Dom Pedro II abre sábado (19), veja programação completa",
-      "description": "Nova unidade terá fim de semana inaugural contemplando esportes, peças teatrais e shows",
-      "category": "musica",
-      "date": "2026-12-10T13:24:20.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-13.18.32.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-parque-dom-pedro-ii-abre-sabado-19-veja-programacao-completa/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sesc-parque-dom-pedro-ii-abre-sabado-19-veja-programacao-completa/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "bzoufs",
-      "title": "De iFood a Duolingo: 5 retrospectivas para relembrar seu 2026 e compartilhar nas redes",
-      "description": "Spotify, iFood, YouTube, Duolingo e Google Fotos já liberaram o balanço do ano; veja como encontrar o seu e o que cada um mostra",
-      "category": "gastronomia",
-      "date": "2026-12-10T15:51:05.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/capa-retrospectivas-2026-tela-cheia.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/retrospectivas-2026-spotify-ifood-youtube-duolingo/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/retrospectivas-2026-spotify-ifood-youtube-duolingo/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
       ],
       "featured": false
     },
@@ -1392,6 +1326,72 @@
         "cultura",
         "sp",
         "literatura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bhabi",
+      "title": "‘Vingadores: Doutor Destino’ estreia nos cinemas com a pior avaliação da franquia",
+      "description": "Longa chega aos cinemas nesta quarta (16) com 48% de aprovação no Rotten Tomatoes, a primeira nota ‘podre’ entre os filmes dos Vingadores",
+      "category": "cinema",
+      "date": "2026-12-16T15:06:14.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/21ec6cfca249c93753f22c09edac3016.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/vingadores-doutor-destino-pior-avaliacao-franquia/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/vingadores-doutor-destino-pior-avaliacao-franquia/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cinema"
+      ],
+      "featured": false
+    },
+    {
+      "id": "77ik3v",
+      "title": "Museu de Zoologia da USP tem entrada grátis e permite escolher nome de nova espécie",
+      "description": "Visitantes podem conhecer animais da Amazônia, participar de atividades táteis e votar no nome científico de uma nova espécie de besouro",
+      "category": "exposicao",
+      "date": "2026-12-16T16:20:27.000Z",
+      "location": "Butantã",
+      "neighborhood": "Butantã",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Museu-de-Zoologia-da-USP-tem-entrada-gratis-e-permite-escolher-nome-de-nova-especie.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-zoologia-usp-entrada-gratis-escolher-nome-especie/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-zoologia-usp-entrada-gratis-escolher-nome-especie/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "y8g7k4",
+      "title": "Horóscopo de hoje (17/12): Lua em Áries pede coragem para fazer acontecer",
+      "description": "A Lua muda de ritmo e convida você a tirar os sonhos do papel e deixar para trás o que te impede de avançar",
+      "category": "cultura",
+      "date": "2026-12-17T08:00:15.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-17-12-Lua-em-Aries-pede-coragem-para-fazer-acontecer.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-17-12-lua-aries-coragem/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-17-12-lua-aries-coragem/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
       ],
       "featured": false
     },
