@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T12:44:50.003Z",
-  "totalCount": 72,
+  "updatedAt": "2026-12-18T12:22:42.213Z",
+  "totalCount": 70,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -9,28 +9,6 @@
     "Instituições SP"
   ],
   "events": [
-    {
-      "id": "10eu7f",
-      "title": "Ingressos de Sandy e Junior: datas extras e venda geral em 9/12",
-      "description": "As duas datas extras de Sandy &#038; Junior no Nubank Parque esgotaram. Ainda há ingressos para os quatro shows no MorumBIS, em setembro e outubro de 2027, com venda pela Ticketmaster e na bilheteria oficial.",
-      "category": "infantil",
-      "date": "2026-12-01T13:12:04.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_sandy_veja_quando_abrem_a_nova_venda_de_ingressos_1.jpeg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/sandy-veja-quando-abrem-a-nova-venda-de-ingressos/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/sandy-veja-quando-abrem-a-nova-venda-de-ingressos/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": false
-    },
     {
       "id": "oc5nft",
       "title": "Museu da Língua Portuguesa abre exposição com obras de Vik Muniz e Arthur Bispo do Rosário",
@@ -72,28 +50,6 @@
         "gratuito",
         "sp",
         "musica"
-      ],
-      "featured": false
-    },
-    {
-      "id": "i8ge1c",
-      "title": "7 livros infantis para aproveitar as férias com as crianças",
-      "description": "As férias chegaram e os livros podem fazer parte da programação das crianças. Selecionamos sete títulos da Global Editora que trazem histórias, desenhos, música e brincadeiras. Confira as sugestões e aproveite as ideias para fazer em casa com os pequenos. 1. Serradacapivara.com – Os incríveis desenhos desses homens misteriosos Autoria: Denise Crispun Ilustrações: Mariana Massarani [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-01T17:20:40.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_livros_ferias.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/7-livros-infantis-ferias-criancas/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/7-livros-infantis-ferias-criancas/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
       ],
       "featured": false
     },
@@ -494,31 +450,9 @@
       "featured": false
     },
     {
-      "id": "okl05",
-      "title": "Claudia Raia: “Nunca abaixei a cabeça, por isso sou figura polêmica”",
-      "description": "Prestes a completar 60, a atriz volta a São Paulo com o espetáculo ‘Tarsila, a Brasileira’ e revela preparativos para ‘O Diabo Veste Prada’ e retorno ao cinema",
-      "category": "teatro",
-      "date": "2026-12-11T06:00:12.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/57.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/claudia-raia-amarelinhas-entrevista-tarsila-a-brasileira/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/claudia-raia-amarelinhas-entrevista-tarsila-a-brasileira/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "teatro"
-      ],
-      "featured": false
-    },
-    {
-      "id": "uqwb39",
-      "title": "Human Bodies SP: corpos reais no Anália Franco, com 10% off",
-      "description": "Human Bodies no Shopping Anália Franco, em SP: nove corpos reais em sete galerias, preços, horários, cupom de 10% e entrada grátis até 4 anos.",
+      "id": "8elqsp",
+      "title": "Human Bodies São Paulo: exposição com corpos reais fica em cartaz até fevereiro de 2027; crianças até 4 anos não pagam",
+      "description": "Human Bodies São Paulo, no Shopping Anália Franco: exposição com corpos reais em cartaz até 8/2/2027, preços, horários, grátis até 4 anos e cupom de 10%.",
       "category": "infantil",
       "date": "2026-12-11T07:03:37.000Z",
       "location": "São Paulo",
@@ -534,72 +468,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": true
-    },
-    {
-      "id": "w2tyfn",
-      "title": "Mural SP: Jonathas de Andrade",
-      "description": "Artista mostra, até fevereiro, um conjunto de obras recentes na Nara Roesler Rio de Janeiro",
-      "category": "cinema",
-      "date": "2026-12-11T08:00:49.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Jonathas-Andrade-7.jpg.jpeg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-jonathas-de-andrade/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-jonathas-de-andrade/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cinema"
-      ],
-      "featured": false
-    },
-    {
-      "id": "a00kun",
-      "title": "Horóscopo de hoje (11/12): o que estava emperrado começa a destravar",
-      "description": "Dia bom para fechar a semana com a sensação de dever cumprido",
-      "category": "cultura",
-      "date": "2026-12-11T08:00:54.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-11-12-o-que-estava-emperrado-comeca-destravar/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-11-12-o-que-estava-emperrado-comeca-destravar/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "xca2ai",
-      "title": "O que fazer em São Paulo neste fim de semana (11 a 13/12)",
-      "description": "Mundial de skate com Rayssa Leal, shows de Djavan, feiras de arte independente e exposição sobre o filme ‘Carandiru’ estão entre os destaques da programação",
-      "category": "musica",
-      "date": "2026-12-11T09:06:35.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/ElCabriton_cred_Ju_Rod.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-em-sao-paulo-neste-fim-de-semana-11-a-13-12/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-em-sao-paulo-neste-fim-de-semana-11-a-13-12/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
       ],
       "featured": true
     },
@@ -622,116 +490,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": true
-    },
-    {
-      "id": "w5q5u0",
-      "title": "Morre Macaco Punch: relembre a história do filhote que viralizou com pelúcia",
-      "description": "O macaco que foi adotado por um orangotango de brinquedo morreu nesta sexta-feira (11), no Japão",
-      "category": "gastronomia",
-      "date": "2026-12-11T12:06:03.000Z",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Punch_the_Monkey_Ichikawa_City_Zoo_2026_9.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/morre-macaco-punch-relembre-a-historia-do-filhote-que-viralizou-com-pelucia/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/morre-macaco-punch-relembre-a-historia-do-filhote-que-viralizou-com-pelucia/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": false
-    },
-    {
-      "id": "5k5tyb",
-      "title": "‘O Céu de Durvalina’: solo que homenageia Rolando Boldrin faz últimas sessões",
-      "description": "Em cartaz no Sesc Belenzinho até domingo (13), peça estrelada por Geni Cavalcante mistura causos, memória afetiva e café servido à plateia na Zona Leste",
-      "category": "teatro",
-      "date": "2026-12-11T13:14:54.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/O-ceu-de-Durvalina-foto-de-Ariane-Artioli-17.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-ceu-de-durvalina-solo-que-homenageia-rolando-boldrin-faz-ultimas-sessoes/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-ceu-de-durvalina-solo-que-homenageia-rolando-boldrin-faz-ultimas-sessoes/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "teatro"
-      ],
-      "featured": false
-    },
-    {
-      "id": "in8zfy",
-      "title": "Grátis: celebração de Natal em SP tem café imersivo, realidade virtual e feira de arte",
-      "description": "Programação no Complexo Cultural Oswald de Andrade vai até o domingo (13) e inclui exposições táteis, realidade virtual, música e oficinas",
-      "category": "musica",
-      "date": "2026-12-11T17:33:18.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/20261203_natal_dos_sentidos_-62-1.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-gratis-sp-bom-retiro-cafe-imersivo-realidade-virtual-feira-arte/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-gratis-sp-bom-retiro-cafe-imersivo-realidade-virtual-feira-arte/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "kqxy5v",
-      "title": "Horóscopo de hoje (12/12): a Lua entra em Aquário e o sábado pede amigos e novidades",
-      "description": "A fase crescente favorece colocar planos em movimento neste fim de semana; saiba como aproveitar",
-      "category": "cultura",
-      "date": "2026-12-12T08:00:51.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-12-12-lua-aquario-amigos-novidades/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-12-12-lua-aquario-amigos-novidades/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "cwfm5o",
-      "title": "Centro MariAntonia inaugura exposição sobre a ditadura militar",
-      "description": "Mostra de Evandro Prado, com 33 pinturas e uma instalação, abre nesta quinta (10), na Vila Buarque; entrada é grátis",
-      "category": "exposicao",
-      "date": "2026-12-12T08:27:43.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Fachada_Centro_Universitario_Maria_Antonia_da_Universidade_de_Sao_Paulo.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/centro-mariantonia-inaugura-exposicao-sobre-a-ditadura-militar/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/centro-mariantonia-inaugura-exposicao-sobre-a-ditadura-militar/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
       ],
       "featured": true
     },
@@ -800,28 +558,6 @@
         "sp"
       ],
       "featured": true
-    },
-    {
-      "id": "5ssm3a",
-      "title": "Primeiro longa brasileiro codirigido por pessoa com síndrome de Down estreia nos cinemas",
-      "description": "Documentário ‘Uma em Mil’ acompanha o dia a dia dos irmãos Tiago e Jonatas Rubert e do tio deles",
-      "category": "cinema",
-      "date": "2026-12-12T10:00:03.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Uma-em-Mil_05.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/primeiro-longa-brasileiro-codirigido-por-pessoa-com-sindrome-de-down-estreia-nos-cinemas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/primeiro-longa-brasileiro-codirigido-por-pessoa-com-sindrome-de-down-estreia-nos-cinemas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cinema"
-      ],
-      "featured": false
     },
     {
       "id": "5upsgg",
@@ -1176,8 +912,8 @@
       "featured": false
     },
     {
-      "id": "lsikza",
-      "title": "Theatro Municipal de São Paulo tem visitas gratuitas e atividades para fazer com crianças",
+      "id": "s21040",
+      "title": "Theatro Municipal de SP com crianças: visita e concerto de graça",
       "description": "Um dos edifícios históricos mais famosos da capital pode ser conhecido em família, com visitas educativas, concertos gratuitos e atividades que aproximam os pequenos do universo das artes. Que tal levar as crianças para conhecer um dos espaços culturais mais importantes de São Paulo? O Theatro Municipal, localizado no Centro da cidade, oferece uma programação [&hellip;]",
       "category": "infantil",
       "date": "2026-12-15T15:01:50.000Z",
@@ -1418,6 +1154,204 @@
       "featured": true
     },
     {
+      "id": "rq9mfj",
+      "title": "Carnaval de Rua de São Paulo 2027 terá patrocínio recorde de R$ 36 milhões",
+      "description": "Ambev foi a única participante do novo pregão após redução de 10% no valor mínimo do edital",
+      "category": "cultura",
+      "date": "2026-12-17T12:31:53.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/03/blocos.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/carnaval-de-rua-de-sao-paulo-2027-tera-patrocinio-recorde-de-r-36-milhoes/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/carnaval-de-rua-de-sao-paulo-2027-tera-patrocinio-recorde-de-r-36-milhoes/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bx1js0",
+      "title": "Zona Sul de SP ganha mural com frase de Sérgio Vaz e livros grátis",
+      "description": "Pintura com a frase “Vida Loka é quem estuda” terá abertura neste sábado (19) com samba e visita guiada",
+      "category": "musica",
+      "date": "2026-12-17T14:31:13.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Poeta-Sergio-Vaz-Foto-de-Divulgacao-1-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sergio-vaz-livros-gratis-zona-sul/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sergio-vaz-livros-gratis-zona-sul/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "61lawy",
+      "title": "Quem é Fabiano Wicher, último diretor de Silvio Santos, demitido pelo SBT",
+      "description": "O profissional que estava na emissora há 39 anos é um dos 160 funcionários dispensados; reestruturação encerrou ‘A Praça É Nossa’ e ‘Sábado Animado’",
+      "category": "cultura",
+      "date": "2026-12-17T15:19:55.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Fabiano_Wicher.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-fabiano-wicher-ultimo-diretor-de-silvio-santos-demitido-pelo-sbt/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-fabiano-wicher-ultimo-diretor-de-silvio-santos-demitido-pelo-sbt/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tsykel",
+      "title": "Fernanda Montenegro e pequena Alice estrelam campanha de fim de ano",
+      "description": "Com o conceito ‘Conversar é o que nos torna melhores’, filme criado pela Africa Creative estreou no horário nobre e promove encontro inédito entre as duas",
+      "category": "cinema",
+      "date": "2026-12-17T15:42:33.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Fernanda_Mont.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/fernanda-montenegro-e-pequena-alice-estrelam-campanha-de-fim-de-ano-do-itau/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/fernanda-montenegro-e-pequena-alice-estrelam-campanha-de-fim-de-ano-do-itau/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cinema"
+      ],
+      "featured": false
+    },
+    {
+      "id": "3yv1xe",
+      "title": "Família Tiguez leva projeto audiovisual de Natal ao centro de São Paulo em apresentação gratuita",
+      "description": "Sessão do Cine Iluminado apresenta filme inédito, com música, fantasia e uma história que mistura o nascimento de Jesus e a origem do Papai Noel",
+      "category": "festa",
+      "date": "2026-12-17T16:13:36.000Z",
+      "location": "Barra Funda",
+      "neighborhood": "Barra Funda",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/img-1356-scaled.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/familia-tiguez-leva-projeto-audiovisual-de-natal-ao-centro-de-sao-paulo-em-apresentacao-gratuita/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/familia-tiguez-leva-projeto-audiovisual-de-natal-ao-centro-de-sao-paulo-em-apresentacao-gratuita/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "festa"
+      ],
+      "featured": true
+    },
+    {
+      "id": "2r4gug",
+      "title": "Aliciamento em jogos online em 2026: o que perguntar ao seu filho depois da prisão de suspeito em SP",
+      "description": "Após a prisão de suspeito em Várzea Paulista (SP), veja perguntas para fazer ao seu filho sobre jogos online, onde denunciar e o que muda com a nova lei.",
+      "category": "infantil",
+      "date": "2026-12-17T18:23:42.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1508873696983-2df5293cb32f?w=800&q=80",
+      "ticketUrl": "https://saopauloparacriancas.com.br/aliciamento-em-jogos-online/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/aliciamento-em-jogos-online/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cz3h2i",
+      "title": "Leandro Karnal: “O Jesus de hoje é completamente customizado”",
+      "description": "Historiador narra a trajetória do Homem de Nazaré em novo livro e analisa a criação das tradições de fim de ano e o momento atual",
+      "category": "literatura",
+      "date": "2026-12-18T07:00:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/LEANDROKARNAL14.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/leandro-karnal-jesus-entrevista-amarelinhas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/leandro-karnal-jesus-entrevista-amarelinhas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "literatura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mj51fm",
+      "title": "Mostra ‘Aberto’ estreia no Rio de Janeiro com exposição no Sítio Roberto Burle Marx",
+      "description": "Nascido em São Paulo, projeto reúne mais de 120 obras de grandes nomes da arte brasileira em diálogo com o legado do paisagista",
+      "category": "exposicao",
+      "date": "2026-12-18T07:00:47.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/DJI_20261124081229_0015_D.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mostra-aberto-estreia-no-rio-de-janeiro-com-exposicao-no-sitio-roberto-burle-marx/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mostra-aberto-estreia-no-rio-de-janeiro-com-exposicao-no-sitio-roberto-burle-marx/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "n9w7i3",
+      "title": "Horóscopo de hoje (18/12): a magia do Natal começa nos pequenos gestos",
+      "description": "Lua crescente em Áries traz energia e pede paciência para encarar compras, pendências e festas antes do Natal",
+      "category": "festa",
+      "date": "2026-12-18T08:00:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-18-12-a-magia-do-Natal-comeca-nos-pequenos-gestos.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-18-12-magia-natal-pequenos-gestos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-18-12-magia-natal-pequenos-gestos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
       "id": "45k9we",
       "title": "Aventura de piratas em realidade virtual leva crianças ao Caribe do século XVIII em SP",
       "description": "Experiência imersiva no Shopping Cidade São Paulo permite assumir o comando de um navio, participar de batalhas e explorar o universo do lendário Barba Negra; atração estreia em 18 de dezembro e é indicada para maiores de 8 anos. Já imaginou embarcar em um navio pirata, enfrentar tempestades em alto-mar e explorar uma ilha no [&hellip;]",
@@ -1438,6 +1372,28 @@
         "sp"
       ],
       "featured": false
+    },
+    {
+      "id": "jqv5ay",
+      "title": "Virada do Samba terá 12 horas de shows na quadra da Nenê de Vila Matilde",
+      "description": "Festival acontece em 19 de dezembro, na Zona Leste de São Paulo, com seis atrações ao vivo e três DJs; Ingressos custam a partir de R$ 10",
+      "category": "musica",
+      "date": "2026-12-19T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/VGM-Luiz-Fernando-Petty-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/virada-do-samba-2026-shows-nene-de-vila-matilde/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/virada-do-samba-2026-shows-nene-de-vila-matilde/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
     },
     {
       "id": "6lan9p",
@@ -1482,6 +1438,28 @@
         "tecnologia"
       ],
       "featured": true
+    },
+    {
+      "id": "nwfb0f",
+      "title": "Copa do Mundo Feminina 2027: ingressos a partir de R$ 30, jogos em São Paulo e como comprar",
+      "description": "Nova fase de venda de ingressos começa em 21 de dezembro, aberta ao público geral. Confira as regras para crianças, meia-entrada e como se preparar para assistir ao Mundial em família. Pela primeira vez na história, o Brasil será sede da Copa do Mundo Feminina de Futebol, e as famílias terão a oportunidade de acompanhar [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-21T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_noticias_copa_do_mundo_feminina_2027_1.jpeg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/copa-do-mundo-feminina-2027/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/copa-do-mundo-feminina-2027/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
     },
     {
       "id": "s4alxi",
@@ -1568,28 +1546,6 @@
         "gratuito",
         "sp",
         "musica"
-      ],
-      "featured": false
-    },
-    {
-      "id": "2txlmo",
-      "title": "Exposição imersiva ‘Pixel Zoo Ocean’ transforma o Conjunto Nacional em universo submarino",
-      "description": "Inédita no Brasil, experiência sensorial com projeções monumentais leva crianças e adultos ao fundo do mar na Av. Paulista até 31 de janeiro de 2027.",
-      "category": "exposicao",
-      "date": "2027-01-31T10:00:00",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 25,
-      "isFree": false,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/pixel-zoo-oceanjpg-1170x878-1.png",
-      "ticketUrl": "https://catracalivre.com.br/gira/exposicao-imersiva-pixel-zoo-ocean-transforma-o-conjunto-nacional-em-universo-submarino/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/exposicao-imersiva-pixel-zoo-ocean-transforma-o-conjunto-nacional-em-universo-submarino/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "exposicao"
       ],
       "featured": false
     }
