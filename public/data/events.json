@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:22:42.213Z",
+  "updatedAt": "2026-12-19T11:46:36.528Z",
   "totalCount": 70,
   "sources": [
     "Veja SP",
@@ -120,28 +120,6 @@
       "featured": true
     },
     {
-      "id": "a51ulq",
-      "title": "Crianças aprendem sobre dinheiro brincando de feira no Museu da Bolsa, em São Paulo",
-      "description": "Atividade gratuita apresenta conceitos de educação financeira de forma lúdica, com simulação de compras, escolhas e negociações Como explicar às crianças a diferença entre vontade e necessidade? Uma feira de brincadeira pode ser um bom começo para essa conversa. No Museu da Bolsa do Brasil (MUB3), no Centro Histórico de São Paulo, a atividade Primeira [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-02T12:38:51.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_juca_-5.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/museu-da-bolsa-programacao/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/museu-da-bolsa-programacao/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": true
-    },
-    {
       "id": "ypwkux",
       "title": "‘Natal dos Sentidos’ leva mais de 90 atrações gratuitas e experiências sensoriais ao Bom Retiro",
       "description": "De 3 a 13 de dezembro, Complexo Cultural Oswald de Andrade reúne exposições táteis, realidade virtual, show no escuro, corais e workshops super legais",
@@ -182,28 +160,6 @@
         "gratuito",
         "sp",
         "teatro"
-      ],
-      "featured": false
-    },
-    {
-      "id": "vlglew",
-      "title": "Trem da Alegria reúne gerações em show de 40 anos em São Paulo",
-      "description": "Em 1986, bastava a guitarra de “He-Man” tocar no rádio para muita criança brasileira largar o que estava fazendo e erguer uma espada imaginária no meio da sala (eu mesma fiz isso muitas vezes!). Quarenta anos depois, essas crianças são pais e mães, e a música volta ao palco em São Paulo no domingo, 27 [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-03T15:16:52.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_trem_da_alegria_credhttps___www.instagram.com_tremdaalegria_oficial_-1.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/trem-da-alegria-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/trem-da-alegria-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
       ],
       "featured": false
     },
@@ -560,94 +516,6 @@
       "featured": true
     },
     {
-      "id": "5upsgg",
-      "title": "Natal Iluminado tem oficinas gratuitas neste fim de semana na Avenida Paulista",
-      "description": "Programação reúne atividades de pintura, confecção de fantoches e guirlandas, com entrada gratuita",
-      "category": "exposicao",
-      "date": "2026-12-12T10:00:43.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/FOTO_Pintura-em-tela.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-tem-oficinas-gratuitas-neste-fim-de-semana-na-avenida-paulista/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-iluminado-tem-oficinas-gratuitas-neste-fim-de-semana-na-avenida-paulista/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "4lylve",
-      "title": "Natal em São Paulo: 10 atrações para aproveitar a temporada de festas na cidade",
-      "description": "De espetáculos de luzes e pistas de patinação no gelo a apresentações musicais e feiras de presentes, confira a programação natalina na capital",
-      "category": "festa",
-      "date": "2026-12-12T18:25:29.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/SLIDER-ABERTURA-NATAL.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-10-atracoes-para-aproveitar-a-temporada-de-festas-na-cidade/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-em-sao-paulo-10-atracoes-para-aproveitar-a-temporada-de-festas-na-cidade/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "festa"
-      ],
-      "featured": false
-    },
-    {
-      "id": "d0rzt9",
-      "title": "Império de Casa Verde faz ensaio de rua gratuito na Zona Norte hoje (13)",
-      "description": "Treino ao ar livre na Vila Baruel começa às 18h e prepara a comunidade para o Carnaval 2027, quando a escola homenageia Jaguariúna no Sambódromo do Anhembi",
-      "category": "cultura",
-      "date": "2026-12-13T07:00:55.000Z",
-      "location": "Santana",
-      "neighborhood": "Santana",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Casa_Verde.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/imperio-de-casa-verde-faz-ensaio-de-rua-gratuito-na-zona-norte-hoje-13/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/imperio-de-casa-verde-faz-ensaio-de-rua-gratuito-na-zona-norte-hoje-13/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": true
-    },
-    {
-      "id": "sqqlwc",
-      "title": "Horóscopo de hoje (13/12): Júpiter fica retrógrado e pede um olhar crítico sobre os planos",
-      "description": "Bom momento para reavaliar planos antes de investir mais tempo ou dinheiro neles",
-      "category": "cultura",
-      "date": "2026-12-13T08:00:15.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-13-12-Jupiter-fica-retrogrado-e-pede-um-olhar-critico-sobre-os-planos.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-13-12-jupiter-retrogrado-olhar-critico-planos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-13-12-jupiter-retrogrado-olhar-critico-planos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "dmoyo0",
       "title": "Festival Oito ou Oitenta reúne Dexter, BRIME, roda de samba e graffiti gratuito em Heliópolis",
       "description": "Com shows de rap, DJs, mostra da Fábrica de Cultura e atividades infantis, evento ocupa a COHAB Heliópolis no domingo, 13 de dezembro de 2026.",
@@ -732,50 +600,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": false
-    },
-    {
-      "id": "9y2iqp",
-      "title": "Documentário sobre o Teatro de Contêiner estreia com sessões grátis",
-      "description": "Filme ‘Enquanto Havia um Teatro’ reconstitui a história do espaço da Cia. Mungunzá, demolido em março, e tem sessões gratuitas a partir de domingo (13)",
-      "category": "teatro",
-      "date": "2026-12-13T16:08:56.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/05/1FachadaConteinerGui-Christ.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-teatro-de-conteiner-enquanto-havia-um-teatro-estreia/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/documentario-teatro-de-conteiner-enquanto-havia-um-teatro-estreia/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "teatro"
-      ],
-      "featured": true
-    },
-    {
-      "id": "oa8ozv",
-      "title": "Horóscopo de hoje (14/12): Lua em Aquário pede soluções na reta final do ano",
-      "description": "Com o Natal se aproximando, a agenda aperta entre entregas e confraternizações",
-      "category": "cultura",
-      "date": "2026-12-14T08:00:06.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-14-12-Lua-em-Aquario-pede-solucoes-na-reta-final-do-ano.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-14-12-lua-aquario-solucoes/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-14-12-lua-aquario-solucoes/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
       ],
       "featured": false
     },
@@ -1352,6 +1176,28 @@
       "featured": false
     },
     {
+      "id": "m56o78",
+      "title": "Roberto Carlos adia show no Ginásio do Corinthians por resfriado; veja nova data",
+      "description": "Apresentação marcada para hoje (18) passa para terça (22), no mesmo local e horário; ingressos seguem válidos e devolução pode ser solicitada até domingo (20)",
+      "category": "musica",
+      "date": "2026-12-18T09:30:45.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Roberto_Carlos.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-adia-show-no-ginasio-do-corinthians-por-resfriado-veja-nova-data/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-adia-show-no-ginasio-do-corinthians-por-resfriado-veja-nova-data/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
       "id": "45k9we",
       "title": "Aventura de piratas em realidade virtual leva crianças ao Caribe do século XVIII em SP",
       "description": "Experiência imersiva no Shopping Cidade São Paulo permite assumir o comando de um navio, participar de batalhas e explorar o universo do lendário Barba Negra; atração estreia em 18 de dezembro e é indicada para maiores de 8 anos. Já imaginou embarcar em um navio pirata, enfrentar tempestades em alto-mar e explorar uma ilha no [&hellip;]",
@@ -1370,6 +1216,160 @@
         "familia",
         "criancas",
         "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "u8cemt",
+      "title": "Após reforma, Aquário de Santos reabre com 2 mil ingressos gratuitos",
+      "description": "Fechado desde junho de 2025, espaço recebeu investimento de R$ 9,5 milhões e ganhou sala imersiva",
+      "category": "cultura",
+      "date": "2026-12-18T12:54:32.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2016/11/24480_anderson-bianchi_8621.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/apos-reforma-aquario-de-santos-reabre-com-2-mil-ingressos-gratuitos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/apos-reforma-aquario-de-santos-reabre-com-2-mil-ingressos-gratuitos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": true
+    },
+    {
+      "id": "p1vmw7",
+      "title": "Novo mural na Rua Augusta reinterpreta ‘O Vendedor de Frutas’, de Tarsila do Amaral",
+      "description": "Obra assinada por Kelvin Koubik na empenade um edifício no número 1.044 ocupa 400 m²",
+      "category": "cultura",
+      "date": "2026-12-18T13:18:07.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.32.29.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/novo-mural-na-rua-augusta-reinterpreta-o-vendedor-de-frutas-de-tarsila-do-amaral/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/novo-mural-na-rua-augusta-reinterpreta-o-vendedor-de-frutas-de-tarsila-do-amaral/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "556r6t",
+      "title": "Museu da Língua Portuguesa tem nova exposição, Estação Férias e ingressos gratuitos em janeiro",
+      "description": "Museu na Estação da Luz recebe mostra sobre a diversidade dos países de língua portuguesa e prepara atividades para crianças nas férias; veja como aproveitar os dias de gratuidade e a campanha de ingressos grátis As férias escolares são uma oportunidade para conhecer o Museu da Língua Portuguesa, na região da Estação da Luz, no [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-18T15:07:31.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_museu_da_lingua_portuguesa_-1.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/museu-da-lingua-portuguesa-programacao/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/museu-da-lingua-portuguesa-programacao/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "jxs7fv",
+      "title": "Natal no Shopping Center Norte tem urso gigante, carrossel, show de neve e atrações gratuitas para crianças",
+      "description": "Vila natalina inspirada nas vitrines de Nova York reúne oito experiências na Praça de Eventos, incluindo oficina de cartinhas, jogos interativos, fotos com Papai Noel e carrossel solidário de R$10. O Natal do Shopping Center Norte, na Zona Norte de São Paulo, ganhou uma vila temática com atrações para crianças e adultos. Com o tema [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-18T15:30:58.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_natal_center_norte_.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/shopping-center-norte-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/shopping-center-norte-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "eb843n",
+      "title": "Quem é Mariana Lobato Botter, escritora estreante que venceu o Jabuti 2026",
+      "description": "Em ‘Pitangas Verdes’, seu primeiro romance publicado, a autora aborda luto, sobrecarga feminina e relações entre mães e filhos",
+      "category": "literatura",
+      "date": "2026-12-19T08:00:04.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Copia-de-LIVRO-MARIANA-1.JPG-e1797534281683.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mariana-lobato-botter-escritora-estreante-que-venceu-o-jabuti-2026/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mariana-lobato-botter-escritora-estreante-que-venceu-o-jabuti-2026/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "literatura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mtfy49",
+      "title": "Por dentro do novo Sesc: Parque Dom Pedro II abre neste sábado com piscinas, teatro e jardins suspensos no centro",
+      "description": "Nova unidade ocupa seis andares e reúne espaços de esporte, cultura, lazer e convivência",
+      "category": "teatro",
+      "date": "2026-12-19T08:00:16.000Z",
+      "location": "Centro Histórico",
+      "neighborhood": "Centro Histórico",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/SESCPQDPEDRO18.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/por-dentro-do-novo-sesc-parque-dom-pedro-ii-abre-neste-sabado-com-piscinas-teatro-e-jardins-suspensos-no-centro/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/por-dentro-do-novo-sesc-parque-dom-pedro-ii-abre-neste-sabado-com-piscinas-teatro-e-jardins-suspensos-no-centro/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
+      "id": "s43jil",
+      "title": "Horóscopo de hoje (19/12): o aconchego de casa também é um presente nesta época do ano",
+      "description": "A semana do Natal promete ser cheia, por isso vale guardar energia; veja como aproveitar o sábado",
+      "category": "cultura",
+      "date": "2026-12-19T08:00:36.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-19-12-o-aconchego-de-casa-tambem-e-um-presente-nesta-epoca-do-ano.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-19-12-aconchego-casa/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-19-12-aconchego-casa/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
       ],
       "featured": false
     },
