@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:46:36.528Z",
+  "updatedAt": "2026-12-20T11:53:48.636Z",
   "totalCount": 70,
   "sources": [
     "Veja SP",
@@ -626,28 +626,6 @@
       "featured": true
     },
     {
-      "id": "9mrr0m",
-      "title": "Quem era Caio Vieira, diretor de clipes de Marina Sena que morreu aos 30 anos",
-      "description": "Cineasta mineiro assinava produções para artistas nacionais e internacionais, como Iza, Carly Rae Jepsen e o grupo Katseye",
-      "category": "cultura",
-      "date": "2026-12-14T11:27:24.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/SaveClip.App_958753136_18089662739554370_4587925042471133334_n.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-era-caio-vieira-diretor-de-clipes-de-marina-sena-que-morreu-aos-30-anos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-era-caio-vieira-diretor-de-clipes-de-marina-sena-que-morreu-aos-30-anos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "18u761",
       "title": "MASP terá exposição inédita de Van Gogh e programação especial em 2027",
       "description": "MASP completa 80 anos em 2027 com exposição inédita de Van Gogh e programação sobre arte e loucura. Confira datas, atrações e ingressos Para consultar informações sobre o acervo, a estrutura, a visitação com crianças e outras orientações práticas, acesse nosso guia completo: MASP com crianças: exposição de Van Gogh, acervo, ingressos e informações para [&hellip;]",
@@ -670,72 +648,6 @@
       "featured": false
     },
     {
-      "id": "ara066",
-      "title": "USP abre inscrições para atividades esportivas nas férias de verão; veja como participar",
-      "description": "Programa Férias de Verão da USP oferece 29 modalidades esportivas entre janeiro e fevereiro de 2027",
-      "category": "cultura",
-      "date": "2026-12-14T15:22:36.000Z",
-      "location": "Butantã",
-      "neighborhood": "Butantã",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/CEPEUSP_-Raia_-Foto-Marcos-Santos-049-1.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/usp-abre-inscricoes-para-atividades-esportivas-nas-ferias-de-verao-veja-como-participar/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/usp-abre-inscricoes-para-atividades-esportivas-nas-ferias-de-verao-veja-como-participar/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "k2yr46",
-      "title": "‘Vingadores: Doutor Destino’ e ‘Duna 3’ têm estreias antecipadas nos cinemas",
-      "description": "Dois dos filmes mais aguardados do ano chegam às telonas brasileiras a partir desta terça-feira (15); ingressos já estão à venda",
-      "category": "gastronomia",
-      "date": "2026-12-14T18:23:20.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/d0429ac9b8afeca6361b657d65a4b6d4.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/vingadores-doutor-destino-e-duna-3-tem-estreias-antecipadas-nos-cinemas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/vingadores-doutor-destino-e-duna-3-tem-estreias-antecipadas-nos-cinemas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "gastronomia"
-      ],
-      "featured": false
-    },
-    {
-      "id": "u9u4yk",
-      "title": "Horóscopo de hoje (15/12): a Lua em Peixes convida a ouvir o coração e respeitar seus limites",
-      "description": "A Lua crescente passa o dia em Peixes e deixa o clima mais sensível e intuitivo",
-      "category": "cultura",
-      "date": "2026-12-15T08:00:38.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-15-12-Lua-em-Peixes-convida-a-ouvir-o-coracao-e-respeitar-seus-limites.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-15-12-lua-peixes-ouvir-coracao-respeitar-limites/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-15-12-lua-peixes-ouvir-coracao-respeitar-limites/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "s21040",
       "title": "Theatro Municipal de SP com crianças: visita e concerto de graça",
       "description": "Um dos edifícios históricos mais famosos da capital pode ser conhecido em família, com visitas educativas, concertos gratuitos e atividades que aproximam os pequenos do universo das artes. Que tal levar as crianças para conhecer um dos espaços culturais mais importantes de São Paulo? O Theatro Municipal, localizado no Centro da cidade, oferece uma programação [&hellip;]",
@@ -754,28 +666,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": true
-    },
-    {
-      "id": "nrqhwj",
-      "title": "Racionais MC’s lançam jogo gratuito ambientado em São Paulo",
-      "description": "Game traz missão para salvar Mano Brown e permite desbloquear prévias de canções e clipes do grupo",
-      "category": "tecnologia",
-      "date": "2026-12-15T15:45:21.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/videoframe_32117.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/racionais-mcs-lancam-jogo-gratuito-ambientado-em-sao-paulo/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/racionais-mcs-lancam-jogo-gratuito-ambientado-em-sao-paulo/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "tecnologia"
       ],
       "featured": true
     },
@@ -1176,6 +1066,28 @@
       "featured": false
     },
     {
+      "id": "kzxz5z",
+      "title": "Mural SP: Emmanuel Nassar",
+      "description": "Artista plástico contemporâneo morreu no sábado (12), aos 77 anos",
+      "category": "cultura",
+      "date": "2026-12-18T08:00:19.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Emmanuel-Nassar-2026_ph-Ana-Dias_3.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-emmanuel-nassar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-emmanuel-nassar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "m56o78",
       "title": "Roberto Carlos adia show no Ginásio do Corinthians por resfriado; veja nova data",
       "description": "Apresentação marcada para hoje (18) passa para terça (22), no mesmo local e horário; ingressos seguem válidos e devolução pode ser solicitada até domingo (20)",
@@ -1374,6 +1286,28 @@
       "featured": false
     },
     {
+      "id": "iu9ui9",
+      "title": "Como decorar a mesa de Natal e réveillon segundo especialistas",
+      "description": "Mariana Meneghel e Fe Saade ensinam combinações de cores, uso de louças e montagem de arranjos com frutas para as festas",
+      "category": "festa",
+      "date": "2026-12-19T09:54:45.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/IMGP5800.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/como-decorar-a-mesa-de-natal-e-reveillon-segundo-especialistas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/como-decorar-a-mesa-de-natal-e-reveillon-segundo-especialistas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
       "id": "jqv5ay",
       "title": "Virada do Samba terá 12 horas de shows na quadra da Nenê de Vila Matilde",
       "description": "Festival acontece em 19 de dezembro, na Zona Leste de São Paulo, com seis atrações ao vivo e três DJs; Ingressos custam a partir de R$ 10",
@@ -1387,6 +1321,72 @@
       "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/virada-do-samba-2026-shows-nene-de-vila-matilde/",
       "source": "Veja SP",
       "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/virada-do-samba-2026-shows-nene-de-vila-matilde/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "57l24w",
+      "title": "Quem eram os pais de Selton Mello, que inspiraram seu novo filme?",
+      "description": "Ator e diretor conta que a morte de Selva, em 2024, e a de Dalton, em julho deste ano, inspiraram ‘O Tempo das Coisas’",
+      "category": "cinema",
+      "date": "2026-12-19T11:56:11.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/seltonmello.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-eram-os-pais-de-selton-mello-que-inspiraram-seu-novo-filme/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-eram-os-pais-de-selton-mello-que-inspiraram-seu-novo-filme/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cinema"
+      ],
+      "featured": false
+    },
+    {
+      "id": "m9bioh",
+      "title": "Horóscopo de hoje (20/12): o domingo pede para desacelerar e aproveitar o que realmente importa",
+      "description": "A Lua em Touro convida a valorizar os afetos e as pequenas alegrias no último domingo antes das festas de fim de ano",
+      "category": "festa",
+      "date": "2026-12-20T08:00:23.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-20-12-o-domingo-pede-para-desacelerar-e-aproveitar-o-que-realmente-importa.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-20-12-desacelerar-aproveitar-o-que-importa/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-20-12-desacelerar-aproveitar-o-que-importa/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ie4sph",
+      "title": "Com “orquestra de papel”, projeto de musicalização transforma rotina de 3 mil alunos em SP",
+      "description": "Iniciativa da Seduc-SP com a Fundação Bachiana, de João Carlos Martins, e a SOMOS Educação levou aulas a 50 escolas estaduais em 2026",
+      "category": "musica",
+      "date": "2026-12-20T08:00:42.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Musicalizacao.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/com-orquestra-de-papel-projeto-de-musicalizacao-transforma-rotina-de-3-mil-alunos-em-sp/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/com-orquestra-de-papel-projeto-de-musicalizacao-transforma-rotina-de-3-mil-alunos-em-sp/",
       "tags": [
         "vejasp",
         "cultura",
@@ -1484,26 +1484,26 @@
       "featured": true
     },
     {
-      "id": "cgaymg",
-      "title": "Toboágua de onze andares e R$ 61 milhões será inaugurado no interior de SP",
-      "description": "Complexo batizado de Nações abre ao público em 26 de dezembro no Termas dos Laranjais, em Olímpia",
-      "category": "cultura",
-      "date": "2026-12-26T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/termas-dos-laranjais-complexo-nacoes.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/toboagua-de-onze-andares-e-r-61-milhoes-sera-inaugurado-no-interior-de-sp/",
+      "id": "93hcxt",
+      "title": "Natal do Ibira leva mais de 200 mil ao Parque Ibirapuera e retoma Cortejo do Papai Noel neste sábado (19)",
+      "description": "Evento gratuito segue até 3 de janeiro de 2027; apenas no domingo (13), parque registrou pico de 113 mil visitantes",
+      "category": "musica",
+      "date": "2027-01-03T10:00:00",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/HOR_Chegada-do-Papai-Noel-Natal-do-Ibira.jpg.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-do-ibira-leva-mais-de-200-mil-ao-parque-ibirapuera-e-retoma-cortejo-do-papai-noel-neste-sabado-19/",
       "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/toboagua-de-onze-andares-e-r-61-milhoes-sera-inaugurado-no-interior-de-sp/",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-do-ibira-leva-mais-de-200-mil-ao-parque-ibirapuera-e-retoma-cortejo-do-papai-noel-neste-sabado-19/",
       "tags": [
         "vejasp",
         "cultura",
         "sp",
-        "cultura"
+        "musica"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "e3f5c8",
