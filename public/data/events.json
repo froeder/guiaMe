@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T11:53:48.636Z",
-  "totalCount": 70,
+  "updatedAt": "2026-12-21T14:46:46.190Z",
+  "totalCount": 69,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -670,72 +670,6 @@
       "featured": true
     },
     {
-      "id": "m1btle",
-      "title": "Museu do Ipiranga terá entrada gratuita em todos os domingos de janeiro",
-      "description": "Professores das redes públicas de SP não pagam; veja quem tem gratuidade e meia e como planejar o passeio",
-      "category": "exposicao",
-      "date": "2026-12-15T16:36:41.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Foto-Jose-Rosael-2.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-do-ipiranga-entrada-gratuita-todos-domingos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-do-ipiranga-entrada-gratuita-todos-domingos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "f1acz3",
-      "title": "Quem é o brasileiro que entrou na pré-lista do Oscar 2027",
-      "description": "Paulistano Adolpho Veloso pode receber segunda indicação seguida à premiação",
-      "category": "cultura",
-      "date": "2026-12-15T19:17:54.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/01/image-w856.webp",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-adolpho-veloso-brasileiro-pre-lista-oscar-2027/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-adolpho-veloso-brasileiro-pre-lista-oscar-2027/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "d0wyvr",
-      "title": "Horóscopo de hoje (16/12): quarta-feira pede carinho, generosidade e atenção",
-      "description": "A Lua crescente passa o dia em Peixes e favorece arte, música e gestos solidários",
-      "category": "musica",
-      "date": "2026-12-16T08:00:34.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-16-12-quarta-feira-pede-carinho-generosidade-e-atencao.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-16-12-carinho-generosidade-atencao/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-16-12-carinho-generosidade-atencao/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
       "id": "8x2o8g",
       "title": "De Helena a Gohan: os nomes que os brasileiros escolhem para seus bebês",
       "description": "Levantamento dos cartórios permite conhecer os nomes mais registrados no país. Veja também o que a legislação diz sobre a escolha e a mudança do nome de uma criança. Escolher o nome de um bebê é uma decisão cheia de significado para a família. Há quem prefira homenagear alguém querido, quem procure um nome diferente [&hellip;]",
@@ -754,28 +688,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": false
-    },
-    {
-      "id": "psv48w",
-      "title": "Duas bibliotecas em São Paulo entram para ranking das 100 melhores do mundo",
-      "description": "Seis instituições brasileiras entraram no The Worldworthy 100 de 2026, incluindo as bibliotecas Mário de Andrade e Parque Villa-Lobos",
-      "category": "literatura",
-      "date": "2026-12-16T13:10:10.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/unnamed-2-1.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/duas-bibliotecas-em-sao-paulo-entra-para-ranking-das-100-melhores-do-mundo/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/duas-bibliotecas-em-sao-paulo-entra-para-ranking-das-100-melhores-do-mundo/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "literatura"
       ],
       "featured": false
     },
@@ -1396,6 +1308,28 @@
       "featured": true
     },
     {
+      "id": "gvtszd",
+      "title": "O segredo para organizar ceias de fim de ano sem exaustão",
+      "description": "Escolha criteriosa de cardápios leves e contagem de convidados evitam desgaste nas celebrações em casa",
+      "category": "cultura",
+      "date": "2026-12-20T09:49:06.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/IMGP5856.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-segredo-para-organizar-ceias-de-fim-de-ano-sem-exaustao/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-segredo-para-organizar-ceias-de-fim-de-ano-sem-exaustao/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "6lan9p",
       "title": "Peça ‘A História dos Ursos Pandas’ faz temporada no Teatro Escola Macunaíma",
       "description": "Com texto do dramaturgo romeno Matéi Visniec, montagem integra a 105ª Mostra da escola e tem sessões nos dias 18, 19 e 20 de dezembro de 2026.",
@@ -1438,6 +1372,50 @@
         "tecnologia"
       ],
       "featured": true
+    },
+    {
+      "id": "ju996v",
+      "title": "O que fazer na Pinacoteca? Conheça os três prédios do museu",
+      "description": "Museu de arte mais antigo da cidade tem entrada gratuita aos sábados e no segundo domingo do mês",
+      "category": "exposicao",
+      "date": "2026-12-20T17:05:18.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/01/Pinacoteca_Foto-Levi-Fanan.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-pinacoteca-conheca-tres-predios-museu/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-pinacoteca-conheca-tres-predios-museu/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "sykqlh",
+      "title": "Horóscopo de hoje (21/12): o Sol entra em Capricórnio e é tempo de estabelecer metas",
+      "description": "O momento favorece planos, sonhos e decisões para o ano que está por vir",
+      "category": "cultura",
+      "date": "2026-12-21T08:00:02.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-21-12-o-Sol-entra-em-Capricornio-e-e-tempo-de-estabelecer-metas.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-21-12-sol-capricornio-estabelecer-metas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-21-12-sol-capricornio-estabelecer-metas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
     },
     {
       "id": "nwfb0f",
