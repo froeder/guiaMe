@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T14:46:46.190Z",
-  "totalCount": 69,
+  "updatedAt": "2026-12-22T13:47:13.594Z",
+  "totalCount": 68,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -160,28 +160,6 @@
         "gratuito",
         "sp",
         "teatro"
-      ],
-      "featured": false
-    },
-    {
-      "id": "kiyibb",
-      "title": "Passeios do Sesc para crianças em janeiro de 2027: 15 roteiros com museus, natureza e vivências culturais",
-      "description": "Oba! Bora Passear!: 15 passeios do Sesc para crianças em janeiro de 2027, com museus, barco no Tietê e trilhas. Veja datas, saídas, valores e inscrições.",
-      "category": "infantil",
-      "date": "2026-12-04T09:24:14.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_Mundo_das_criancas_creddivulgacaosesc_.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/sesc-passeios-ferias-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/sesc-passeios-ferias-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
       ],
       "featured": false
     },
@@ -494,28 +472,6 @@
       "featured": true
     },
     {
-      "id": "dz00m5",
-      "title": "Slowkids leva brincadeiras indígenas e africanas ao Horto Florestal em evento gratuito",
-      "description": "Encontro acontece em 12 de dezembro e reúne oficinas, contação de histórias, música, exposição e atividades inclusivas para crianças. As crianças poderão conhecer brincadeiras de diferentes culturas, explorar elementos da natureza e participar de atividades ao ar livre no Origens do Brincar, nova fase do projeto Slowkids. O encontro gratuito será realizado no sábado, 12 [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-12T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_Lupa_Slowkids_Lucian_Borgescredito.png",
-      "ticketUrl": "https://saopauloparacriancas.com.br/slowkids-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/slowkids-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": true
-    },
-    {
       "id": "dmoyo0",
       "title": "Festival Oito ou Oitenta reúne Dexter, BRIME, roda de samba e graffiti gratuito em Heliópolis",
       "description": "Com shows de rap, DJs, mostra da Fábrica de Cultura e atividades infantis, evento ocupa a COHAB Heliópolis no domingo, 13 de dezembro de 2026.",
@@ -692,72 +648,6 @@
       "featured": false
     },
     {
-      "id": "bhabi",
-      "title": "‘Vingadores: Doutor Destino’ estreia nos cinemas com a pior avaliação da franquia",
-      "description": "Longa chega aos cinemas nesta quarta (16) com 48% de aprovação no Rotten Tomatoes, a primeira nota ‘podre’ entre os filmes dos Vingadores",
-      "category": "cinema",
-      "date": "2026-12-16T15:06:14.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/21ec6cfca249c93753f22c09edac3016.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/vingadores-doutor-destino-pior-avaliacao-franquia/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/vingadores-doutor-destino-pior-avaliacao-franquia/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cinema"
-      ],
-      "featured": false
-    },
-    {
-      "id": "77ik3v",
-      "title": "Museu de Zoologia da USP tem entrada grátis e permite escolher nome de nova espécie",
-      "description": "Visitantes podem conhecer animais da Amazônia, participar de atividades táteis e votar no nome científico de uma nova espécie de besouro",
-      "category": "exposicao",
-      "date": "2026-12-16T16:20:27.000Z",
-      "location": "Butantã",
-      "neighborhood": "Butantã",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Museu-de-Zoologia-da-USP-tem-entrada-gratis-e-permite-escolher-nome-de-nova-especie.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-zoologia-usp-entrada-gratis-escolher-nome-especie/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-zoologia-usp-entrada-gratis-escolher-nome-especie/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "y8g7k4",
-      "title": "Horóscopo de hoje (17/12): Lua em Áries pede coragem para fazer acontecer",
-      "description": "A Lua muda de ritmo e convida você a tirar os sonhos do papel e deixar para trás o que te impede de avançar",
-      "category": "cultura",
-      "date": "2026-12-17T08:00:15.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-17-12-Lua-em-Aries-pede-coragem-para-fazer-acontecer.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-17-12-lua-aries-coragem/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-17-12-lua-aries-coragem/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "ut0hth",
       "title": "Itaú Cultural mergulha na vida e na obra de Luiz Gonzaga em nova exposição gratuita",
       "description": "Com discos raros, fotografias, figurinos e registros audiovisuais, mostra gratuita fica em cartaz de 17 de dezembro de 2026 a 11 de abril de 2027.",
@@ -776,50 +666,6 @@
         "gratuito",
         "sp",
         "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "rq9mfj",
-      "title": "Carnaval de Rua de São Paulo 2027 terá patrocínio recorde de R$ 36 milhões",
-      "description": "Ambev foi a única participante do novo pregão após redução de 10% no valor mínimo do edital",
-      "category": "cultura",
-      "date": "2026-12-17T12:31:53.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/03/blocos.webp",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/carnaval-de-rua-de-sao-paulo-2027-tera-patrocinio-recorde-de-r-36-milhoes/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/carnaval-de-rua-de-sao-paulo-2027-tera-patrocinio-recorde-de-r-36-milhoes/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "bx1js0",
-      "title": "Zona Sul de SP ganha mural com frase de Sérgio Vaz e livros grátis",
-      "description": "Pintura com a frase “Vida Loka é quem estuda” terá abertura neste sábado (19) com samba e visita guiada",
-      "category": "musica",
-      "date": "2026-12-17T14:31:13.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Poeta-Sergio-Vaz-Foto-de-Divulgacao-1-1.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sergio-vaz-livros-gratis-zona-sul/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sergio-vaz-livros-gratis-zona-sul/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
       ],
       "featured": true
     },
@@ -1119,7 +965,7 @@
       "neighborhood": "São Paulo",
       "price": 0,
       "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_natal_center_norte_.jpg",
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_natal_center_norte_Cred-12.jpg",
       "ticketUrl": "https://saopauloparacriancas.com.br/shopping-center-norte-sp/",
       "source": "SP para Crianças",
       "sourceUrl": "https://saopauloparacriancas.com.br/shopping-center-norte-sp/",
@@ -1374,6 +1220,28 @@
       "featured": true
     },
     {
+      "id": "eoumro",
+      "title": "Brinkedin 2026: campanha de doação de brinquedos no Natal usa o jargão do LinkedIn para dar ‘emprego’ a brinquedos parados",
+      "description": "Brinkedin recebe doações de brinquedos para o Natal até 20 de dezembro no Rio de Janeiro; quem mora em outras cidades acha instituições pelo CEP.",
+      "category": "infantil",
+      "date": "2026-12-20T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1508873696983-2df5293cb32f?w=800&q=80",
+      "ticketUrl": "https://saopauloparacriancas.com.br/brinkedin-doacao-de-brinquedos-natal/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/brinkedin-doacao-de-brinquedos-natal/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
       "id": "ju996v",
       "title": "O que fazer na Pinacoteca? Conheça os três prédios do museu",
       "description": "Museu de arte mais antigo da cidade tem entrada gratuita aos sábados e no segundo domingo do mês",
@@ -1440,6 +1308,94 @@
       "featured": false
     },
     {
+      "id": "k72kzc",
+      "title": "Como visitar o Masp: preços, horários e dias de entrada gratuita",
+      "description": "Museu tem acervo distribuído em dois prédios na Avenida Paulista, visitas mediadas e gratuidade às terças e sextas-feiras",
+      "category": "exposicao",
+      "date": "2026-12-21T15:45:53.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Como-visitar-o-Masp-precos-horarios-e-dias-de-entrada-gratuita.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/masp-precos-horarios-entrada-gratuita/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/masp-precos-horarios-entrada-gratuita/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "p4pkjt",
+      "title": "Forró com crianças em SP: Natal do CTN 2026 tem oficina, Papai Noel e música ao vivo; Forró do Bom anima o Anhangabaú",
+      "description": "Forró com crianças em SP: o Natal do CTN, no Limão, tem oficina, Papai Noel e música ao vivo em 19 e 20/12; o Forró do Bom anima o Anhangabaú.",
+      "category": "infantil",
+      "date": "2026-12-21T16:44:06.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1508873696983-2df5293cb32f?w=800&q=80",
+      "ticketUrl": "https://saopauloparacriancas.com.br/forro-com-criancas-sao-paulo-dezembro/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/forro-com-criancas-sao-paulo-dezembro/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "l21zky",
+      "title": "Obra dos Demônios da Garoa é reconhecida como Patrimônio Cultural Imaterial de São Paulo",
+      "description": "Projeto de Teonilio Barba (PT) destaca a importância do grupo para a preservação do samba paulistano",
+      "category": "musica",
+      "date": "2026-12-21T19:05:28.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/09/unnamed-27.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/obra-dos-demonios-da-garoa-e-reconhecida-como-patrimonio-cultural-imaterial-de-sao-paulo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/obra-dos-demonios-da-garoa-e-reconhecida-como-patrimonio-cultural-imaterial-de-sao-paulo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "f2v9n5",
+      "title": "Horóscopo de hoje (22/12): veja o que os astros reservam para o seu signo nesta terça-feira",
+      "description": "Com a Lua em Gêmeos, o dia será de conversas, preparativos e decisões de última hora",
+      "category": "gastronomia",
+      "date": "2026-12-22T08:00:35.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-22-12-veja-o-que-os-astros-reservam-para-o-seu-signo-nesta-terca-feira.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-22-12-astros-reservam-signo-terca-feira/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-22-12-astros-reservam-signo-terca-feira/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
       "id": "s4alxi",
       "title": "Natal na Paulista 2026: Papai Noel e teatro grátis na Fiesp",
       "description": "O espaço recebe exposições, peças de teatro, apresentações musicais e ações educativas para diferentes públicos. Para descobrir outras atrações e planejar novas visitas, confira também nosso guia do Centro Cultural Fiesp. Natal na Avenida Paulista tem arte digital, Papai Noel, teatro infantil, música e oficinas gratuitas no Centro Cultural Fiesp até 25 de dezembro. O [&hellip;]",
@@ -1460,6 +1416,28 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "ym1ry3",
+      "title": "Estação da Linha 9-Esmeralda ganha cenário de Harry Potter",
+      "description": "Até 31 de dezembro, fãs da saga poderão visitar espaços temáticos na estação Morumbi-Claro",
+      "category": "cultura",
+      "date": "2026-12-31T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/unnamed-1.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/estacao-da-linha-9-esmeralda-ganha-cenario-de-harry-potter/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/estacao-da-linha-9-esmeralda-ganha-cenario-de-harry-potter/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
     },
     {
       "id": "93hcxt",
