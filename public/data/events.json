@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T13:47:13.594Z",
-  "totalCount": 68,
+  "updatedAt": "2026-12-23T13:28:56.632Z",
+  "totalCount": 69,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -96,28 +96,6 @@
         "musica"
       ],
       "featured": false
-    },
-    {
-      "id": "vrs283",
-      "title": "Festival 2026 Em Cena leva 23 espetáculos gratuitos com Taís Araujo e Drica Moraes a teatros de SP",
-      "description": "De 2 a 20 de dezembro, 23 espetáculos de teatro, dança e circo ocupam cinco teatros municipais de São Paulo com entrada gratuita",
-      "category": "teatro",
-      "date": "2026-12-02T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/unnamed-93.png",
-      "ticketUrl": "https://catracalivre.com.br/gira/festival-2026-em-cena-leva-23-espetaculos-gratuitos-com-tais-araujo-e-drica-moraes-a-teatros-de-sp/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/festival-2026-em-cena-leva-23-espetaculos-gratuitos-com-tais-araujo-e-drica-moraes-a-teatros-de-sp/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "teatro"
-      ],
-      "featured": true
     },
     {
       "id": "ypwkux",
@@ -450,28 +428,6 @@
       "featured": true
     },
     {
-      "id": "4ub8t2",
-      "title": "Caça ao tesouro do Manual do Mundo: como foi a ação na Paulista",
-      "description": "Inspirada no livro “Vinte mil léguas submarinas”, de Júlio Verne, a brincadeira foi marcada para 12 de dezembro de 2026, com 500 passaportes gratuitos. O Manual do Mundo programou para 12 de dezembro de 2026 sua primeira Caça ao Tesouro em São Paulo. A atividade começava às 9h, na livraria Estante Virtual, no Conjunto Nacional, [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-12T10:00:00",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_caca_ao_tesouro_01.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/caca-ao-tesouro-na-avenida-paulista/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/caca-ao-tesouro-na-avenida-paulista/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": true
-    },
-    {
       "id": "dmoyo0",
       "title": "Festival Oito ou Oitenta reúne Dexter, BRIME, roda de samba e graffiti gratuito em Heliópolis",
       "description": "Com shows de rap, DJs, mostra da Fábrica de Cultura e atividades infantis, evento ocupa a COHAB Heliópolis no domingo, 13 de dezembro de 2026.",
@@ -668,50 +624,6 @@
         "exposicao"
       ],
       "featured": true
-    },
-    {
-      "id": "61lawy",
-      "title": "Quem é Fabiano Wicher, último diretor de Silvio Santos, demitido pelo SBT",
-      "description": "O profissional que estava na emissora há 39 anos é um dos 160 funcionários dispensados; reestruturação encerrou ‘A Praça É Nossa’ e ‘Sábado Animado’",
-      "category": "cultura",
-      "date": "2026-12-17T15:19:55.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Fabiano_Wicher.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-fabiano-wicher-ultimo-diretor-de-silvio-santos-demitido-pelo-sbt/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-fabiano-wicher-ultimo-diretor-de-silvio-santos-demitido-pelo-sbt/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tsykel",
-      "title": "Fernanda Montenegro e pequena Alice estrelam campanha de fim de ano",
-      "description": "Com o conceito ‘Conversar é o que nos torna melhores’, filme criado pela Africa Creative estreou no horário nobre e promove encontro inédito entre as duas",
-      "category": "cinema",
-      "date": "2026-12-17T15:42:33.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Fernanda_Mont.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/fernanda-montenegro-e-pequena-alice-estrelam-campanha-de-fim-de-ano-do-itau/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/fernanda-montenegro-e-pequena-alice-estrelam-campanha-de-fim-de-ano-do-itau/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cinema"
-      ],
-      "featured": false
     },
     {
       "id": "3yv1xe",
@@ -1387,6 +1299,116 @@
       "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-22-12-astros-reservam-signo-terca-feira/",
       "source": "Veja SP",
       "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-22-12-astros-reservam-signo-terca-feira/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4e4i88",
+      "title": "Shows nacionais em São Paulo em 2027: veja a agenda para curtir música ao vivo",
+      "description": "Que tal reservar uma noite para curtir música ao vivo em São Paulo? Em 2027, a capital paulista recebe apresentações de artistas brasileiros de diferentes gerações e estilos, com shows em estádios, arenas e casas de espetáculos. Para quem acompanha o São Paulo para Crianças, esses eventos também podem entrar no planejamento do chamado “vale [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-22T15:30:58.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeios_nacional_vale_night.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/nacional-vale-night-em-sp/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/nacional-vale-night-em-sp/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tnovcv",
+      "title": "Cena oferece menus especiais para Natal e Réveillon no Hotel Emiliano",
+      "description": "Restaurante do Hotel Emiliano terá refeições em cinco etapas assinadas pelo chef Vinícius Pires e apresentações de jazz ao vivo",
+      "category": "musica",
+      "date": "2026-12-22T16:31:24.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/05/Restaurante-Cena_corte.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/cena-oferece-menus-especiais-para-natal-e-reveillon-no-hotel-emiliano/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/cena-oferece-menus-especiais-para-natal-e-reveillon-no-hotel-emiliano/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "lkscwl",
+      "title": "Réveillon na Paulista 2027 vai ter Alcione, Jão, Joelma, Lauana Prado, Péricles e Baby do Brasil",
+      "description": "Com mais de 14 horas de festa gratuita e 16 minutos de fogos silenciosos, virada na Avenida Paulista reúne de eletrônica e gospel a samba e pop.",
+      "category": "festa",
+      "date": "2026-12-22T19:12:05.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/unnamed-2026-12-22t191135447.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "festa"
+      ],
+      "featured": true
+    },
+    {
+      "id": "hrvoal",
+      "title": "Clint Eastwood morre aos 96 anos em sua casa na Califórnia",
+      "description": "Ator e cineasta vencedor de quatro estatuetas do Oscar construiu legado marcante diante e atrás das câmeras; morte foi confirmada pela porta-voz da família",
+      "category": "infantil",
+      "date": "2026-12-23T07:09:55.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2017/01/69313_josey-wales-o-fora-da-lei.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/clint-eastwood-morre-aos-96-anos-em-sua-casa-na-california/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/clint-eastwood-morre-aos-96-anos-em-sua-casa-na-california/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "infantil"
+      ],
+      "featured": false
+    },
+    {
+      "id": "j3xi0r",
+      "title": "Horóscopo de hoje (23/12): Lua cheia em Câncer deixa as emoções à flor da pele",
+      "description": "A Lua cheia em Câncer coloca a família e os sentimentos em evidência nesta quarta-feira",
+      "category": "gastronomia",
+      "date": "2026-12-23T08:00:17.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-23-12-Lua-cheia-em-Cancer-deixa-as-emocoes-a-flor-da-pele.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-23-12-lua-cancer-emocoes-a-flor-da-pele/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-23-12-lua-cancer-emocoes-a-flor-da-pele/",
       "tags": [
         "vejasp",
         "cultura",
