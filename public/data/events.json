@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:28:56.632Z",
+  "updatedAt": "2026-12-24T13:36:38.064Z",
   "totalCount": 69,
   "sources": [
     "Veja SP",
@@ -670,94 +670,6 @@
       "featured": false
     },
     {
-      "id": "cz3h2i",
-      "title": "Leandro Karnal: “O Jesus de hoje é completamente customizado”",
-      "description": "Historiador narra a trajetória do Homem de Nazaré em novo livro e analisa a criação das tradições de fim de ano e o momento atual",
-      "category": "literatura",
-      "date": "2026-12-18T07:00:22.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/LEANDROKARNAL14.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/leandro-karnal-jesus-entrevista-amarelinhas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/leandro-karnal-jesus-entrevista-amarelinhas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "literatura"
-      ],
-      "featured": false
-    },
-    {
-      "id": "mj51fm",
-      "title": "Mostra ‘Aberto’ estreia no Rio de Janeiro com exposição no Sítio Roberto Burle Marx",
-      "description": "Nascido em São Paulo, projeto reúne mais de 120 obras de grandes nomes da arte brasileira em diálogo com o legado do paisagista",
-      "category": "exposicao",
-      "date": "2026-12-18T07:00:47.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/DJI_20261124081229_0015_D.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mostra-aberto-estreia-no-rio-de-janeiro-com-exposicao-no-sitio-roberto-burle-marx/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mostra-aberto-estreia-no-rio-de-janeiro-com-exposicao-no-sitio-roberto-burle-marx/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
-      ],
-      "featured": true
-    },
-    {
-      "id": "n9w7i3",
-      "title": "Horóscopo de hoje (18/12): a magia do Natal começa nos pequenos gestos",
-      "description": "Lua crescente em Áries traz energia e pede paciência para encarar compras, pendências e festas antes do Natal",
-      "category": "festa",
-      "date": "2026-12-18T08:00:05.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-18-12-a-magia-do-Natal-comeca-nos-pequenos-gestos.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-18-12-magia-natal-pequenos-gestos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-18-12-magia-natal-pequenos-gestos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "festa"
-      ],
-      "featured": false
-    },
-    {
-      "id": "kzxz5z",
-      "title": "Mural SP: Emmanuel Nassar",
-      "description": "Artista plástico contemporâneo morreu no sábado (12), aos 77 anos",
-      "category": "cultura",
-      "date": "2026-12-18T08:00:19.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Emmanuel-Nassar-2026_ph-Ana-Dias_3.jpg.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-emmanuel-nassar/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-emmanuel-nassar/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "m56o78",
       "title": "Roberto Carlos adia show no Ginásio do Corinthians por resfriado; veja nova data",
       "description": "Apresentação marcada para hoje (18) passa para terça (22), no mesmo local e horário; ingressos seguem válidos e devolução pode ser solicitada até domingo (20)",
@@ -976,28 +888,6 @@
         "festa"
       ],
       "featured": false
-    },
-    {
-      "id": "jqv5ay",
-      "title": "Virada do Samba terá 12 horas de shows na quadra da Nenê de Vila Matilde",
-      "description": "Festival acontece em 19 de dezembro, na Zona Leste de São Paulo, com seis atrações ao vivo e três DJs; Ingressos custam a partir de R$ 10",
-      "category": "musica",
-      "date": "2026-12-19T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/VGM-Luiz-Fernando-Petty-1.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/virada-do-samba-2026-shows-nene-de-vila-matilde/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/virada-do-samba-2026-shows-nene-de-vila-matilde/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
     },
     {
       "id": "57l24w",
@@ -1414,6 +1304,116 @@
         "cultura",
         "sp",
         "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "x4x2ka",
+      "title": "Desconto Gira: ingressos na Cinesala por apenas R$ 10 todas as segundas-feiras",
+      "description": "O Cinesala, um dos cinemas de rua mais tradicionais de SP, segue encantando desde 1962. Aproveite o desconto exclusivo da Gira Catraca SP",
+      "category": "gastronomia",
+      "date": "2026-12-23T11:12:48.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80",
+      "ticketUrl": "https://catracalivre.com.br/gira/desconto-cinesala-por-apenas-r-10-todas-as-segundas-feiras/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/desconto-cinesala-por-apenas-r-10-todas-as-segundas-feiras/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "qgs1c7",
+      "title": "BTG Pactual Hall movimenta a agenda cultural de São Paulo",
+      "description": "BTG Pactual Hall recebe shows, peças e musicais. Com produção da Aventura, Romeu e Julieta ao som de Marisa Monte volta em 2027 com patrocínio do banco",
+      "category": "musica",
+      "date": "2026-12-23T14:00:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/BTG-VEJA-SP.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/btg-pactual-hall-movimenta-a-agenda-cultural-de-sao-paulo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/btg-pactual-hall-movimenta-a-agenda-cultural-de-sao-paulo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "960zjc",
+      "title": "6 filmes para entrar no clima de Natal e assistir durante as festas",
+      "description": "De animações emocionantes a aventuras fantásticas, a seleção reúne histórias que exploram diferentes lados da época",
+      "category": "festa",
+      "date": "2026-12-23T15:44:45.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2019/12/klaus-product-stills-002.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/6-filmes-para-entrar-no-clima-de-natal-e-assistir-durante-as-festas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/6-filmes-para-entrar-no-clima-de-natal-e-assistir-durante-as-festas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
+      "id": "v6sscy",
+      "title": "Réveillon na Paulista terá Joelma, Jão, Alcione e fogos silenciosos",
+      "description": "Péricles e Baby do Brasil também estão na programação, com 14 horas de música gratuita na virada para 2027; veja horários e o que fecha",
+      "category": "musica",
+      "date": "2026-12-24T07:00:59.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/01-Prefeitura-de-Sao-Paulo_Divulgacao.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/reveillon-paulista-2027-joelma-jao-alcione-fogos-silenciosos-programacao-shows/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/reveillon-paulista-2027-joelma-jao-alcione-fogos-silenciosos-programacao-shows/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "y4yfl8",
+      "title": "Horóscopo de hoje (24/12): o céu inspira um Natal de união e reconciliação",
+      "description": "A energia da Lua em Câncer convida a valorizar os laços afetivos, cultivar a gentileza e deixar as diferenças de lado na noite de Natal",
+      "category": "cultura",
+      "date": "2026-12-24T08:00:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-24-12-o-ceu-inspira-um-Natal-de-uniao-e-reconciliacao.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-12-natal-uniao-reconciliacao/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-12-natal-uniao-reconciliacao/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
       ],
       "featured": false
     },
