@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:36:38.064Z",
+  "updatedAt": "2026-12-25T13:27:14.438Z",
   "totalCount": 69,
   "sources": [
     "Veja SP",
@@ -160,28 +160,6 @@
         "gratuito",
         "sp",
         "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "uomfga",
-      "title": "Cine Marquise: como foram as sessões grátis de Natal em 2026",
-      "description": "Outros programas da temporada, vários deles grátis, estão no guia de Natal em São Paulo com crianças. O Cine Marquise, localizado no Conjunto Nacional, na Avenida Paulista, programou para dezembro de 2026 sessões especiais gratuitas em parceria com a Brasil Cacau. As sessões foram em dois fins de semana, sempre às 11h, e a programação [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-04T15:11:20.000Z",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2022/02/sp_criancas_passeio_pipoca_cinemark_01.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
       ],
       "featured": true
     },
@@ -670,28 +648,6 @@
       "featured": false
     },
     {
-      "id": "m56o78",
-      "title": "Roberto Carlos adia show no Ginásio do Corinthians por resfriado; veja nova data",
-      "description": "Apresentação marcada para hoje (18) passa para terça (22), no mesmo local e horário; ingressos seguem válidos e devolução pode ser solicitada até domingo (20)",
-      "category": "musica",
-      "date": "2026-12-18T09:30:45.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Roberto_Carlos.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-adia-show-no-ginasio-do-corinthians-por-resfriado-veja-nova-data/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/roberto-carlos-adia-show-no-ginasio-do-corinthians-por-resfriado-veja-nova-data/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
-    },
-    {
       "id": "45k9we",
       "title": "Aventura de piratas em realidade virtual leva crianças ao Caribe do século XVIII em SP",
       "description": "Experiência imersiva no Shopping Cidade São Paulo permite assumir o comando de um navio, participar de batalhas e explorar o universo do lendário Barba Negra; atração estreia em 18 de dezembro e é indicada para maiores de 8 anos. Já imaginou embarcar em um navio pirata, enfrentar tempestades em alto-mar e explorar uma ilha no [&hellip;]",
@@ -710,50 +666,6 @@
         "familia",
         "criancas",
         "sp"
-      ],
-      "featured": false
-    },
-    {
-      "id": "u8cemt",
-      "title": "Após reforma, Aquário de Santos reabre com 2 mil ingressos gratuitos",
-      "description": "Fechado desde junho de 2025, espaço recebeu investimento de R$ 9,5 milhões e ganhou sala imersiva",
-      "category": "cultura",
-      "date": "2026-12-18T12:54:32.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2016/11/24480_anderson-bianchi_8621.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/apos-reforma-aquario-de-santos-reabre-com-2-mil-ingressos-gratuitos/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/apos-reforma-aquario-de-santos-reabre-com-2-mil-ingressos-gratuitos/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": true
-    },
-    {
-      "id": "p1vmw7",
-      "title": "Novo mural na Rua Augusta reinterpreta ‘O Vendedor de Frutas’, de Tarsila do Amaral",
-      "description": "Obra assinada por Kelvin Koubik na empenade um edifício no número 1.044 ocupa 400 m²",
-      "category": "cultura",
-      "date": "2026-12-18T13:18:07.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.32.29.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/novo-mural-na-rua-augusta-reinterpreta-o-vendedor-de-frutas-de-tarsila-do-amaral/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/novo-mural-na-rua-augusta-reinterpreta-o-vendedor-de-frutas-de-tarsila-do-amaral/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
       ],
       "featured": false
     },
@@ -1409,6 +1321,94 @@
       "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-12-natal-uniao-reconciliacao/",
       "source": "Veja SP",
       "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-12-natal-uniao-reconciliacao/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "coy3io",
+      "title": "Vêm aí! Sesc Verão 2027 tem atividades gratuitas para crianças e famílias em SP",
+      "description": "O Sesc Verão 2027 reúne brincadeiras, atividades esportivas, oficinas e experiências gratuitas para crianças e famílias aproveitarem as férias escolares. Com o tema “Melhor Juntos”, a 32ª edição promove vivências em diferentes modalidades, jogos coletivos, atividades aquáticas e experiências de movimento em unidades do Sesc e espaços públicos do estado de São Paulo. A programação [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-24T14:29:12.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_sesc_verao_-5.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "o6w5ws",
+      "title": "Horóscopo de hoje (25/12): hora de renovar os sonhos e celebrar a vida",
+      "description": "O dia começa com acolhimento e encontros em família, mas a chegada de Mercúrio a Capricórnio inspira novos planos e metas para 2027",
+      "category": "infantil",
+      "date": "2026-12-25T08:00:48.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-25-12-hora-de-renovar-os-sonhos-e-celebrar-a-vida-1.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-25-12-renovar-sonhos-celebrar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-25-12-renovar-sonhos-celebrar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "infantil"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jfk4qv",
+      "title": "Férias sem trânsito: guia reúne passeios para fazer com crianças, de metrô e trem",
+      "description": "A seleção vai de parques arborizados para piqueniques e pedaladas a museus interativos, unidades do Sesc e parques indoor",
+      "category": "exposicao",
+      "date": "2026-12-25T08:23:03.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Motiva_ferias.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-sem-transito-guia-reune-passeios-para-fazer-com-criancas-de-metro-e-trem/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-sem-transito-guia-reune-passeios-para-fazer-com-criancas-de-metro-e-trem/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ynrjkg",
+      "title": "Salvador ganha hotel butique em casarões de 1761 frente ao Elevador Lacerda",
+      "description": "Destino favorito dos paulistanos, a Bahia reforça a hotelaria de ponta com empreendimento instalado na Rua da Misericórdia",
+      "category": "cultura",
+      "date": "2026-12-25T09:00:27.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-13.35.26-1.jpeg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/salvador-ganha-hotel-butique-em-casaroes-de-1761-frente-ao-elevador-lacerda/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/salvador-ganha-hotel-butique-em-casaroes-de-1761-frente-ao-elevador-lacerda/",
       "tags": [
         "vejasp",
         "cultura",
