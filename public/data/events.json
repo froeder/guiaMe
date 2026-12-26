@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:27:14.438Z",
+  "updatedAt": "2026-12-26T12:45:41.542Z",
   "totalCount": 69,
   "sources": [
     "Veja SP",
@@ -714,28 +714,6 @@
       "featured": true
     },
     {
-      "id": "eb843n",
-      "title": "Quem é Mariana Lobato Botter, escritora estreante que venceu o Jabuti 2026",
-      "description": "Em ‘Pitangas Verdes’, seu primeiro romance publicado, a autora aborda luto, sobrecarga feminina e relações entre mães e filhos",
-      "category": "literatura",
-      "date": "2026-12-19T08:00:04.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Copia-de-LIVRO-MARIANA-1.JPG-e1797534281683.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mariana-lobato-botter-escritora-estreante-que-venceu-o-jabuti-2026/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-e-mariana-lobato-botter-escritora-estreante-que-venceu-o-jabuti-2026/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "literatura"
-      ],
-      "featured": false
-    },
-    {
       "id": "mtfy49",
       "title": "Por dentro do novo Sesc: Parque Dom Pedro II abre neste sábado com piscinas, teatro e jardins suspensos no centro",
       "description": "Nova unidade ocupa seis andares e reúne espaços de esporte, cultura, lazer e convivência",
@@ -1438,6 +1416,28 @@
         "sp"
       ],
       "featured": true
+    },
+    {
+      "id": "1tipbl",
+      "title": "Horóscopo de hoje (26/12): sábado pós-Natal favorece passeios, romance e descanso",
+      "description": "Com a Lua em Leão, o dia combina diversão sem exageros, encontros com amigos e momentos de tranquilidade",
+      "category": "cultura",
+      "date": "2026-12-26T08:00:39.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-26-12-sabado-pos-Natal-favorece-passeios-romance-e-descanso.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-26-12-passeios-romance-descanso/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-26-12-passeios-romance-descanso/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
     },
     {
       "id": "ym1ry3",
