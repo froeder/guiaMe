@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:45:41.542Z",
+  "updatedAt": "2026-12-27T12:56:43.160Z",
   "totalCount": 69,
   "sources": [
     "Veja SP",
@@ -714,50 +714,6 @@
       "featured": true
     },
     {
-      "id": "mtfy49",
-      "title": "Por dentro do novo Sesc: Parque Dom Pedro II abre neste sábado com piscinas, teatro e jardins suspensos no centro",
-      "description": "Nova unidade ocupa seis andares e reúne espaços de esporte, cultura, lazer e convivência",
-      "category": "teatro",
-      "date": "2026-12-19T08:00:16.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/SESCPQDPEDRO18.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/por-dentro-do-novo-sesc-parque-dom-pedro-ii-abre-neste-sabado-com-piscinas-teatro-e-jardins-suspensos-no-centro/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/por-dentro-do-novo-sesc-parque-dom-pedro-ii-abre-neste-sabado-com-piscinas-teatro-e-jardins-suspensos-no-centro/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "teatro"
-      ],
-      "featured": false
-    },
-    {
-      "id": "s43jil",
-      "title": "Horóscopo de hoje (19/12): o aconchego de casa também é um presente nesta época do ano",
-      "description": "A semana do Natal promete ser cheia, por isso vale guardar energia; veja como aproveitar o sábado",
-      "category": "cultura",
-      "date": "2026-12-19T08:00:36.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-19-12-o-aconchego-de-casa-tambem-e-um-presente-nesta-epoca-do-ano.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-19-12-aconchego-casa/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-19-12-aconchego-casa/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
-    {
       "id": "iu9ui9",
       "title": "Como decorar a mesa de Natal e réveillon segundo especialistas",
       "description": "Mariana Meneghel e Fe Saade ensinam combinações de cores, uso de louças e montagem de arranjos com frutas para as festas",
@@ -1431,6 +1387,50 @@
       "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-26-12-passeios-romance-descanso/",
       "source": "Veja SP",
       "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-26-12-passeios-romance-descanso/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "awa3b1",
+      "title": "Theatro São Pedro divulga programação com tributos a Tom Jobim, Villa-Lobos e Beethoven",
+      "description": "Em ano que marca os 110 anos da casa, temporada 2027 reúne óperas, mostra de cinema com trilha ao vivo, dança e música de câmara",
+      "category": "musica",
+      "date": "2026-12-27T08:00:15.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Theatro-Sao-Pedro.-Credito-Sergio-Cardoso.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/theatro-sao-pedro-divulga-programacao-com-tributos-a-tom-jobim-villa-lobos-e-beethoven/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/theatro-sao-pedro-divulga-programacao-com-tributos-a-tom-jobim-villa-lobos-e-beethoven/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "m7h9cr",
+      "title": "Horóscopo de hoje (27/12): domingo para guardar boas lembranças e abrir espaço para o novo",
+      "description": "O dia começa com leveza e diversão, mas a chegada da Lua a Virgem inspira organização, reflexões e planos para a semana do Ano Novo",
+      "category": "cultura",
+      "date": "2026-12-27T08:00:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-27-12-domingo-para-guardar-boas-lembrancas-e-abrir-espaco-para-o-novo.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-27-12-guardar-boas-lembrancas-abrir-espaco-novo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-27-12-guardar-boas-lembrancas-abrir-espaco-novo/",
       "tags": [
         "vejasp",
         "cultura",
