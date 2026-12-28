@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:56:43.160Z",
+  "updatedAt": "2026-12-28T16:03:53.785Z",
   "totalCount": 69,
   "sources": [
     "Veja SP",
@@ -160,28 +160,6 @@
         "gratuito",
         "sp",
         "musica"
-      ],
-      "featured": true
-    },
-    {
-      "id": "407mv0",
-      "title": "Japan House tem atividade gratuita de personalização de marcadores de páginas neste domingo",
-      "description": "Programação especial reúne criatividade, literatura e arrecadação de livros infantis na Avenida Paulista Quem procura uma atividade cultural gratuita para fazer com as crianças em São Paulo pode incluir a Japan House na programação de domingo, 6 de dezembro de 2026. A instituição recebe a ação Livros e Cores, realizada em parceria com a Pilot [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-06T10:00:00",
-      "location": "Bela Vista",
-      "neighborhood": "Bela Vista",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_japan_house_sp-1.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/japan-house-programacao-sp/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/japan-house-programacao-sp/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
       ],
       "featured": true
     },
@@ -712,50 +690,6 @@
         "sp"
       ],
       "featured": true
-    },
-    {
-      "id": "iu9ui9",
-      "title": "Como decorar a mesa de Natal e réveillon segundo especialistas",
-      "description": "Mariana Meneghel e Fe Saade ensinam combinações de cores, uso de louças e montagem de arranjos com frutas para as festas",
-      "category": "festa",
-      "date": "2026-12-19T09:54:45.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/IMGP5800.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/como-decorar-a-mesa-de-natal-e-reveillon-segundo-especialistas/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/como-decorar-a-mesa-de-natal-e-reveillon-segundo-especialistas/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "festa"
-      ],
-      "featured": false
-    },
-    {
-      "id": "57l24w",
-      "title": "Quem eram os pais de Selton Mello, que inspiraram seu novo filme?",
-      "description": "Ator e diretor conta que a morte de Selva, em 2024, e a de Dalton, em julho deste ano, inspiraram ‘O Tempo das Coisas’",
-      "category": "cinema",
-      "date": "2026-12-19T11:56:11.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/seltonmello.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-eram-os-pais-de-selton-mello-que-inspiraram-seu-novo-filme/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/quem-eram-os-pais-de-selton-mello-que-inspiraram-seu-novo-filme/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cinema"
-      ],
-      "featured": false
     },
     {
       "id": "m9bioh",
@@ -1440,6 +1374,94 @@
       "featured": false
     },
     {
+      "id": "u0zsmh",
+      "title": "Horóscopo de hoje (28/12): as tarefas que nunca cabem na agenda finalmente têm vez",
+      "description": "A Lua em Virgem favorece pequenos ajustes na rotina, resolução de pendências e planejamento",
+      "category": "cultura",
+      "date": "2026-12-28T08:00:36.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-28-12-as-tarefas-que-nunca-cabem-na-agenda-finalmente-tem-vez.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-28-12-tarefas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-28-12-tarefas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xrfoux",
+      "title": "Kit Escolar 2027: veja quem tem direito, quanto recebe e como usar o benefício em São Paulo",
+      "description": "As famílias de estudantes da rede municipal de São Paulo já podem se preparar para o ano letivo de 2027. A Prefeitura libera, a partir de 28 de dezembro de 2026, os créditos para a compra de material escolar. Os benefícios são separados, têm regras próprias e podem ser utilizados até 31 de agosto de [&hellip;]",
+      "category": "infantil",
+      "date": "2026-12-28T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 35,
+      "isFree": false,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_sesc_janeiro_-3.jpg",
+      "ticketUrl": "https://saopauloparacriancas.com.br/kit-escolar-prefeitura/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/kit-escolar-prefeitura/",
+      "tags": [
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kotkhu",
+      "title": "O que fazer no MIS? Veja como aproveitar o museu no Jardim Europa",
+      "description": "Com acervo de mais de 200 mil itens, espaço oferece cursos, sessões de cinema, oficinas e uma midiateca aberta ao público",
+      "category": "exposicao",
+      "date": "2026-12-28T11:10:14.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2017/02/mis5_ding_musajpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-mis-como-aproveitar-o-museu/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-mis-como-aproveitar-o-museu/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mc4k7x",
+      "title": "São Silvestre pode ter largadas antecipadas por previsão de calor extremo em SP",
+      "description": "Confederação pede mudança de horário na 101ª edição da corrida, marcada para quinta-feira (31), após capital registrar 37,2°C",
+      "category": "gastronomia",
+      "date": "2026-12-28T11:44:01.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/12/Sao-Silvestre-2025-Credito-Paulo-Pinto-Reproducao.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-silvestre-pode-ter-largadas-antecipadas-por-previsao-de-calor-extremo-em-sp/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-silvestre-pode-ter-largadas-antecipadas-por-previsao-de-calor-extremo-em-sp/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
       "id": "ym1ry3",
       "title": "Estação da Linha 9-Esmeralda ganha cenário de Harry Potter",
       "description": "Até 31 de dezembro, fãs da saga poderão visitar espaços temáticos na estação Morumbi-Claro",
@@ -1460,28 +1482,6 @@
         "cultura"
       ],
       "featured": false
-    },
-    {
-      "id": "93hcxt",
-      "title": "Natal do Ibira leva mais de 200 mil ao Parque Ibirapuera e retoma Cortejo do Papai Noel neste sábado (19)",
-      "description": "Evento gratuito segue até 3 de janeiro de 2027; apenas no domingo (13), parque registrou pico de 113 mil visitantes",
-      "category": "musica",
-      "date": "2027-01-03T10:00:00",
-      "location": "Vila Mariana",
-      "neighborhood": "Vila Mariana",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/HOR_Chegada-do-Papai-Noel-Natal-do-Ibira.jpg.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-do-ibira-leva-mais-de-200-mil-ao-parque-ibirapuera-e-retoma-cortejo-do-papai-noel-neste-sabado-19/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/natal-do-ibira-leva-mais-de-200-mil-ao-parque-ibirapuera-e-retoma-cortejo-do-papai-noel-neste-sabado-19/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
     },
     {
       "id": "e3f5c8",
