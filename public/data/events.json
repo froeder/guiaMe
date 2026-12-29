@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:03:53.785Z",
+  "updatedAt": "2026-12-29T14:49:50.329Z",
   "totalCount": 69,
   "sources": [
     "Veja SP",
@@ -120,28 +120,6 @@
       "featured": true
     },
     {
-      "id": "kmhjx",
-      "title": "Kombi movida a luz das estrelas guia espetáculo de Natal solidário no Arsenal da Esperança",
-      "description": "De 3 a 6 de dezembro, peça circense “Josefina: A incrível máquina dos sonhos” reúne moradores acolhidos, músicos e artistas com entrada solidária.",
-      "category": "teatro",
-      "date": "2026-12-03T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 25,
-      "isFree": false,
-      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/11/gemini-generated-image-qd2c48qd2c48qd2c.jpg",
-      "ticketUrl": "https://catracalivre.com.br/gira/acolhidos-pelo-arsenal-da-esperanca-protagonizam-espetaculo-de-natal-gratuito-na-mooca/",
-      "source": "Catraca Livre",
-      "sourceUrl": "https://catracalivre.com.br/gira/acolhidos-pelo-arsenal-da-esperanca-protagonizam-espetaculo-de-natal-gratuito-na-mooca/",
-      "tags": [
-        "catracalivre",
-        "gratuito",
-        "sp",
-        "teatro"
-      ],
-      "featured": false
-    },
-    {
       "id": "rbpbhh",
       "title": "Casa de Natal do Boticário estreia no Parque Villa-Lobos com experiências gratuitas e coral",
       "description": "Espaço de 300 m² abre ao público em 4 de dezembro e oferece cartões-postais personalizados, apresentações musicais e uma loja especial da marca",
@@ -162,28 +140,6 @@
         "musica"
       ],
       "featured": true
-    },
-    {
-      "id": "hlwfkh",
-      "title": "Castelo Rá-Tim-Bum vira musical com Nino e Morgana de volta",
-      "description": "Cássio Scapin e Rosi Campos voltam aos papéis de Nino e Morgana em uma história ambientada 400 anos depois da série da TV Cultura. A estreia deve ser em São Paulo, mas ainda não tem data nem teatro definidos. Quem cresceu acompanhando as aventuras no Castelo Rá-Tim-Bum poderá reencontrar personagens conhecidos nos palcos. O universo [&hellip;]",
-      "category": "infantil",
-      "date": "2026-12-07T09:47:07.000Z",
-      "location": "Centro Histórico",
-      "neighborhood": "Centro Histórico",
-      "price": 35,
-      "isFree": false,
-      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/sp_criancas_passeio_castelo_ratimbum_01.jpg",
-      "ticketUrl": "https://saopauloparacriancas.com.br/castelo-ra-tim-bum-a-nova-era-stradivarius/",
-      "source": "SP para Crianças",
-      "sourceUrl": "https://saopauloparacriancas.com.br/castelo-ra-tim-bum-a-nova-era-stradivarius/",
-      "tags": [
-        "infantil",
-        "familia",
-        "criancas",
-        "sp"
-      ],
-      "featured": false
     },
     {
       "id": "reqo2e",
@@ -692,46 +648,24 @@
       "featured": true
     },
     {
-      "id": "m9bioh",
-      "title": "Horóscopo de hoje (20/12): o domingo pede para desacelerar e aproveitar o que realmente importa",
-      "description": "A Lua em Touro convida a valorizar os afetos e as pequenas alegrias no último domingo antes das festas de fim de ano",
-      "category": "festa",
-      "date": "2026-12-20T08:00:23.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-20-12-o-domingo-pede-para-desacelerar-e-aproveitar-o-que-realmente-importa.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-20-12-desacelerar-aproveitar-o-que-importa/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-20-12-desacelerar-aproveitar-o-que-importa/",
+      "id": "u0rg7z",
+      "title": "Ensaio técnico Carnaval 2027 SP: escolas de samba abrem a temporada com entrada grátis no Anhembi",
+      "description": "Ensaios técnicos das escolas de samba de SP começam em 19 de dezembro no Sambódromo do Anhembi, com entrada grátis. Veja horários, como chegar e regras.",
+      "category": "infantil",
+      "date": "2026-12-19T10:00:00",
+      "location": "Santana",
+      "neighborhood": "Santana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://saopauloparacriancas.com.br/wp-content/uploads/2026/12/spcriancas_ensaio-tecnico-carnaval-2027-sambodromo-anhembi.png",
+      "ticketUrl": "https://saopauloparacriancas.com.br/ensaios-tecnicos-carnaval-2027-sp-anhembi/",
+      "source": "SP para Crianças",
+      "sourceUrl": "https://saopauloparacriancas.com.br/ensaios-tecnicos-carnaval-2027-sp-anhembi/",
       "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "festa"
-      ],
-      "featured": false
-    },
-    {
-      "id": "ie4sph",
-      "title": "Com “orquestra de papel”, projeto de musicalização transforma rotina de 3 mil alunos em SP",
-      "description": "Iniciativa da Seduc-SP com a Fundação Bachiana, de João Carlos Martins, e a SOMOS Educação levou aulas a 50 escolas estaduais em 2026",
-      "category": "musica",
-      "date": "2026-12-20T08:00:42.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Musicalizacao.jpg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/com-orquestra-de-papel-projeto-de-musicalizacao-transforma-rotina-de-3-mil-alunos-em-sp/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/com-orquestra-de-papel-projeto-de-musicalizacao-transforma-rotina-de-3-mil-alunos-em-sp/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
+        "infantil",
+        "familia",
+        "criancas",
+        "sp"
       ],
       "featured": true
     },
@@ -1462,6 +1396,50 @@
       "featured": false
     },
     {
+      "id": "92hfp7",
+      "title": "Horóscopo de hoje (29/12): resolva pendências e reconheça suas conquistas",
+      "description": "A Lua em Virgem favorece os ajustes finais para o Réveillon e convida a fazer um balanço de 2026 sem deixar que a autocrítica fale mais alto",
+      "category": "cultura",
+      "date": "2026-12-29T08:00:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-29-12-resolva-pendencias-e-reconheca-suas-conquistas.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-12-resolva-pendencias-reconheca-suas-conquistas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-12-resolva-pendencias-reconheca-suas-conquistas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4swdee",
+      "title": "Conheça o Museu Afro Brasil e seu acervo de mais de 8 mil peças",
+      "description": "Instalado em edifício projetado por Oscar Niemeyer, espaço reúne milhares de obras e promove exposições, cursos e atividades educativas",
+      "category": "teatro",
+      "date": "2026-12-29T11:08:54.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/05/Featured-Image-Site-Noize.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-afro-brasil-acervo-mais-de-8-mil-pecas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-afro-brasil-acervo-mais-de-8-mil-pecas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
       "id": "ym1ry3",
       "title": "Estação da Linha 9-Esmeralda ganha cenário de Harry Potter",
       "description": "Até 31 de dezembro, fãs da saga poderão visitar espaços temáticos na estação Morumbi-Claro",
@@ -1480,6 +1458,28 @@
         "cultura",
         "sp",
         "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "2rucgt",
+      "title": "Festival de Férias do Teatro UOL traz sete peças infantis diferentes a cada dia de janeiro",
+      "description": "De clássicos como Aladdin a histórias autorais, 44ª edição ocupa o Shopping Pátio Higienópolis de 4 a 31 de janeiro de 2027 com sessões diárias.",
+      "category": "teatro",
+      "date": "2027-01-04T10:00:00",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 25,
+      "isFree": false,
+      "imageUrl": "https://catracalivre.com.br/wp-content/uploads/2026/12/franky-e-sua-amiga-luna-jefferson-pancieri-3-1-scaled.jpg",
+      "ticketUrl": "https://catracalivre.com.br/gira/festival-de-ferias-do-teatro-uol-44a-edicao-janeiro-de-2027/",
+      "source": "Catraca Livre",
+      "sourceUrl": "https://catracalivre.com.br/gira/festival-de-ferias-do-teatro-uol-44a-edicao-janeiro-de-2027/",
+      "tags": [
+        "catracalivre",
+        "gratuito",
+        "sp",
+        "teatro"
       ],
       "featured": false
     },
