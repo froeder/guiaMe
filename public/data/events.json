@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T13:57:22.464Z",
-  "totalCount": 44,
+  "updatedAt": "2026-12-31T14:12:32.206Z",
+  "totalCount": 72,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -780,6 +780,28 @@
       "featured": false
     },
     {
+      "id": "f2v9n5",
+      "title": "Horóscopo de hoje (22/12): veja o que os astros reservam para o seu signo nesta terça-feira",
+      "description": "Com a Lua em Gêmeos, o dia será de conversas, preparativos e decisões de última hora",
+      "category": "gastronomia",
+      "date": "2026-12-22T08:00:35.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-22-12-veja-o-que-os-astros-reservam-para-o-seu-signo-nesta-terca-feira.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-22-12-astros-reservam-signo-terca-feira/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-22-12-astros-reservam-signo-terca-feira/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
       "id": "4e4i88",
       "title": "Shows nacionais em São Paulo em 2027: veja a agenda para curtir música ao vivo",
       "description": "Que tal reservar uma noite para curtir música ao vivo em São Paulo? Em 2027, a capital paulista recebe apresentações de artistas brasileiros de diferentes gerações e estilos, com shows em estádios, arenas e casas de espetáculos. Para quem acompanha o São Paulo para Crianças, esses eventos também podem entrar no planejamento do chamado “vale [&hellip;]",
@@ -800,6 +822,28 @@
         "sp"
       ],
       "featured": false
+    },
+    {
+      "id": "tnovcv",
+      "title": "Cena oferece menus especiais para Natal e Réveillon no Hotel Emiliano",
+      "description": "Restaurante do Hotel Emiliano terá refeições em cinco etapas assinadas pelo chef Vinícius Pires e apresentações de jazz ao vivo",
+      "category": "musica",
+      "date": "2026-12-22T16:31:24.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/05/Restaurante-Cena_corte.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/cena-oferece-menus-especiais-para-natal-e-reveillon-no-hotel-emiliano/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/cena-oferece-menus-especiais-para-natal-e-reveillon-no-hotel-emiliano/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
     },
     {
       "id": "lkscwl",
@@ -824,6 +868,50 @@
       "featured": true
     },
     {
+      "id": "hrvoal",
+      "title": "Clint Eastwood morre aos 96 anos em sua casa na Califórnia",
+      "description": "Ator e cineasta vencedor de quatro estatuetas do Oscar construiu legado marcante diante e atrás das câmeras; morte foi confirmada pela porta-voz da família",
+      "category": "infantil",
+      "date": "2026-12-23T07:09:55.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2017/01/69313_josey-wales-o-fora-da-lei.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/clint-eastwood-morre-aos-96-anos-em-sua-casa-na-california/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/clint-eastwood-morre-aos-96-anos-em-sua-casa-na-california/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "infantil"
+      ],
+      "featured": false
+    },
+    {
+      "id": "j3xi0r",
+      "title": "Horóscopo de hoje (23/12): Lua cheia em Câncer deixa as emoções à flor da pele",
+      "description": "A Lua cheia em Câncer coloca a família e os sentimentos em evidência nesta quarta-feira",
+      "category": "gastronomia",
+      "date": "2026-12-23T08:00:17.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-23-12-Lua-cheia-em-Cancer-deixa-as-emocoes-a-flor-da-pele.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-23-12-lua-cancer-emocoes-a-flor-da-pele/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-23-12-lua-cancer-emocoes-a-flor-da-pele/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
       "id": "x4x2ka",
       "title": "Desconto Gira: ingressos na Cinesala por apenas R$ 10 todas as segundas-feiras",
       "description": "O Cinesala, um dos cinemas de rua mais tradicionais de SP, segue encantando desde 1962. Aproveite o desconto exclusivo da Gira Catraca SP",
@@ -842,6 +930,94 @@
         "gratuito",
         "sp",
         "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "qgs1c7",
+      "title": "BTG Pactual Hall movimenta a agenda cultural de São Paulo",
+      "description": "BTG Pactual Hall recebe shows, peças e musicais. Com produção da Aventura, Romeu e Julieta ao som de Marisa Monte volta em 2027 com patrocínio do banco",
+      "category": "musica",
+      "date": "2026-12-23T14:00:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/BTG-VEJA-SP.jpeg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/btg-pactual-hall-movimenta-a-agenda-cultural-de-sao-paulo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/btg-pactual-hall-movimenta-a-agenda-cultural-de-sao-paulo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "960zjc",
+      "title": "6 filmes para entrar no clima de Natal e assistir durante as festas",
+      "description": "De animações emocionantes a aventuras fantásticas, a seleção reúne histórias que exploram diferentes lados da época",
+      "category": "festa",
+      "date": "2026-12-23T15:44:45.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2019/12/klaus-product-stills-002.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/6-filmes-para-entrar-no-clima-de-natal-e-assistir-durante-as-festas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/6-filmes-para-entrar-no-clima-de-natal-e-assistir-durante-as-festas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
+      "id": "v6sscy",
+      "title": "Réveillon na Paulista terá Joelma, Jão, Alcione e fogos silenciosos",
+      "description": "Péricles e Baby do Brasil também estão na programação, com 14 horas de música gratuita na virada para 2027; veja horários e o que fecha",
+      "category": "musica",
+      "date": "2026-12-24T07:00:59.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/01-Prefeitura-de-Sao-Paulo_Divulgacao.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/reveillon-paulista-2027-joelma-jao-alcione-fogos-silenciosos-programacao-shows/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/reveillon-paulista-2027-joelma-jao-alcione-fogos-silenciosos-programacao-shows/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "y4yfl8",
+      "title": "Horóscopo de hoje (24/12): o céu inspira um Natal de união e reconciliação",
+      "description": "A energia da Lua em Câncer convida a valorizar os laços afetivos, cultivar a gentileza e deixar as diferenças de lado na noite de Natal",
+      "category": "cultura",
+      "date": "2026-12-24T08:00:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-24-12-o-ceu-inspira-um-Natal-de-uniao-e-reconciliacao.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-12-natal-uniao-reconciliacao/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-24-12-natal-uniao-reconciliacao/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
       ],
       "featured": false
     },
@@ -868,6 +1044,72 @@
       "featured": true
     },
     {
+      "id": "o6w5ws",
+      "title": "Horóscopo de hoje (25/12): hora de renovar os sonhos e celebrar a vida",
+      "description": "O dia começa com acolhimento e encontros em família, mas a chegada de Mercúrio a Capricórnio inspira novos planos e metas para 2027",
+      "category": "infantil",
+      "date": "2026-12-25T08:00:48.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-25-12-hora-de-renovar-os-sonhos-e-celebrar-a-vida-1.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-25-12-renovar-sonhos-celebrar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-25-12-renovar-sonhos-celebrar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "infantil"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jfk4qv",
+      "title": "Férias sem trânsito: guia reúne passeios para fazer com crianças, de metrô e trem",
+      "description": "A seleção vai de parques arborizados para piqueniques e pedaladas a museus interativos, unidades do Sesc e parques indoor",
+      "category": "exposicao",
+      "date": "2026-12-25T08:23:03.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Motiva_ferias.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-sem-transito-guia-reune-passeios-para-fazer-com-criancas-de-metro-e-trem/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-sem-transito-guia-reune-passeios-para-fazer-com-criancas-de-metro-e-trem/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ynrjkg",
+      "title": "Salvador ganha hotel butique em casarões de 1761 frente ao Elevador Lacerda",
+      "description": "Destino favorito dos paulistanos, a Bahia reforça a hotelaria de ponta com empreendimento instalado na Rua da Misericórdia",
+      "category": "cultura",
+      "date": "2026-12-25T09:00:27.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-13.35.26-1.jpeg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/salvador-ganha-hotel-butique-em-casaroes-de-1761-frente-ao-elevador-lacerda/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/salvador-ganha-hotel-butique-em-casaroes-de-1761-frente-ao-elevador-lacerda/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "s4alxi",
       "title": "Natal na Paulista 2026: Papai Noel e teatro grátis na Fiesp",
       "description": "O espaço recebe exposições, peças de teatro, apresentações musicais e ações educativas para diferentes públicos. Para descobrir outras atrações e planejar novas visitas, confira também nosso guia do Centro Cultural Fiesp. Natal na Avenida Paulista tem arte digital, Papai Noel, teatro infantil, música e oficinas gratuitas no Centro Cultural Fiesp até 25 de dezembro. O [&hellip;]",
@@ -890,6 +1132,94 @@
       "featured": true
     },
     {
+      "id": "1tipbl",
+      "title": "Horóscopo de hoje (26/12): sábado pós-Natal favorece passeios, romance e descanso",
+      "description": "Com a Lua em Leão, o dia combina diversão sem exageros, encontros com amigos e momentos de tranquilidade",
+      "category": "cultura",
+      "date": "2026-12-26T08:00:39.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-26-12-sabado-pos-Natal-favorece-passeios-romance-e-descanso.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-26-12-passeios-romance-descanso/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-26-12-passeios-romance-descanso/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "awa3b1",
+      "title": "Theatro São Pedro divulga programação com tributos a Tom Jobim, Villa-Lobos e Beethoven",
+      "description": "Em ano que marca os 110 anos da casa, temporada 2027 reúne óperas, mostra de cinema com trilha ao vivo, dança e música de câmara",
+      "category": "musica",
+      "date": "2026-12-27T08:00:15.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Theatro-Sao-Pedro.-Credito-Sergio-Cardoso.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/theatro-sao-pedro-divulga-programacao-com-tributos-a-tom-jobim-villa-lobos-e-beethoven/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/theatro-sao-pedro-divulga-programacao-com-tributos-a-tom-jobim-villa-lobos-e-beethoven/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "m7h9cr",
+      "title": "Horóscopo de hoje (27/12): domingo para guardar boas lembranças e abrir espaço para o novo",
+      "description": "O dia começa com leveza e diversão, mas a chegada da Lua a Virgem inspira organização, reflexões e planos para a semana do Ano Novo",
+      "category": "cultura",
+      "date": "2026-12-27T08:00:22.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-27-12-domingo-para-guardar-boas-lembrancas-e-abrir-espaco-para-o-novo.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-27-12-guardar-boas-lembrancas-abrir-espaco-novo/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-27-12-guardar-boas-lembrancas-abrir-espaco-novo/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "u0zsmh",
+      "title": "Horóscopo de hoje (28/12): as tarefas que nunca cabem na agenda finalmente têm vez",
+      "description": "A Lua em Virgem favorece pequenos ajustes na rotina, resolução de pendências e planejamento",
+      "category": "cultura",
+      "date": "2026-12-28T08:00:36.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-28-12-as-tarefas-que-nunca-cabem-na-agenda-finalmente-tem-vez.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-28-12-tarefas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-28-12-tarefas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
       "id": "xrfoux",
       "title": "Kit Escolar 2027: veja quem tem direito, quanto recebe e como usar o benefício em São Paulo",
       "description": "As famílias de estudantes da rede municipal de São Paulo já podem se preparar para o ano letivo de 2027. A Prefeitura libera, a partir de 28 de dezembro de 2026, os créditos para a compra de material escolar. Os benefícios são separados, têm regras próprias e podem ser utilizados até 31 de agosto de [&hellip;]",
@@ -908,6 +1238,292 @@
         "familia",
         "criancas",
         "sp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kotkhu",
+      "title": "O que fazer no MIS? Veja como aproveitar o museu no Jardim Europa",
+      "description": "Com acervo de mais de 200 mil itens, espaço oferece cursos, sessões de cinema, oficinas e uma midiateca aberta ao público",
+      "category": "exposicao",
+      "date": "2026-12-28T11:10:14.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2017/02/mis5_ding_musajpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-mis-como-aproveitar-o-museu/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/o-que-fazer-mis-como-aproveitar-o-museu/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "exposicao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mc4k7x",
+      "title": "São Silvestre pode ter largadas antecipadas por previsão de calor extremo em SP",
+      "description": "Confederação pede mudança de horário na 101ª edição da corrida, marcada para quinta-feira (31), após capital registrar 37,2°C",
+      "category": "gastronomia",
+      "date": "2026-12-28T11:44:01.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/12/Sao-Silvestre-2025-Credito-Paulo-Pinto-Reproducao.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-silvestre-pode-ter-largadas-antecipadas-por-previsao-de-calor-extremo-em-sp/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/sao-silvestre-pode-ter-largadas-antecipadas-por-previsao-de-calor-extremo-em-sp/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "gastronomia"
+      ],
+      "featured": false
+    },
+    {
+      "id": "92hfp7",
+      "title": "Horóscopo de hoje (29/12): resolva pendências e reconheça suas conquistas",
+      "description": "A Lua em Virgem favorece os ajustes finais para o Réveillon e convida a fazer um balanço de 2026 sem deixar que a autocrítica fale mais alto",
+      "category": "cultura",
+      "date": "2026-12-29T08:00:05.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-29-12-resolva-pendencias-e-reconheca-suas-conquistas.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-12-resolva-pendencias-reconheca-suas-conquistas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-12-resolva-pendencias-reconheca-suas-conquistas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4swdee",
+      "title": "Conheça o Museu Afro Brasil e seu acervo de mais de 8 mil peças",
+      "description": "Instalado em edifício projetado por Oscar Niemeyer, espaço reúne milhares de obras e promove exposições, cursos e atividades educativas",
+      "category": "teatro",
+      "date": "2026-12-29T11:08:54.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2025/05/Featured-Image-Site-Noize.webp",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-afro-brasil-acervo-mais-de-8-mil-pecas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-afro-brasil-acervo-mais-de-8-mil-pecas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "teatro"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nb4ccs",
+      "title": "Réveillon na Paulista 2027: confira horários, funcionamento do metrô e o que levar",
+      "description": "Saiba como curtir a festa sem passar perrengue: que horas chegar, por onde entrar, quais estações fecham e como voltar para casa",
+      "category": "festa",
+      "date": "2026-12-29T14:57:31.000Z",
+      "location": "Bela Vista",
+      "neighborhood": "Bela Vista",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/01-Prefeitura-de-Sao-Paulo_Divulgacao.jpg.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/reveillon-na-paulista-2027-guia-horarios-metro-o-que-levar/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/reveillon-na-paulista-2027-guia-horarios-metro-o-que-levar/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "festa"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ghoiae",
+      "title": "Férias em SP: Villa-Lobos tem tirolesa e escorregador inflável gigante",
+      "description": "Com entrada gratuita, Família no Parque abre de quinta a domingo em janeiro, com brinquedos a partir de R$ 10,00",
+      "category": "infantil",
+      "date": "2026-12-29T15:43:18.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Familia-no-Parque-creditos-da-foto-@cesararaujofotografia-e-SP-para-Criancas-4.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-parque-villa-lobos-familia-no-parque/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/ferias-parque-villa-lobos-familia-no-parque/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "infantil"
+      ],
+      "featured": true
+    },
+    {
+      "id": "evh7w3",
+      "title": "Parque PopHaus tem infláveis aquáticos para refrescar no verão e lazer em área coberta",
+      "description": "Espaços funcionam todos os dias em janeiro e reúnem opções para dias de calor intenso",
+      "category": "musica",
+      "date": "2026-12-29T16:08:29.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-24-at-14.19.16.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/parque-pophaus-tem-inflaveis-aquaticos-para-refrescar-no-verao-e-lazer-em-area-coberta/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/parque-pophaus-tem-inflaveis-aquaticos-para-refrescar-no-verao-e-lazer-em-area-coberta/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "y0hqqx",
+      "title": "Museu de Arte Contemporânea tem entrada gratuita e vista para o Ibirapuera",
+      "description": "Instalado em prédio projetado por Oscar Niemeyer, o espaço reúne obras brasileiras e internacionais",
+      "category": "musica",
+      "date": "2026-12-30T06:00:17.000Z",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2020/10/masp.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-arte-contemporanea-entrada-gratuita-vista-ibirapuera/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/museu-de-arte-contemporanea-entrada-gratuita-vista-ibirapuera/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "btagfx",
+      "title": "MAM de São Paulo reabre no Ibirapuera; veja o que visitar e quanto custa",
+      "description": "Reaberto em setembro, museu recebe o 39º Panorama da Arte Brasileira e oferece entrada gratuita aos domingos",
+      "category": "musica",
+      "date": "2026-12-30T08:00:15.000Z",
+      "location": "Vila Mariana",
+      "neighborhood": "Vila Mariana",
+      "price": 0,
+      "isFree": true,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/09/DIN9346.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mam-sao-paulo-reabre-ibirapuera-veja-o-que-visitar-quanto-custa/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mam-sao-paulo-reabre-ibirapuera-veja-o-que-visitar-quanto-custa/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "musica"
+      ],
+      "featured": true
+    },
+    {
+      "id": "wmtyl2",
+      "title": "Horóscopo de hoje (30/12): última fase lunar de 2026 inspira reconciliações e novos ciclos",
+      "description": "Com a Lua em Libra, o dia favorece o diálogo, a gratidão e a resolução de mal-entendidos",
+      "category": "cultura",
+      "date": "2026-12-30T08:00:16.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-30-12-ultima-fase-lunar-de-2026-inspira-reconciliacoes-e-novos-ciclos.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-30-12-reconciliacoes-novos-ciclos/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-30-12-reconciliacoes-novos-ciclos/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hnuois",
+      "title": "Quais comidas são típicas de Ano-Novo? Veja o significado de cada uma",
+      "description": "Lentilha, carne de porco, uva e romã ganham espaço na ceia do dia 31; entenda de onde vêm as tradições e o que cada alimento simboliza",
+      "category": "cultura",
+      "date": "2026-12-30T09:51:59.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/capa-comidas-de-ano-novo-porchetta.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/comidas-tipicas-de-ano-novo-significado/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/comidas-tipicas-de-ano-novo-significado/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "e4iv12",
+      "title": "Lentilha, uva e sete ondas: entenda as tradições de ano-novo",
+      "description": "Rituais de réveillon como comer lentilha, mastigar uvas e pular ondas vêm tradições europeias e religiões afro-brasileiras",
+      "category": "cultura",
+      "date": "2026-12-31T06:00:58.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Vestir-branco-pular-7-ondas-e-outras-tradicoes-de-origem-africana-no-ano-novo-qhhcxaygcfhy91ebj1rpvgp34do30z9b3oit0wm83c.jpg",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/tradicoes-de-ano-novo-lentilha-uva-sete-ondas/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/tradicoes-de-ano-novo-lentilha-uva-sete-ondas/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dlub24",
+      "title": "Horóscopo de hoje (31/12): Lua em Libra pede uma virada em boa companhia e sem exageros",
+      "description": "Confira as previsões astrológicas para a virada de ano e saiba como aproveitar a energia da Lua em Libra para o seu signo",
+      "category": "cultura",
+      "date": "2026-12-31T08:00:15.000Z",
+      "location": "São Paulo",
+      "neighborhood": "São Paulo",
+      "price": 30,
+      "isFree": false,
+      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-31-12-Lua-em-Libra-pede-uma-virada-em-boa-companhia-e-sem-exageros.png",
+      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-31-12-lua-libra-virada-boa-companhia-sem-exageros/",
+      "source": "Veja SP",
+      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-31-12-lua-libra-virada-boa-companhia-sem-exageros/",
+      "tags": [
+        "vejasp",
+        "cultura",
+        "sp",
+        "cultura"
       ],
       "featured": false
     },
