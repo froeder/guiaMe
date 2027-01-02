@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:47:13.020Z",
-  "totalCount": 10,
+  "updatedAt": "2027-01-02T13:23:11.695Z",
+  "totalCount": 7,
   "sources": [
     "Veja SP",
     "Catraca Livre",
@@ -9,28 +9,6 @@
     "Instituições SP"
   ],
   "events": [
-    {
-      "id": "jte3fv",
-      "title": "Horóscopo de hoje (01/01): Lua entra em Escorpião e pede menos promessa e mais verdade",
-      "description": "Lua minguante em Escorpião pede desapego e sinceridade no início do ano; veja as previsões para o seu signo",
-      "category": "cultura",
-      "date": "2027-01-01T08:00:22.000Z",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Horoscopo-de-hoje-01-01-Lua-entra-em-Escorpiao-e-pede-menos-promessa-e-mais-verdade.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-01-01-lua-escorpiao-menos-promessa-mais-verdade/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-01-01-lua-escorpiao-menos-promessa-mais-verdade/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "cultura"
-      ],
-      "featured": false
-    },
     {
       "id": "2rucgt",
       "title": "Festival de Férias do Teatro UOL traz sete peças infantis diferentes a cada dia de janeiro",
@@ -72,28 +50,6 @@
         "gratuito",
         "sp",
         "cinema"
-      ],
-      "featured": true
-    },
-    {
-      "id": "dd0dvu",
-      "title": "Mural SP: Mestre Dicinho",
-      "description": "Obra do artista está em cartaz na Paulo Darzé Galeria, em Salvador, até 8 de janeiro",
-      "category": "exposicao",
-      "date": "2027-01-08T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 30,
-      "isFree": false,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-39.png",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-mestre-dicinho/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-mestre-dicinho/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "exposicao"
       ],
       "featured": true
     },
@@ -206,28 +162,6 @@
         "musica"
       ],
       "featured": false
-    },
-    {
-      "id": "vl2430",
-      "title": "Laura Pausini recebe Sandy em seu primeiro show em estádio no Brasil, em SP",
-      "description": "Apresentação da nova turnê de Pausini ocorre em 27 de fevereiro, na Mercado Livre Arena; dupla já havia dividido os vocais em ‘Quando Chove’",
-      "category": "musica",
-      "date": "2027-02-27T10:00:00",
-      "location": "São Paulo",
-      "neighborhood": "São Paulo",
-      "price": 0,
-      "isFree": true,
-      "imageUrl": "https://vejasp.abril.com.br/wp-content/uploads/2016/11/5650_laura.jpeg",
-      "ticketUrl": "https://vejasp.abril.com.br/cultura-lazer/laura-pausini-recebe-sandy-em-seu-primeiro-show-em-estadio-no-brasil-em-sp/",
-      "source": "Veja SP",
-      "sourceUrl": "https://vejasp.abril.com.br/cultura-lazer/laura-pausini-recebe-sandy-em-seu-primeiro-show-em-estadio-no-brasil-em-sp/",
-      "tags": [
-        "vejasp",
-        "cultura",
-        "sp",
-        "musica"
-      ],
-      "featured": true
     }
   ]
 }
